@@ -1,0 +1,14 @@
+---
+title: Parshas Mishpatim IX
+hebrew_title: פרשת משפטים ט׳
+sefer: tzafnas-paneach
+order: 98
+section: Parsha
+parsha: Mishpatim
+---
+
+In the first chapter of Sanhedrin (cf. 6b): Rabbi Eliezer said, it is forbidden to make a compromise, as it is said (Tehillim 10:3), *and the one who compromises (botze'a) blesses*, etc. But Aharon was loving peace and pursuing peace, as it is said (Malachi 2:6), *The Torah of truth was in his mouth*, etc. And one may ask: [1] the doubling, "loving" and "pursuing." [2] What proof is there from what it says, *the Torah of truth*, etc.? [3] What is *in his mouth*?
+
+And it seems to me simple. For Rashi (s.v. *aval*) explained "pursuing peace": before they came before him for judgment, immediately when he heard of disputes he would pursue them and make peace. And it is difficult: for Rashi wished to resolve with this, so that it not be difficult regarding Aharon, how he made a compromise. And in truth even without this it is well: for it is stated after this, Rabbi Shimon ben Menasya said: two who came to judgment — until you hear their words, or [even after, as long as] you do not know to which side the judgment inclines, you are permitted to make a compromise, as it is said (Mishlei 17:14), *The beginning of strife is as when one lets out water; therefore leave off contention*. And Rashi explained: if you wish to dismiss the quarrel, which is likened to water, it is the beginning of strife — before you deliberate in judgment, dismiss it. Thus even though he came before him for judgment and he heard their words, he is permitted to make a compromise as long as he has not deliberated in the judgment. And if so, why did Aharon need to pursue them before they came before him for judgment to make a compromise? For even if they came before him, it is permitted to make a compromise as long as he has not deliberated in their judgment. But if we say that Aharon did not need to deliberate in judgment — for immediately when he heard their words he knew to which side the judgment inclines, for he was expert in the nature of laws — and then it was no longer possible for him to make a compromise; therefore he needed to pursue them before they came before him for judgment.
+
+With this we will understand: "But Aharon was loving peace" — that is, because he was loving peace, therefore he needed to be pursuing them before they came before him for judgment, and to make peace. And it is difficult: even after they came before him for judgment, he is permitted to make a compromise before he deliberates in their judgment. Therefore it brings a proof, as it is said, *The Torah of truth was in his mouth*: that is, all the laws of the Torah were ready in his mouth to say them to the litigants, and he did not need to deliberate in judgment at all. And it is well that he needed to pursue them before they came before him in judgment. And it is easily understood.
