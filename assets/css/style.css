@@ -262,7 +262,7 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .tag-shabbos { background: #6e2f4f; color: var(--paper); border-color: #6e2f4f; }
 .tag-yahrzeit { background: #3a3a3a; color: var(--paper); border-color: #3a3a3a; }
 .rebbe-line { margin: .1rem 0 .4rem; font-size: 1.05rem; font-variant: small-caps; letter-spacing: .04em; color: var(--accent-dark); }
-.rebbe-list { columns: 2; padding-left: 1.2rem; }
+.rebbe-list { padding-left: 1.2rem; }
 .rebbe-list li { margin: .25rem 0; break-inside: avoid; }
 .rebbe-bar { margin-top: .2rem; }
 /* "More Topics" menu in the header */
