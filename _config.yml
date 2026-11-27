@@ -12,7 +12,8 @@ description: >-
   Chassidishe seforim that time forgot, translated into English and
   arranged by Chassidus. Read every sefer in full, or by parsha, moed,
   sippurim, hanhagos, likkutim, Pirkei Avos, Kabbalah and machshava.
-logo:                     # e.g. /assets/images/logo.png (leave blank for no logo)
+logo: /assets/images/brand/seal.png
+banner: /assets/images/brand/banner.jpg
 baseurl: "/lost-world-of-chassidus"
 url: ""
 

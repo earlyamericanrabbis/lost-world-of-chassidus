@@ -6,9 +6,12 @@ title: Home
 {%- assign n_books = site.seforim | size -%}
 
 <section class="hero">
+  {% if site.banner %}<h1 class="sr-only">{{ site.title }}</h1>
+  <img class="hero-banner" src="{{ site.banner | relative_url }}" alt="{{ site.title }}" width="1800" height="662">
   <p class="he-sub" dir="rtl" lang="he">ספרי חסידות שנשכחו</p>
+  {% else %}<p class="he-sub" dir="rtl" lang="he">ספרי חסידות שנשכחו</p>
   <h1>{{ site.title }}</h1>
-  <p class="ornament">✦ ✦ ✦</p>
+  <p class="ornament">✦ ✦ ✦</p>{% endif %}
   <p class="lede">{{ site.description }}</p>
   <p class="hero-actions">
     <a class="btn" href="{{ '/chassidus/' | relative_url }}">Browse by Chassidus</a>

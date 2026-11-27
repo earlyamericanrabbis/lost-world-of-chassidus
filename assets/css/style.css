@@ -244,3 +244,8 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .header-inner { flex-direction: column; align-items: flex-start; gap: .55rem; }
 .header-right { width: 100%; flex-direction: row-reverse; justify-content: space-between; align-items: center; border-top: 1px solid rgba(176,141,74,.35); padding-top: .5rem; }
 .site-nav { gap: .25rem 1.15rem; }
+/* Logo & banner */
+.brand-logo { width: 64px; height: 64px; background: transparent; box-shadow: 0 0 0 2px var(--gold); }
+.hero { padding-top: 1.6rem; }
+.hero-banner { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 3px 14px rgba(40,30,15,.25); margin: 0 auto 1.1rem; }
+@media (max-width: 640px) { .brand-logo { width: 50px; height: 50px; } }
