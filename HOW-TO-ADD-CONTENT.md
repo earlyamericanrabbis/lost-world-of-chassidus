@@ -24,11 +24,17 @@ Every file has a block of details at the top, between two `---` lines:
   - `section: Moed` with `moed: Pesach`
   - `section: Sippurim` for a story
   - `section: Hanhagos` for practices and conduct
+  - `section: Likkutim` for collected sayings
+  - `section: Pirkei Avos` with `perek: 3`
+  - `section: Kabbalah`
+  - `section: Machshava` for avodas Hashem, emunah and ideas
   - `section: Introduction` or `Other` for anything else (it still appears in the sefer's contents)
 
-Parsha names must be spelled as in `_data/parshiyos.yml`, and moadim as in `_data/moadim.yml`.
+Parsha names must be spelled as in `_data/parshiyos.yml`, moadim as in `_data/moadim.yml`, and sections as in `_data/sections.yml`.
 
-From that, the site builds by itself: the Chassidus pages, each sefer's contents and whole-book page, the 54 parsha pages, Moadim, Sippurim, Hanhagos and search.
+**Before a sefer is broken up**, Claude sends a checklist of which sections the sefer contains, and splits it only after you confirm.
+
+From that, the site builds by itself: the Chassidus pages, each sefer's contents and whole-book page, the 54 parsha pages, Moadim, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava and search.
 
 ## Adding a new Chassidus
 
@@ -50,18 +56,21 @@ Set `region:` to one of the regions in `_data/regions.yml` so it is grouped on t
 2. Type the sefer's folder, a slash, then the file name: `toldos-yaakov-yosef/01-bereishis.md`. GitHub makes the folder for you.
 3. Copy `templates/section.md`, fill it in, paste the English text below the second `---`, and commit.
 
-## Amazon links
+## Amazon links (printed seforim only)
 
-In the sefer's file:
+The Amazon box appears **only on seforim you have printed**. Uploaded seforim that aren't printed have no print box and don't appear on the Print Editions page.
+
+When you print one, in the sefer's file:
 
 ```
+in_print: true
 amazon:            ← paste the Amazon link here
 price: "$24.99"
 ```
 
-- With a link: **Buy on Amazon** on the sefer's page and the Print Editions page.
-- Without one: **Coming soon to Amazon**.
-- `in_print: false` hides the print box altogether.
+- `in_print: true` with a link: **Buy on Amazon**.
+- `in_print: true` without a link yet: **Coming soon to Amazon**.
+- `in_print: false` (the default): no print box at all.
 
 ## The form editor
 

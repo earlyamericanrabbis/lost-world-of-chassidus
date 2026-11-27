@@ -4,10 +4,6 @@ title: Home
 {%- assign n_ch = 0 -%}
 {%- for c in site.chassidus -%}{%- assign k = site.seforim | where: "chassidus", c.slug | size -%}{%- if k > 0 -%}{%- assign n_ch = n_ch | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- assign n_books = site.seforim | size -%}
-{%- assign n_parsha = site.chapters | where: "section", "Parsha" | size -%}
-{%- assign n_moed = site.chapters | where: "section", "Moed" | size -%}
-{%- assign n_sippur = site.chapters | where: "section", "Sippurim" | size -%}
-{%- assign n_hanhagah = site.chapters | where: "section", "Hanhagos" | size -%}
 
 <section class="hero">
   <p class="he-sub" dir="rtl" lang="he">ספרי חסידות שנשכחו</p>
@@ -59,22 +55,20 @@ title: Home
     <a class="way" href="{{ '/parshiyos/' | relative_url }}">
       <span class="way-title">By Parsha <span class="he">פרשה</span></span>
       <span class="way-desc">This week's parsha, from every Chassidus and every sefer</span>
-      <span class="way-count">{{ n_parsha }} on the parsha</span>
+      <span class="way-count">54 parshiyos</span>
     </a>
     <a class="way" href="{{ '/moadim/' | relative_url }}">
       <span class="way-title">Moadim <span class="he">מועדים</span></span>
       <span class="way-desc">Elul through Tisha B'Av, Shabbos and Rosh Chodesh</span>
-      <span class="way-count">{{ n_moed }} on the moadim</span>
+      <span class="way-count">The whole year</span>
     </a>
-    <a class="way" href="{{ '/sippurim/' | relative_url }}">
-      <span class="way-title">Sippurim <span class="he">סיפורים</span></span>
-      <span class="way-desc">Stories of the Rebbes and their Chassidim</span>
-      <span class="way-count">{{ n_sippur }} stor{% if n_sippur == 1 %}y{% else %}ies{% endif %}</span>
+    {%- for sd in site.data.sections offset: 2 -%}
+    {%- assign k = site.chapters | where: "section", sd.name | size %}
+    <a class="way" href="{{ '/' | append: sd.slug | append: '/' | relative_url }}">
+      <span class="way-title">{{ sd.label }} <span class="he">{{ sd.hebrew }}</span></span>
+      <span class="way-desc">{{ sd.desc }}</span>
+      <span class="way-count">{{ k }} so far</span>
     </a>
-    <a class="way" href="{{ '/hanhagos/' | relative_url }}">
-      <span class="way-title">Hanhagos <span class="he">הנהגות</span></span>
-      <span class="way-desc">The practices, customs and daily conduct of the Tzaddikim</span>
-      <span class="way-count">{{ n_hanhagah }} section{% if n_hanhagah != 1 %}s{% endif %}</span>
-    </a>
+    {%- endfor %}
   </div>
 </section>

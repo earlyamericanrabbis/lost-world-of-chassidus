@@ -12,9 +12,10 @@ Every sefer can be read:
 - **Moadim**: Elul through Tisha B'Av, Shabbos and Rosh Chodesh.
 - **Sippurim**: the stories.
 - **Hanhagos**: the practices and conduct of the Tzaddikim.
+- **Likkutim**, **Pirkei Avos**, **Kabbalah** and **Machshava**.
 - **Search**: full text, in English and Hebrew.
 
-Every sefer has a **Print edition** box: paste an Amazon link and it shows "Buy on Amazon"; without one it shows "Coming soon to Amazon".
+Seforim that have been printed (`in_print: true`) get a **Print edition** box with the Amazon link. Other seforim have none.
 
 ## Adding to the library
 

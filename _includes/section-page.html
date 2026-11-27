@@ -1,0 +1,12 @@
+{%- assign sd = site.data.sections | where: "name", include.section | first -%}
+{%- assign items = site.chapters | where: "section", sd.name -%}
+<h1>{{ sd.label }} <span class="he">{{ sd.hebrew }}</span></h1>
+<p class="lede">{{ sd.desc }}</p>
+{% if items.size == 0 %}
+<p class="empty">Nothing here yet.</p>
+{% else %}
+{% include chassidus-chips.html items=items %}
+<hr>
+{% include focus.html %}
+{% include grouped.html items=items level=2 %}
+{% endif %}

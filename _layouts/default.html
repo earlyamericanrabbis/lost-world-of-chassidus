@@ -25,8 +25,9 @@
           <a href="{{ '/seforim/' | relative_url }}">Seforim</a>
           <a href="{{ '/parshiyos/' | relative_url }}">Parsha</a>
           <a href="{{ '/moadim/' | relative_url }}">Moadim</a>
-          <a href="{{ '/sippurim/' | relative_url }}">Sippurim</a>
-          <a href="{{ '/hanhagos/' | relative_url }}">Hanhagos</a>
+          {%- for sd in site.data.sections offset: 2 %}
+          <a href="{{ '/' | append: sd.slug | append: '/' | relative_url }}">{{ sd.label }}</a>
+          {%- endfor %}
           <a href="{{ '/search/' | relative_url }}">Search</a>
         </nav>
       </div>

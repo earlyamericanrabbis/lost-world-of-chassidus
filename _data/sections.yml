@@ -1,0 +1,16 @@
+# The sections a piece of text can belong to. A chapter's "section:" must match a "name" here exactly.
+# Parsha and Moed have their own pages (Parsha, Moadim); the rest each get a page at /<slug>/.
+- { name: "Parsha", label: "Parsha", one: "Parsha", hebrew: "פרשה", slug: "parshiyos", css: "parsha" }
+- { name: "Moed", label: "Moadim", one: "Moed", hebrew: "מועדים", slug: "moadim", css: "moed" }
+- { name: "Sippurim", label: "Sippurim", one: "Sippur", hebrew: "סיפורים", slug: "sippurim", css: "sippur",
+    desc: "Stories of the Rebbes and their Chassidim, as the seforim tell them." }
+- { name: "Hanhagos", label: "Hanhagos", one: "Hanhagah", hebrew: "הנהגות", slug: "hanhagos", css: "hanhagah",
+    desc: "The practices, customs and daily conduct of the Tzaddikim." }
+- { name: "Likkutim", label: "Likkutim", one: "Likkutim", hebrew: "ליקוטים", slug: "likkutim", css: "likkutim",
+    desc: "Collected sayings and teachings, gathered from across the seforim." }
+- { name: "Pirkei Avos", label: "Pirkei Avos", one: "Avos", hebrew: "פרקי אבות", slug: "pirkei-avos", css: "avos",
+    desc: "Chassidishe teachings on the Mishnayos of Pirkei Avos, perek by perek." }
+- { name: "Kabbalah", label: "Kabbalah", one: "Kabbalah", hebrew: "קבלה", slug: "kabbalah", css: "kabbalah",
+    desc: "Teachings on the hidden Torah: the sefiros, the Arizal's kavanos and the inner meaning of the mitzvos." }
+- { name: "Machshava", label: "Machshava", one: "Machshava", hebrew: "מחשבה", slug: "machshava", css: "machshava",
+    desc: "Avodas Hashem, emunah and the ideas at the heart of Chassidus." }

@@ -2,14 +2,4 @@
 title: Sippurim
 permalink: /sippurim/
 ---
-{%- assign items = site.chapters | where: "section", "Sippurim" -%}
-<h1>Sippurim <span class="he">סיפורים</span></h1>
-<p class="lede">Stories of the Rebbes and their Chassidim, as the seforim tell them.</p>
-{% if items.size == 0 %}
-<p class="empty">No sippurim yet.</p>
-{% else %}
-{% include chassidus-chips.html items=items %}
-<hr>
-{% include focus.html %}
-{% include grouped.html items=items level=2 %}
-{% endif %}
+{% include section-page.html section="Sippurim" %}

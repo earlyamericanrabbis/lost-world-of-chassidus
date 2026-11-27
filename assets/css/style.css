@@ -235,3 +235,12 @@ main { padding-bottom: 3rem; min-height: 70vh; }
   .page-head .faux-cover { height: 220px; }
   .signup-form { flex-direction: column; }
 }
+.tag-likkutim { background: #5a4a7a; color: var(--paper); border-color: #5a4a7a; }
+.tag-avos { background: #6b4a2a; color: var(--paper); border-color: #6b4a2a; }
+.tag-kabbalah { background: #1c2a44; color: var(--gold); border-color: #1c2a44; }
+.tag-machshava { background: #3d6b6b; color: var(--paper); border-color: #3d6b6b; }
+.meta-inline { color: var(--ink-soft); font-size: .85rem; }
+/* Header: title on top, the full menu on one row beneath it */
+.header-inner { flex-direction: column; align-items: flex-start; gap: .55rem; }
+.header-right { width: 100%; flex-direction: row-reverse; justify-content: space-between; align-items: center; border-top: 1px solid rgba(176,141,74,.35); padding-top: .5rem; }
+.site-nav { gap: .25rem 1.15rem; }

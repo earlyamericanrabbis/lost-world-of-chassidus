@@ -13,7 +13,7 @@ added: 2026-11-26                         # date put on the site (newest show fi
 cover:                                    # e.g. /assets/images/covers/toldos-yaakov-yosef.jpg
 status:                                   # optional note, e.g. Translation in progress
 # ---- Print edition (Amazon) ----
-in_print: true                            # false hides the Print edition box
+in_print: false                           # true ONLY for seforim you have printed (shows the Amazon box)
 amazon:                                   # paste the Amazon link here
 price:                                    # e.g. "$24.99"
 format: Paperback

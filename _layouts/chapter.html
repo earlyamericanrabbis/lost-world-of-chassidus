@@ -23,8 +23,8 @@ layout: default
   <div class="tags">
     {% for p in page.parsha %}{%- assign ps = p | slugify -%}<a class="tag tag-parsha" href="{{ '/parshiyos/' | append: ps | append: '/' | relative_url }}">Parshas {{ p }}</a>{% endfor %}
     {% if page.moed %}<a class="tag tag-moed" href="{{ '/moadim/' | relative_url }}#{{ page.moed | slugify }}">{{ page.moed }}</a>{% endif %}
-    {% if page.section == "Sippurim" %}<a class="tag tag-sippur" href="{{ '/sippurim/' | relative_url }}{% if c %}#{{ c.slug }}{% endif %}">Sippurim</a>{% endif %}
-    {% if page.section == "Hanhagos" %}<a class="tag tag-hanhagah" href="{{ '/hanhagos/' | relative_url }}{% if c %}#{{ c.slug }}{% endif %}">Hanhagos</a>{% endif %}
+    {%- assign sd = site.data.sections | where: "name", page.section | first -%}
+    {% if sd and sd.desc %}<a class="tag tag-{{ sd.css }}" href="{{ '/' | append: sd.slug | append: '/' | relative_url }}{% if c %}#{{ c.slug }}{% endif %}">{{ sd.label }}{% if page.perek %} · Perek {{ page.perek }}{% endif %}</a>{% endif %}
     {% for s in page.subjects %}<span class="tag">{{ s }}</span>{% endfor %}
   </div>
   {% if page.original_pages %}<p class="meta">Original pages {{ page.original_pages }}</p>{% endif %}

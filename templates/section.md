@@ -3,9 +3,11 @@ title: "Title in English"
 hebrew_title:                     # optional
 sefer: name-of-the-sefer-file     # the sefer's file name WITHOUT .md
 order: 1                          # position in the sefer: 1, 2, 3 ...
-section: Parsha                   # Parsha, Moed, Sippurim, Hanhagos, Introduction or Other
+section: Parsha                   # Parsha, Moed, Sippurim, Hanhagos, Likkutim, Pirkei Avos,
+                                  # Kabbalah, Machshava, Introduction or Other
 parsha: Bereishis                 # spelled exactly as on the Parsha list; two? [Vayakhel, Pekudei]
 moed:                             # spelled exactly as on the Moadim list, e.g. Pesach
+perek:                            # Pirkei Avos only: 1–6
 subjects: []                      # optional, e.g. [Tefillah, Emunah]
 original_pages:                   # optional, e.g. "12a–14b"
 ---

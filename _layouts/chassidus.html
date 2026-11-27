@@ -4,10 +4,6 @@ layout: default
 {%- assign books = site.seforim | where: "chassidus", page.slug | sort: "year" -%}
 {%- assign items = "" | split: "" -%}
 {%- for b in books -%}{%- assign bi = site.chapters | where: "sefer", b.slug -%}{%- assign items = items | concat: bi -%}{%- endfor -%}
-{%- assign n_sippur = items | where: "section", "Sippurim" | size -%}
-{%- assign n_hanhagah = items | where: "section", "Hanhagos" | size -%}
-{%- assign n_parsha = items | where: "section", "Parsha" | size -%}
-{%- assign n_moed = items | where: "section", "Moed" | size -%}
 <article class="chassidus-page">
   <p class="crumbs"><a href="{{ '/chassidus/' | relative_url }}">Chassidus</a> ›{% if page.region %} {{ page.region }} ›{% endif %}</p>
 
@@ -39,10 +35,10 @@ layout: default
 
   {% if items.size > 0 %}
   <div class="ways" style="margin-top:1.6rem">
-    {% if n_parsha > 0 %}<a class="way" href="{{ '/parshiyos/' | relative_url }}"><span class="way-title">Parsha</span><span class="way-count">{{ n_parsha }} section{% if n_parsha != 1 %}s{% endif %}</span></a>{% endif %}
-    {% if n_moed > 0 %}<a class="way" href="{{ '/moadim/' | relative_url }}"><span class="way-title">Moadim</span><span class="way-count">{{ n_moed }} section{% if n_moed != 1 %}s{% endif %}</span></a>{% endif %}
-    {% if n_sippur > 0 %}<a class="way" href="{{ '/sippurim/' | relative_url }}#{{ page.slug }}"><span class="way-title">Sippurim</span><span class="way-count">{{ n_sippur }} stor{% if n_sippur == 1 %}y{% else %}ies{% endif %}</span></a>{% endif %}
-    {% if n_hanhagah > 0 %}<a class="way" href="{{ '/hanhagos/' | relative_url }}#{{ page.slug }}"><span class="way-title">Hanhagos</span><span class="way-count">{{ n_hanhagah }} section{% if n_hanhagah != 1 %}s{% endif %}</span></a>{% endif %}
+    {%- for sd in site.data.sections -%}
+    {%- assign k = items | where: "section", sd.name | size -%}
+    {% if k > 0 %}<a class="way" href="{{ '/' | append: sd.slug | append: '/' | relative_url }}{% if sd.desc %}#{{ page.slug }}{% endif %}"><span class="way-title">{{ sd.label }} <span class="he">{{ sd.hebrew }}</span></span><span class="way-count">{{ k }}</span></a>{% endif %}
+    {%- endfor %}
   </div>
   {% endif %}
 </article>
