@@ -29,9 +29,20 @@ layout: default
   </div>
   {% if page.original_pages %}<p class="meta">Original pages {{ page.original_pages }}</p>{% endif %}
 
+  <nav class="jump" hidden><strong>In this section:</strong> <span class="jump-links"></span></nav>
+
   <section class="prose">
     {{ content }}
   </section>
+  <script>
+  (function () {
+    var hs = document.querySelectorAll('.chapter-page .prose h3[id]');
+    if (hs.length < 3) return;
+    var nav = document.querySelector('.jump'), box = nav.querySelector('.jump-links');
+    hs.forEach(function (h) { var a = document.createElement('a'); a.href = '#' + h.id; a.textContent = h.textContent; box.appendChild(a); });
+    nav.hidden = false;
+  })();
+  </script>
 
   <nav class="pager">
     {% if prev %}<a class="prev" href="{{ prev.url | relative_url }}">‹ {{ prev.title }}</a>{% else %}<span></span>{% endif %}

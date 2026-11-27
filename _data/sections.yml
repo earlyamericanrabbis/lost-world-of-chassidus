@@ -14,3 +14,7 @@
     desc: "Teachings on the hidden Torah: the sefiros, the Arizal's kavanos and the inner meaning of the mitzvos." }
 - { name: "Machshava", label: "Machshava", one: "Machshava", hebrew: "מחשבה", slug: "machshava", css: "machshava",
     desc: "Avodas Hashem, emunah and the ideas at the heart of Chassidus." }
+- { name: "Responsa", label: "Responsa", one: "Responsum", hebrew: "שאלות ותשובות", slug: "responsa", css: "responsa",
+    desc: "Shailos and teshuvos: halachic questions put to the Rebbes, and their answers." }
+- { name: "Letters of the Besht", label: "Letters from the Besht", one: "Letter", hebrew: "אגרות הבעש״ט", slug: "letters-of-the-besht", css: "letters",
+    desc: "Letters written by the Baal Shem Tov, as preserved in the seforim of his talmidim." }

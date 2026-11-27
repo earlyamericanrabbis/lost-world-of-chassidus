@@ -3,6 +3,7 @@
 - { name: "Elul", hebrew: "אלול" }
 - { name: "Rosh Hashana", hebrew: "ראש השנה" }
 - { name: "Aseres Yemei Teshuvah", hebrew: "עשרת ימי תשובה" }
+- { name: "Shabbos Shuva", hebrew: "שבת שובה" }
 - { name: "Yom Kippur", hebrew: "יום כיפור" }
 - { name: "Sukkos", hebrew: "סוכות" }
 - { name: "Shemini Atzeres & Simchas Torah", hebrew: "שמיני עצרת ושמחת תורה" }

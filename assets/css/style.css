@@ -249,3 +249,13 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .hero { padding-top: 1.6rem; }
 .hero-banner { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 3px 14px rgba(40,30,15,.25); margin: 0 auto 1.1rem; }
 @media (max-width: 640px) { .brand-logo { width: 50px; height: 50px; } }
+.tag-responsa { background: #4a3a2a; color: var(--paper); border-color: #4a3a2a; }
+.tag-letters { background: #8a6a2a; color: #fff; border-color: #8a6a2a; }
+.prose .sep { text-align: center; color: var(--gold); letter-spacing: .5em; margin: 1.6rem 0; }
+.prose h3 { margin-top: 2rem; scroll-margin-top: 1rem; }
+.jump { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--gold); border-radius: 4px; padding: .55rem .9rem; margin: 1rem 0 1.4rem; font-size: .9rem; line-height: 1.9; }
+.jump[hidden] { display: none; }
+.jump-links a { display: inline-block; margin-right: .9rem; white-space: nowrap; }
+@media (min-width: 900px) { .site-nav { font-size: .84rem; gap: .25rem .95rem; } }
+.header-right .site-nav { flex: 1 1 auto; max-width: none; }
+@media (min-width: 900px) { .header-right .site-nav { font-size: .76rem; gap: .25rem .72rem; } }

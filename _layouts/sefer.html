@@ -44,7 +44,7 @@ layout: default
 
   {% if items.size > 0 %}
   <div class="read-bar">
-    <a class="btn" href="#whole" id="open-whole">Read the whole sefer</a>
+    {% if page.whole_page %}<a class="btn" href="{{ page.url | append: 'read/' | relative_url }}">Read the whole sefer</a>{% else %}<a class="btn" href="#whole" id="open-whole">Read the whole sefer</a>{% endif %}
     <span class="meta">or choose a section below</span>
   </div>
 
@@ -67,6 +67,7 @@ layout: default
     {% endfor %}
   </ol>
 
+  {% unless page.whole_page %}
   <details class="fullbook" id="whole">
     <summary>The whole sefer on one page</summary>
     {%- for d in items -%}
@@ -83,6 +84,7 @@ layout: default
     </section>
     {%- endfor %}
   </details>
+  {% endunless %}
   {% else %}
   <p class="empty">The text of this sefer has not been added yet.</p>
   {% endif %}

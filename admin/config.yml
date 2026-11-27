@@ -88,6 +88,7 @@ collections:
   - { name: format, label: Format, widget: string, required: false, hint: "Paperback, Hardcover..." }
   - { name: pages, label: Number of pages, widget: string, required: false }
   - { name: isbn, label: ISBN, widget: string, required: false }
+  - { name: whole_page, label: Very long sefer (whole sefer on its own page), widget: boolean, default: false, required: false, hint: "For very long seforim. Needs a matching file in read/ (Claude sets this up)." }
   - { name: blurb, label: Blurb for the Print Editions page, widget: text, required: false }
   - { name: body, label: Introduction, widget: markdown, required: false }
 
@@ -118,7 +119,7 @@ collections:
     label: Section
     widget: select
     required: false
-    options: [Parsha, Moed, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Introduction, Other]
+    options: [Parsha, Moed, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Responsa, Letters of the Besht, Introduction, Other]
   - name: parsha
     label: Parsha
     widget: select
@@ -187,6 +188,7 @@ collections:
     - Elul
     - Rosh Hashana
     - Aseres Yemei Teshuvah
+    - Shabbos Shuva
     - Yom Kippur
     - Sukkos
     - Shemini Atzeres & Simchas Torah

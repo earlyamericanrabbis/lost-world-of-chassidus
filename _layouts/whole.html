@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{%- comment -%} The whole sefer on one page, for very long seforim. A stub file in read/ sets "sefer:". {%- endcomment -%}
+{%- assign book = site.seforim | where: "slug", page.sefer | first -%}
+{%- assign c = site.chassidus | where: "slug", book.chassidus | first -%}
+{%- assign items = site.chapters | where: "sefer", page.sefer | sort: "order" -%}
+<article class="whole-sefer">
+  <p class="crumbs">{% if c %}<a href="{{ c.url | relative_url }}">{{ c.name }}</a> › {% endif %}<a href="{{ book.url | relative_url }}"><em>{{ book.title }}</em></a> ›</p>
+  <h1>{{ book.title }}</h1>
+  {% if book.hebrew_title %}<p class="he big">{{ book.hebrew_title }}</p>{% endif %}
+  {% if book.author %}<p class="author">{{ book.author }}</p>{% endif %}
+  <p class="meta">The whole sefer on one page · {{ items.size }} sections</p>
+
+  <h2 id="contents">Contents</h2>
+  <ol class="toc">
+    {% for d in items %}<li><a href="#{{ d.slug }}">{{ d.title }}</a>{% include section-mini.html d=d %}</li>{% endfor %}
+  </ol>
+
+  {%- for d in items -%}
+    {%- assign pre = d.slug | append: "-" -%}
+    {%- assign q_fn = '"' | append: pre | append: 'fn:' -%}
+    {%- assign h_fn = '"#' | append: pre | append: 'fn:' -%}
+    {%- assign q_ref = '"' | append: pre | append: 'fnref:' -%}
+    {%- assign h_ref = '"#' | append: pre | append: 'fnref:' -%}
+    {%- assign q_id = 'id="' | append: pre -%}
+  <section class="chapter prose" id="{{ d.slug }}">
+    <h2>{{ d.title }}</h2>
+    {% if d.hebrew_title %}<p class="he big">{{ d.hebrew_title }}</p>{% endif %}
+    {{ d.content | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref | replace: 'id="section-', q_id }}
+    <p class="back-top"><a href="#contents">↑ Contents</a> · <a href="{{ d.url | relative_url }}">This section on its own page</a></p>
+  </section>
+  {%- endfor %}
+</article>
