@@ -14,7 +14,7 @@ layout: default
 
   <h2 id="contents">Contents</h2>
   <ol class="toc">
-    {% for d in items %}<li><a href="#{{ d.slug }}">{{ d.title }}</a>{% include section-mini.html d=d %}</li>{% endfor %}
+    {% for d in items %}<li><a href="#{{ d.slug }}">{{ d.title }}</a>{% include section-mini.html d=d %}{% if d.rebbe %} <span class="meta-inline">· {{ d.rebbe }}</span>{% endif %}</li>{% endfor %}
   </ol>
 
   {%- for d in items -%}
@@ -27,6 +27,7 @@ layout: default
   <section class="chapter prose" id="{{ d.slug }}">
     <h2>{{ d.title }}</h2>
     {% if d.hebrew_title %}<p class="he big">{{ d.hebrew_title }}</p>{% endif %}
+    {% if d.rebbe %}<p class="rebbe-line">{{ d.rebbe }}</p>{% endif %}
     {{ d.content | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref | replace: 'id="section-', q_id }}
     <p class="back-top"><a href="#contents">↑ Contents</a> · <a href="{{ d.url | relative_url }}">This section on its own page</a></p>
   </section>

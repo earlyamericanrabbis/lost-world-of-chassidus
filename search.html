@@ -19,11 +19,14 @@ permalink: /search/
 
   fetch('{{ "/search.json" | relative_url }}').then(function (r) { return r.json(); }).then(function (json) {
     data = json.map(function (d) {
-      d._hay = norm([d.title, d.hebrew, d.chassidus, d.sefer, d.author, d.section, d.parsha, d.moed, d.subjects, d.text].join(' '));
+      d._hay = norm([d.title, d.hebrew, d.rebbe, d.chassidus, d.sefer, d.author, d.section, d.parsha, d.moed, d.subjects, d.text].join(' '));
       d._text = norm(d.text);
       return d;
     });
-    var initial = new URLSearchParams(location.search).get('q');
+    var params = new URLSearchParams(location.search);
+    var rebbe = params.get('rebbe');
+    if (rebbe) { showRebbe(rebbe); return; }
+    var initial = params.get('q');
     if (initial) { q.value = initial; run(); }
   });
 
@@ -38,10 +41,23 @@ permalink: /search/
       var snip = i === -1 ? d.text.slice(0, 180) : '…' + d.text.slice(Math.max(0, i - 80), i + 120) + '…';
       var li = document.createElement('li');
       li.innerHTML = '<a class="dtitle" href="' + d.url + '">' + esc(d.title) + '</a>' +
-        '<span class="meta">' + (d.chassidus ? esc(d.chassidus) + ' · ' : '') + '<em>' + esc(d.sefer) + '</em>' + (d.parsha ? ' · Parshas ' + esc(d.parsha) : '') + (d.moed ? ' · ' + esc(d.moed) : '') + '</span>' +
+        '<span class="meta">' + (d.rebbe ? esc(d.rebbe) + ' · ' : '') + (d.chassidus ? esc(d.chassidus) + ' · ' : '') + '<em>' + esc(d.sefer) + '</em>' + (d.parsha ? ' · Parshas ' + esc(d.parsha) : '') + (d.moed ? ' · ' + esc(d.moed) : '') + '</span>' +
         '<span class="snip">' + esc(snip) + '</span>';
       out.appendChild(li);
     });
+  }
+  function item(d, snip) {
+    var li = document.createElement('li');
+    li.innerHTML = '<a class="dtitle" href="' + d.url + '">' + esc(d.title) + '</a>' +
+      '<span class="meta">' + (d.rebbe ? esc(d.rebbe) + ' · ' : '') + (d.chassidus ? esc(d.chassidus) + ' · ' : '') + '<em>' + esc(d.sefer) + '</em>' + (d.parsha ? ' · Parshas ' + esc(d.parsha) : '') + (d.moed ? ' · ' + esc(d.moed) : '') + '</span>' +
+      (snip ? '<span class="snip">' + esc(snip) + '</span>' : '');
+    out.appendChild(li);
+  }
+  function showRebbe(r) {
+    var hits = data.filter(function (d) { return d.rebbe === r; });
+    document.querySelector('h1').textContent = r;
+    status.textContent = hits.length + ' piece' + (hits.length === 1 ? '' : 's') + ' in the library · type above to search everything';
+    hits.forEach(function (d) { item(d); });
   }
   q.addEventListener('input', run);
 })();

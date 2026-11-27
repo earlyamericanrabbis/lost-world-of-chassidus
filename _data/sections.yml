@@ -2,6 +2,8 @@
 # Parsha and Moed have their own pages (Parsha, Moadim); the rest each get a page at /<slug>/.
 - { name: "Parsha", label: "Parsha", one: "Parsha", hebrew: "פרשה", slug: "parshiyos", css: "parsha" }
 - { name: "Moed", label: "Moadim", one: "Moed", hebrew: "מועדים", slug: "moadim", css: "moed" }
+- { name: "Shabbos", label: "Shabbos", one: "Shabbos", hebrew: "שבת קודש", slug: "shabbos", css: "shabbos",
+    desc: "Torah for Shabbos Kodesh: its zemiros, its kedushah and its avodah." }
 - { name: "Sippurim", label: "Sippurim", one: "Sippur", hebrew: "סיפורים", slug: "sippurim", css: "sippur",
     desc: "Stories of the Rebbes and their Chassidim, as the seforim tell them." }
 - { name: "Hanhagos", label: "Hanhagos", one: "Hanhagah", hebrew: "הנהגות", slug: "hanhagos", css: "hanhagah",
@@ -18,3 +20,5 @@
     desc: "Shailos and teshuvos: halachic questions put to the Rebbes, and their answers." }
 - { name: "Letters of the Besht", label: "Letters from the Besht", one: "Letter", hebrew: "אגרות הבעש״ט", slug: "letters-of-the-besht", css: "letters",
     desc: "Letters written by the Baal Shem Tov, as preserved in the seforim of his talmidim." }
+- { name: "Yahrzeits", label: "Yahrzeits & Hespedim", one: "Yahrzeit", hebrew: "הילולות והספדים", slug: "yahrzeits", css: "yahrzeit",
+    desc: "Torah said on the yahrzeits of Tzaddikim, and hespedim at their passing." }

@@ -1,0 +1,21 @@
+---
+title: Parshas Tetzaveh
+hebrew_title: פרשת תצוה
+sefer: beit-aharon
+order: 63
+section: Parsha
+rebbe: R' Aharon II of Karlin
+parsha: Tetzaveh
+---
+
+“And you shall command the Children of Israel etc.” [Exod. 27:20]. It is stated in the Midrash: This is what the verse says, “You will call and I will answer You; You will long for the work of Your hands etc.” [Job 14:15; Shemot Rabbah 36:2]. The Holy One, blessed be He, sustains the whole world, and asks of them “My offering, My bread etc.” [Num. 28:2]. The Holy One, blessed be He, illuminates the whole world, and said “And you shall command etc.,” and much more like this. Hence, “You will long for the work of Your hands.” End.
+
+The Rav, of blessed memory, spoke much on this, and said: “for the work of Your hands” — that the Holy One, blessed be He, longs for the work of the hands of the lower ones, that everything be through them. (Missing.) And afterwards the Rav, of blessed memory, opened and said:
+
+“And you shall command (tetzaveh) the Children of Israel.” Tetzaveh — the language of companionship (tzavta), that is, to join the Children of Israel. How? “That they take to you” — that they be unified to you. “Oil” — this is Wisdom. “Olive” — this is the place from which Wisdom is drawn. “Pure (zakh, זך)” — these are the 27 (ז״ך) letters of the Torah; and further, zakh — that he be refined. “Crushed, for the light” [Exod. 27:20] — he said in the name of his holy father, my master, teacher and rebbe, of blessed memory: that one must crush oneself well, and then it will shine for him. And the practical conclusion from this:
+
+“To raise up a lamp continually” [Exod. 27:20] — that the light be with him continually. For sometimes it grows dark for a person, Heaven forbid, and this comes from the evil inclination. And there is another way, in which the darkness is not from the side of the evil inclination, but they show him so, and it is a dividing screen, so that the screen be broken and it shine for him all the more; and this is the main perfection, and this is called “crushed etc.” And this is only in one who serves from the side of wisdom and intellect — then sometimes the matter is interrupted; but in one who serves from the side of faith, this has no interruption, for faith is continual. And this is “to raise up a lamp continually” — that the light be continual, that there be an ascent for the lamp. And the lamp is “a lamp is a commandment and Torah is light” [Prov. 6:23], and the lamp is general. Although according to the Midrash the lamp is the particular and light is the general, nevertheless the lamp includes several particulars: the vessel that holds the oil, and the wick, and the light upon the wick. And this is “for a lamp is a commandment and Torah is light” — light is without the limitation of a vessel; “and the way of life” — it is the way to life.
+
+“In the Tent (ohel) of Meeting (mo’ed).” Ohel is the language of shining, as in “when His lamp shone (be-hillo)” [Job 29:3]. Mo’ed — that it is at times and not fixed. “Aaron and his sons shall arrange it” — that one must kindle until the flame rises by itself [Shabbat 21a; Rashi Exod. 27:20]. That is, that one must toil in service until the flame rises by itself: for as a matter of course enthusiasm will rise, and not that one should aim for this — and not like the foolish Chassidim who seek and wait for enthusiasm; rather, one must labor in service, and the flame will rise by itself. And this is what is said: “Aaron and his sons shall arrange it from evening until morning” [Exod. 27:21] — “from evening” is the aspect of darkness; “until morning” — that it shine for him. “An eternal statute for their generations, from the Children of Israel” — that is, that it shine for him continually for their generations, from the Children of Israel.
+
+“And this is the thing (davar) that you shall do (ta’aseh) for them” [Exod. 29:1]. “This davar” is speech (dibbur): that one must see that speech too be deed (asiyah) — that is, to sanctify the speech, that he not speak, Heaven forbid, mockery and gossip and evil speech and idle words. And when the speech is sanctified as it should be, then the speech too is called deed, and through the speech all that needs to be done in the upper ones is done; and it is written, “By the word of the Lord the heavens were made” [Ps. 33:6].

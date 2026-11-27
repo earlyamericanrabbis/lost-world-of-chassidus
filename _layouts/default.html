@@ -26,11 +26,18 @@
         <nav class="site-nav">
           <a href="{{ '/chassidus/' | relative_url }}">Chassidus</a>
           <a href="{{ '/seforim/' | relative_url }}">Seforim</a>
-          <a href="{{ '/parshiyos/' | relative_url }}">Parsha</a>
-          <a href="{{ '/moadim/' | relative_url }}">Moadim</a>
-          {%- for sd in site.data.sections offset: 2 %}
+          {%- for sd in site.data.sections limit: 3 %}
           <a href="{{ '/' | append: sd.slug | append: '/' | relative_url }}">{{ sd.label }}</a>
           {%- endfor %}
+          <details class="nav-more">
+            <summary>More Topics</summary>
+            <div class="nav-menu">
+              {%- for sd in site.data.sections offset: 3 %}
+              <a href="{{ '/' | append: sd.slug | append: '/' | relative_url }}">{{ sd.label }} <span class="he">{{ sd.hebrew }}</span></a>
+              {%- endfor %}
+              <a href="{{ '/print/' | relative_url }}">Print Editions</a>
+            </div>
+          </details>
           <a href="{{ '/search/' | relative_url }}">Search</a>
         </nav>
       </div>

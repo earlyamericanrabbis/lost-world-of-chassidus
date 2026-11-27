@@ -13,6 +13,7 @@ permalink: /search.json
     "chassidus": {{ c.name | jsonify }},
     "sefer": {{ b.title | jsonify }},
     "author": {{ b.author | jsonify }},
+    "rebbe": {{ d.rebbe | jsonify }},
     "section": {{ d.section | jsonify }},
     "parsha": {{ d.parsha | join: ", " | jsonify }},
     "moed": {{ d.moed | jsonify }},

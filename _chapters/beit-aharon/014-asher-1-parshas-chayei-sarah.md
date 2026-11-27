@@ -1,0 +1,17 @@
+---
+title: Parshas Chayei Sarah
+hebrew_title: פרשת חיי שרה
+sefer: beit-aharon
+order: 14
+section: Parsha
+rebbe: R' Asher I of Stolin
+parsha: Chayei Sarah
+---
+
+“And Abraham was old, advanced in days” [Gen. 24:1], etc. And above it is written, “And Abraham and Sarah were old, advanced in days; it had ceased to be with Sarah after the manner of women” [Gen. 18:11]. The explanation: SARAH is SAR H’ (prince of the Lord) — this is the thought, which is called Sarah, for it is prince (sar) over speech. “And they were advanced in days (ba’im ba-yamim)” — meaning, they began to be revealed in the days.
+
+“It had ceased to be with Sarah after the manner of women (nashim)” — nashim is an expression of forgetting, as is known; that is, the thought does not want forgetting. “And Abraham was old, advanced in days” — meaning, he was already old in the attributes, which are called “days.” “And he said to his servant, the elder of his house” [cf. Gen. 24:2] — his service is the elder of his house alone. And in what is he the elder of his house? In that he “rules over all that is his (kol asher)” — that he makes the glory of the Holy One, blessed be He, rule over every physical thing.
+
+It is stated in the Midrash: “Let Your work be seen by Your servants” [Ps. 90:16] — this is Abraham and Sarah; “and Your splendor (hadarkha) upon their children” — this is Isaac and Rebecca, who said, “Who is this man?” [Gen. 24:65], etc. Another explanation: “and Your splendor upon their children” — this is the techelet in the tzitzit, which Israel wear, and they are called children of the Omnipresent. End of quote.
+
+We can say: it is stated that the Holy One, blessed be He, wanted Abraham and Sarah to be created first, but He said: when they sin, who will repair them? Therefore He said: I will first create Adam and Eve, and when they sin, Abraham and Sarah will repair them. Although this is not understood, and we know nothing, at any rate the main purpose of creation was for the sake of Abraham, as it is written, “These are the generations of the heavens and the earth be-hibar’am” — be-Avraham [cf. Gen. 2:4]. It follows that Abraham is called “the generations of the heavens and the earth,” and this is the main work of the Holy One, blessed be He. “And Your splendor upon their children”: for children are called hadar (splendor). For Isaac was made in splendor; and Rebecca, when she merited to marry him, presumably was also in splendor. And Rashi explains on “and she saw Isaac” [cf. Gen. 24:64]: she saw him in splendor. And it is stated in the Midrash: until Rebecca there was no woman who was wed to eight. Although we do not know, and there is none among us who knows how far, nevertheless this is known to all — what is called “wed to eight,” and this is what is called hadar. “The fruit of a hadar tree” [Lev. 23:40] — this is the etrog. Therefore the eighth king is called Hadar, “and his wife’s name was Mehetavel, daughter of Matred, daughter of Mei-Zahav” [Gen. 36:39]. And Rebecca, who saw him in hadar, is also called hadar; this is “and Your hadar upon their children” — this is Isaac and Rebecca. Another explanation: this is the techelet in the tzitzit. For there are several colors, and all the colors, when Israel wear them, they raise them all to the Holy One, blessed be He, and bring them into Tiferet (beauty). Therefore techelet is called hadar; and Israel wear them, who are called children of the Omnipresent.

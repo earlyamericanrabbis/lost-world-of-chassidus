@@ -256,6 +256,25 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .jump { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--gold); border-radius: 4px; padding: .55rem .9rem; margin: 1rem 0 1.4rem; font-size: .9rem; line-height: 1.9; }
 .jump[hidden] { display: none; }
 .jump-links a { display: inline-block; margin-right: .9rem; white-space: nowrap; }
-@media (min-width: 900px) { .site-nav { font-size: .84rem; gap: .25rem .95rem; } }
+
 .header-right .site-nav { flex: 1 1 auto; max-width: none; }
-@media (min-width: 900px) { .header-right .site-nav { font-size: .76rem; gap: .25rem .72rem; } }
+
+.tag-shabbos { background: #6e2f4f; color: var(--paper); border-color: #6e2f4f; }
+.tag-yahrzeit { background: #3a3a3a; color: var(--paper); border-color: #3a3a3a; }
+.rebbe-line { margin: .1rem 0 .4rem; font-size: 1.05rem; font-variant: small-caps; letter-spacing: .04em; color: var(--accent-dark); }
+.rebbe-list { columns: 2; padding-left: 1.2rem; }
+.rebbe-list li { margin: .25rem 0; break-inside: avoid; }
+.rebbe-bar { margin-top: .2rem; }
+/* "More Topics" menu in the header */
+.site-nav { align-items: center; }
+.header-right .site-nav { font-size: .9rem; gap: .25rem 1.1rem; }
+.nav-more { position: relative; }
+.nav-more summary { cursor: pointer; color: var(--paper); opacity: .9; list-style: none; }
+.nav-more summary::-webkit-details-marker { display: none; }
+.nav-more summary::after { content: " ▾"; font-size: .8em; color: var(--gold); }
+.nav-more[open] summary { opacity: 1; }
+.nav-menu { position: absolute; z-index: 20; top: 1.7rem; left: -.8rem; min-width: 15rem; background: var(--binding); border: 1px solid var(--gold); border-radius: 4px; padding: .4rem 0; box-shadow: 0 8px 20px rgba(0,0,0,.3); }
+.nav-menu a { display: flex; justify-content: space-between; gap: 1rem; padding: .3rem .9rem; color: var(--paper); white-space: nowrap; }
+.nav-menu a:hover { background: rgba(176,141,74,.18); text-decoration: none; }
+.nav-menu .he { color: var(--gold); }
+@media (max-width: 640px) { .nav-menu { left: auto; right: -4rem; } }

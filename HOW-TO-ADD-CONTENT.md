@@ -18,10 +18,12 @@ Every file has a block of details at the top, between two `---` lines:
 
 - A **sefer** names its Chassidus: `chassidus: polonne` (the Chassidus file name, without `.md`).
   **Not sure of the Chassidus?** Leave it blank. The sefer shows under "Chassidus not yet identified" until it is filled in.
+- When a sefer has teachings from **several Rebbes**, each section names who said it: `rebbe: R' Asher I of Stolin`.
 - A **section** names its sefer: `sefer: toldos-yaakov-yosef`, and its place: `order: 3`.
 - A **section** says which part of the site it belongs to:
   - `section: Parsha` with `parsha: Noach` (two parshiyos: `parsha: [Vayakhel, Pekudei]`)
   - `section: Moed` with `moed: Pesach`
+  - `section: Shabbos` for Torah on Shabbos (Shabbos HaGadol, Shabbos Shuva etc. stay under Moed)
   - `section: Sippurim` for a story
   - `section: Hanhagos` for practices and conduct
   - `section: Likkutim` for collected sayings
@@ -30,6 +32,7 @@ Every file has a block of details at the top, between two `---` lines:
   - `section: Machshava` for avodas Hashem, emunah and ideas
   - `section: Responsa` for shailos and teshuvos
   - `section: Letters of the Besht` for letters of the Baal Shem Tov
+  - `section: Yahrzeits` for Torah said on a yahrzeit, and hespedim
   - `section: Introduction` or `Other` for anything else (it still appears in the sefer's contents)
 
 Parsha names must be spelled as in `_data/parshiyos.yml`, moadim as in `_data/moadim.yml`, and sections as in `_data/sections.yml`.

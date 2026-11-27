@@ -26,6 +26,14 @@ layout: default
     {{ content }}
   </section>
 
+  {%- assign rebbes = items | map: "rebbe" | compact | uniq -%}
+  {% if rebbes.size > 0 %}
+  <h2>Rebbes in the library</h2>
+  <ul class="rebbe-list">
+    {% for r in rebbes %}{%- assign k = items | where: "rebbe", r | size -%}<li><a href="{{ '/search/' | relative_url }}?rebbe={{ r | url_encode }}">{{ r }}</a> <span class="meta">{{ k }} piece{% if k != 1 %}s{% endif %}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+
   <h2>Seforim of {{ page.name }}</h2>
   {% if books.size == 0 %}
     <p class="empty">No seforim from this Chassidus have been added yet.</p>

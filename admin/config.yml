@@ -107,6 +107,7 @@ collections:
   fields:
   - { name: title, label: Title, widget: string }
   - { name: hebrew_title, label: Hebrew title, widget: string, required: false }
+  - { name: rebbe, label: Rebbe who said it, widget: string, required: false, hint: "Only for seforim with teachings from several Rebbes, e.g. R' Asher I of Stolin" }
   - name: sefer
     label: Sefer
     widget: relation
@@ -119,7 +120,7 @@ collections:
     label: Section
     widget: select
     required: false
-    options: [Parsha, Moed, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Responsa, Letters of the Besht, Introduction, Other]
+    options: [Parsha, Moed, Shabbos, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Responsa, Letters of the Besht, Yahrzeits, Introduction, Other]
   - name: parsha
     label: Parsha
     widget: select
@@ -203,7 +204,7 @@ collections:
     - Lag BaOmer
     - Shavuos
     - The Three Weeks & Tisha B'Av
-    - Shabbos
+    - Tu B'Av
     - Rosh Chodesh
   - { name: perek, label: Perek (Pirkei Avos only), widget: number, value_type: int, min: 1, max: 6, required: false }
   - { name: subjects, label: Subjects, widget: list, required: false }

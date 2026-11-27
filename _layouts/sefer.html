@@ -56,10 +56,18 @@ layout: default
     {% if k > 0 %}<button class="sec-chip" data-sec="{{ sd.name }}">{{ sd.label }}<b>{{ k }}</b></button>{% endif %}
     {%- endfor %}
   </div>
+  {%- assign rebbes = items | map: "rebbe" | compact | uniq -%}
+  {% if rebbes.size > 1 %}
+  <div class="sections-bar rebbe-bar" role="group" aria-label="Show only one Rebbe">
+    <button class="reb-chip sec-chip on" data-reb="">All Rebbes</button>
+    {% for r in rebbes %}{%- assign k = items | where: "rebbe", r | size -%}<button class="reb-chip sec-chip" data-reb="{{ r }}">{{ r }}<b>{{ k }}</b></button>{% endfor %}
+  </div>
+  {% endif %}
   <ol class="toc">
     {% for d in items %}
-    <li data-sec="{{ d.section }}"><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.hebrew_title %} <span class="he">{{ d.hebrew_title }}</span>{% endif %}{% include section-mini.html d=d %}
+    <li data-sec="{{ d.section }}" data-reb="{{ d.rebbe }}"><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.hebrew_title %} <span class="he">{{ d.hebrew_title }}</span>{% endif %}{% include section-mini.html d=d %}
       {%- assign bits = "" | split: "" -%}
+      {%- if d.rebbe -%}{%- assign bits = bits | push: d.rebbe -%}{%- endif -%}
       {%- if d.parsha -%}{%- capture x -%}Parshas {{ d.parsha | join: " & " }}{%- endcapture -%}{%- assign bits = bits | push: x -%}{%- endif -%}
       {%- if d.moed -%}{%- assign bits = bits | push: d.moed -%}{%- endif -%}
       {%- if d.perek -%}{%- capture x -%}Perek {{ d.perek }}{%- endcapture -%}{%- assign bits = bits | push: x -%}{%- endif -%}
@@ -79,6 +87,7 @@ layout: default
     <section class="chapter prose" id="{{ d.slug }}">
       <h2>{{ d.title }}</h2>
       {% if d.hebrew_title %}<p class="he big">{{ d.hebrew_title }}</p>{% endif %}
+      {% if d.rebbe %}<p class="rebbe-line">{{ d.rebbe }}</p>{% endif %}
       {{ d.content | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref }}
       <p class="back-top"><a href="#contents">↑ Contents</a></p>
     </section>
@@ -98,14 +107,15 @@ layout: default
   if (btn) btn.addEventListener('click', openWhole);
   if (location.hash === '#whole' || (location.hash && whole && whole.querySelector(location.hash.replace(/[^#\w-]/g, '')))) openWhole();
 
-  var chips = document.querySelectorAll('.sec-chip');
   var rows = document.querySelectorAll('.toc li[data-sec]');
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      chips.forEach(function (c) { c.classList.toggle('on', c === chip); });
-      var s = chip.getAttribute('data-sec');
-      rows.forEach(function (r) { r.hidden = s && r.getAttribute('data-sec') !== s; });
-    });
-  });
+  var sec = '', reb = '';
+  function apply() { rows.forEach(function (r) { r.hidden = (sec && r.getAttribute('data-sec') !== sec) || (reb && r.getAttribute('data-reb') !== reb); }); }
+  function wire(sel, attr, set) {
+    var chips = document.querySelectorAll(sel);
+    chips.forEach(function (chip) { chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.toggle('on', c === chip); }); set(chip.getAttribute(attr)); apply(); }); });
+  }
+  wire('.sec-chip[data-sec]', 'data-sec', function (v) { sec = v; });
+  wire('.reb-chip', 'data-reb', function (v) { reb = v; });
 })();
 </script>
