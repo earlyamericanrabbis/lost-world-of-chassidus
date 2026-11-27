@@ -1,0 +1,8 @@
+# Regions used to group the Chassidus page. A Chassidus file's "region:" should match a "name" here.
+- { name: "Volhynia & Podolia", hebrew: "ווהלין ופודוליה" }
+- { name: "Poland", hebrew: "פולין" }
+- { name: "Galicia", hebrew: "גליציה" }
+- { name: "Hungary & Romania", hebrew: "הונגריה ורומניה" }
+- { name: "Lithuania & White Russia", hebrew: "ליטא ורייסן" }
+- { name: "Eretz Yisrael", hebrew: "ארץ ישראל" }
+- { name: "America", hebrew: "אמריקה" }

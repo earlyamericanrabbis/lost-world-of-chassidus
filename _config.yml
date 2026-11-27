@@ -1,0 +1,61 @@
+# ------------------------------------------------------------
+#  The Lost World of Chassidus — site settings
+#  You rarely need to touch this file.
+#  IMPORTANT: "baseurl" must match the name of the GitHub repository.
+#  If the repository is github.com/earlyamericanrabbis/lost-world-of-chassidus
+#  then baseurl is "/lost-world-of-chassidus".
+# ------------------------------------------------------------
+
+title: The Lost World of Chassidus
+tagline: Forgotten Chassidishe seforim, in English
+description: >-
+  Chassidishe seforim that time forgot, translated into English and
+  arranged by Chassidus. Read every sefer in full, or by parsha, moed,
+  sippurim and hanhagos.
+logo:                     # e.g. /assets/images/logo.png (leave blank for no logo)
+baseurl: "/lost-world-of-chassidus"
+url: ""
+
+# Social media (shown in the header and footer). Leave the list empty to hide.
+# Example:
+#  - name: Instagram
+#    icon: instagram          # substack, instagram, x, facebook, whatsapp
+#    url: https://www.instagram.com/...
+social: []
+
+# Newsletter sign-up bar at the bottom of every page (leave blank to hide)
+substack:
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  chassidus:
+    output: true
+    permalink: /chassidus/:name/
+  seforim:
+    output: true
+    permalink: /seforim/:name/
+  chapters:
+    output: true
+    permalink: /seforim/:path/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "", type: chassidus }
+    values: { layout: chassidus }
+  - scope: { path: "", type: seforim }
+    values: { layout: sefer }
+  - scope: { path: "", type: chapters }
+    values: { layout: chapter }
+
+exclude:
+  - README.md
+  - HOW-TO-ADD-CONTENT.md
+  - templates
+  - Gemfile
+  - Gemfile.lock
+  - vendor

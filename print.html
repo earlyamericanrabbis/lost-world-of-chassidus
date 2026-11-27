@@ -1,0 +1,12 @@
+---
+title: Print Editions
+permalink: /print/
+---
+<h1>Print Editions</h1>
+<p class="lede">The English translations in print, through Amazon.</p>
+{%- assign printed = site.seforim | where_exp: "b", "b.in_print != false" -%}
+{%- assign ready = printed | where_exp: "b", "b.amazon" | sort: "title" -%}
+{%- assign soon = printed | where_exp: "b", "b.amazon == nil" | sort: "title" -%}
+{% if ready.size > 0 %}<section class="print-list">{% for b in ready %}{% include print-card.html b=b %}{% endfor %}</section>{% endif %}
+{% if soon.size > 0 %}{% if ready.size > 0 %}<h2>Coming soon</h2>{% endif %}<section class="print-list">{% for b in soon %}{% include print-card.html b=b %}{% endfor %}</section>{% endif %}
+{% if printed.size == 0 %}<p class="empty">No print editions yet.</p>{% endif %}

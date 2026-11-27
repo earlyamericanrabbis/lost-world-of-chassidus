@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign book = site.seforim | where: "slug", page.sefer | first -%}
+{%- assign c = nil -%}{%- if book.chassidus -%}{%- assign c = site.chassidus | where: "slug", book.chassidus | first -%}{%- endif -%}
+{%- assign items = site.chapters | where: "sefer", page.sefer | sort: "order" -%}
+{%- assign i = 0 -%}
+{%- for d in items -%}{%- if d.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- assign prev_i = i | minus: 1 -%}
+{%- assign next_i = i | plus: 1 -%}
+{%- assign prev = nil -%}{%- if i > 0 -%}{%- assign prev = items[prev_i] -%}{%- endif -%}
+{%- assign next = items[next_i] -%}
+
+<article class="chapter-page">
+  <p class="crumbs">
+    {% if c %}<a href="{{ c.url | relative_url }}">{{ c.name }}</a> ›{% endif %}
+    {% if book %}<a href="{{ book.url | relative_url }}"><em>{{ book.title }}</em></a>{% if book.author %} · {{ book.author }}{% endif %} ›{% endif %}
+  </p>
+
+  <h1>{{ page.title }}</h1>
+  {% if page.hebrew_title %}<p class="he big">{{ page.hebrew_title }}</p>{% endif %}
+
+  <div class="tags">
+    {% for p in page.parsha %}{%- assign ps = p | slugify -%}<a class="tag tag-parsha" href="{{ '/parshiyos/' | append: ps | append: '/' | relative_url }}">Parshas {{ p }}</a>{% endfor %}
+    {% if page.moed %}<a class="tag tag-moed" href="{{ '/moadim/' | relative_url }}#{{ page.moed | slugify }}">{{ page.moed }}</a>{% endif %}
+    {% if page.section == "Sippurim" %}<a class="tag tag-sippur" href="{{ '/sippurim/' | relative_url }}{% if c %}#{{ c.slug }}{% endif %}">Sippurim</a>{% endif %}
+    {% if page.section == "Hanhagos" %}<a class="tag tag-hanhagah" href="{{ '/hanhagos/' | relative_url }}{% if c %}#{{ c.slug }}{% endif %}">Hanhagos</a>{% endif %}
+    {% for s in page.subjects %}<span class="tag">{{ s }}</span>{% endfor %}
+  </div>
+  {% if page.original_pages %}<p class="meta">Original pages {{ page.original_pages }}</p>{% endif %}
+
+  <section class="prose">
+    {{ content }}
+  </section>
+
+  <nav class="pager">
+    {% if prev %}<a class="prev" href="{{ prev.url | relative_url }}">‹ {{ prev.title }}</a>{% else %}<span></span>{% endif %}
+    {% if book %}<a class="up" href="{{ book.url | relative_url }}#contents">Contents</a>{% endif %}
+    {% if next %}<a class="next" href="{{ next.url | relative_url }}">{{ next.title }} ›</a>{% else %}<span></span>{% endif %}
+  </nav>
+</article>

@@ -1,0 +1,237 @@
+/* The Lost World of Chassidus — parchment pages, midnight-blue binding, gold leaf */
+:root {
+  --paper: #f6f0e1;
+  --paper-2: #ece3cc;
+  --card: #fffaf0;
+  --ink: #23201b;
+  --ink-soft: #675b4c;
+  --binding: #1c2a44;      /* header, dark panels */
+  --accent: #2f4f7a;       /* links, headings */
+  --accent-dark: #213a5c;
+  --gold: #b08d4a;
+  --wine: #7a2e2a;
+  --green: #2e5240;
+  --rule: #d8ccb0;
+  --serif: "EB Garamond", "Frank Ruhl Libre", Georgia, "Times New Roman", serif;
+  --hebrew: "Frank Ruhl Libre", "SBL Hebrew", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { font-size: 19px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); line-height: 1.6; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; }
+h1 { font-size: 2.2rem; margin: .6rem 0 .3rem; }
+h2 { font-size: 1.45rem; margin-top: 2.2rem; border-bottom: 1px solid var(--rule); padding-bottom: .25rem; }
+h3 { font-size: 1.2rem; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
+.he { font-family: var(--hebrew); direction: rtl; unicode-bidi: isolate; }
+.he.big { font-size: 1.55rem; margin: 0 0 .4rem; text-align: left; }
+.meta { color: var(--ink-soft); font-size: .85rem; }
+.lede { font-size: 1.1rem; color: var(--ink-soft); max-width: 42em; margin: .3rem 0 1.5rem; }
+.empty { color: var(--ink-soft); font-style: italic; }
+.crumbs { font-size: .85rem; color: var(--ink-soft); margin: 1.2rem 0 0; }
+.eyebrow { margin: 0; font-size: .95rem; font-variant: small-caps; letter-spacing: .06em; }
+.pill { display: inline-block; font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; padding: .1rem .55rem; border: 1px solid var(--gold); border-radius: 999px; color: var(--gold); }
+.notice { background: #fbf3dc; border-left: 4px solid var(--gold); padding: .6rem .9rem; font-size: .9rem; }
+
+/* Header */
+.site-header { background: var(--binding); color: var(--paper); border-bottom: 4px solid var(--gold); }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; padding-top: .9rem; padding-bottom: .9rem; }
+.brand { color: var(--paper); display: flex; align-items: center; gap: .7rem; }
+.brand:hover { text-decoration: none; }
+.brand-logo { width: 52px; height: 52px; border-radius: 50%; background: var(--paper); object-fit: contain; }
+.brand-text { display: flex; flex-direction: column; }
+.brand-title { font-size: 1.4rem; font-weight: 600; letter-spacing: .02em; }
+.brand-tag { font-size: .78rem; font-style: italic; color: var(--gold); }
+.header-right { display: flex; flex-direction: column; align-items: flex-end; gap: .45rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.05rem; font-size: .92rem; }
+.site-nav a { color: var(--paper); opacity: .9; }
+.site-nav a:hover { color: #fff; opacity: 1; }
+@media (max-width: 700px) { .header-right { align-items: flex-start; } }
+main { padding-bottom: 3rem; min-height: 70vh; }
+.site-footer { border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: .8rem; padding: 1rem 0 2rem; margin-top: 2rem; }
+.site-footer a { color: var(--ink-soft); }
+
+/* Buttons */
+.btn { display: inline-block; padding: .55rem 1.3rem; background: var(--accent); color: var(--paper); border: 1px solid var(--accent); border-radius: 4px; font: inherit; font-size: .95rem; letter-spacing: .02em; cursor: pointer; }
+.btn:hover { text-decoration: none; background: var(--accent-dark); }
+.btn-outline { background: transparent; color: var(--accent); }
+.btn-outline:hover { background: var(--card); }
+.btn-buy { display: inline-block; padding: .45rem 1.1rem; background: #f0c14b; border: 1px solid #a88734; border-radius: 4px; color: #111; font-family: Arial, sans-serif; font-size: .85rem; font-weight: 600; }
+.btn-buy:hover { text-decoration: none; background: #f4d078; }
+.price { font-size: 1.15rem; font-weight: 600; }
+.soon { display: inline-block; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); border: 1px dashed var(--gold); padding: .25rem .7rem; border-radius: 4px; }
+
+/* Home */
+.hero { text-align: center; padding: 2.8rem 0 1.2rem; }
+.hero h1 { font-size: 3rem; margin-bottom: .2rem; }
+.hero .he-sub { font-family: var(--hebrew); font-size: 1.4rem; color: var(--gold); margin: 0; }
+.hero .lede { margin: .8rem auto 1.4rem; }
+.hero-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+.ornament { color: var(--gold); letter-spacing: .6em; font-size: .9rem; margin: .4rem 0; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--rule); margin: 2.6rem 0 1rem; }
+.section-head h2 { border: 0; margin: 0; padding-bottom: .25rem; font-size: 1.7rem; }
+.section-head a { font-size: .9rem; }
+.ways { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.way { display: flex; flex-direction: column; gap: .25rem; padding: 1.2rem 1.3rem; background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; color: var(--ink); }
+.way:hover { text-decoration: none; border-color: var(--gold); box-shadow: 0 2px 10px rgba(30,40,60,.08); }
+.way-title { font-size: 1.3rem; font-weight: 600; color: var(--accent); display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.way-title .he { font-weight: 400; font-size: 1.05rem; color: var(--gold); }
+.way-desc { color: var(--ink-soft); font-size: .95rem; flex: 1; }
+.way-count { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); }
+
+/* Chassidus tiles */
+.ch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .9rem; }
+.ch-tile { display: flex; flex-direction: column; gap: .1rem; padding: .9rem 1rem; background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--binding); border-radius: 4px; color: var(--ink); }
+.ch-tile:hover { text-decoration: none; border-color: var(--gold); box-shadow: 0 2px 8px rgba(30,40,60,.1); }
+.ch-name { font-size: 1.2rem; font-weight: 600; color: var(--accent); }
+.ch-tile .he { text-align: left; font-size: 1.15rem; }
+.ch-count { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); margin-top: .2rem; }
+.region h2 .he, .region h2 .meta { font-weight: 400; }
+
+/* Book cards & shelf */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { display: flex; gap: .9rem; padding: .9rem; background: var(--card); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); }
+.card:hover { text-decoration: none; border-color: var(--gold); }
+.card img, .faux-cover { width: 84px; height: 116px; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
+.card-body { display: flex; flex-direction: column; gap: .1rem; }
+.card-body .he { text-align: left; }
+.faux-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; padding: .4rem; background: var(--binding); color: var(--gold); font-size: .62rem; text-align: center; line-height: 1.2; border: 3px double var(--gold); }
+.faux-cover .he { font-size: 1.1em; direction: rtl; }
+.shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 1.2rem; }
+.shelf-book { display: flex; flex-direction: column; gap: .3rem; color: var(--ink); }
+.shelf-book:hover { text-decoration: none; }
+.shelf-book img, .shelf-book .faux-cover { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; box-shadow: 2px 3px 8px rgba(30,30,40,.25); font-size: .9rem; }
+.sb-title { font-weight: 600; line-height: 1.25; }
+.sb-sub { font-size: .78rem; color: var(--ink-soft); }
+
+/* Chassidus & sefer heads */
+.page-head { display: flex; gap: 1.6rem; align-items: flex-start; margin-top: .5rem; }
+.cover { width: 180px; box-shadow: 2px 3px 10px rgba(30,30,40,.3); flex-shrink: 0; }
+.page-head .faux-cover { width: 180px; height: 260px; font-size: 1rem; }
+.subtitle { font-size: 1.15rem; font-style: italic; color: var(--ink-soft); margin: 0 0 .4rem; }
+.author { font-size: 1.1rem; margin: .2rem 0; }
+.author .he { color: var(--ink-soft); }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: .15rem 1rem; margin: .7rem 0; font-size: .95rem; }
+.facts dt { color: var(--ink-soft); font-variant: small-caps; letter-spacing: .04em; }
+.facts dd { margin: 0; }
+.ch-badge { display: inline-flex; align-items: baseline; gap: .4rem; padding: .15rem .7rem; background: var(--binding); color: var(--paper); border-radius: 3px; font-size: .9rem; margin-bottom: .3rem; }
+.ch-badge:hover { text-decoration: none; background: var(--accent-dark); }
+.ch-badge .he { color: var(--gold); }
+
+/* Amazon box */
+.print-box { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .8rem; background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--gold); padding: .8rem 1rem; margin: 1.3rem 0; }
+.print-box .meta { display: block; }
+.pc-buy { display: flex; align-items: center; gap: .8rem; }
+
+/* Read-the-whole-sefer bar */
+.read-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 1.5rem 0 .5rem; }
+.sections-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .4rem; }
+.sec-chip { font: inherit; font-size: .85rem; padding: .2rem .75rem; background: var(--card); border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); cursor: pointer; }
+.sec-chip b { color: var(--accent); margin-left: .25rem; }
+.sec-chip.on { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.sec-chip.on b { color: var(--gold); }
+
+/* Prose */
+.prose { font-size: 1.07rem; }
+.prose p { text-align: justify; hyphens: auto; unicode-bidi: plaintext; }
+.prose blockquote { margin: 1rem 2rem; font-style: italic; }
+.prose .footnotes { font-size: .85rem; border-top: 1px solid var(--rule); margin-top: 2rem; }
+.prose h2, .prose h3 { color: var(--accent); }
+
+/* Lists */
+.dlist, .toc { padding-left: 1.3rem; }
+.dlist li, .toc li { margin: .5rem 0; }
+.dlist .meta, .toc .meta { display: block; }
+.dlist .he, .toc .he { text-align: left; }
+.dtitle { font-weight: 600; }
+.toc { font-size: 1.05rem; }
+.toc li[hidden] { display: none; }
+.snip { display: block; font-size: .85rem; color: var(--ink-soft); }
+.sub-head { margin: 1.4rem 0 .2rem; font-size: 1.1rem; }
+.sub-head .meta { font-weight: 400; }
+
+/* Tags */
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0; }
+.tag { font-size: .8rem; padding: .1rem .6rem; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--rule); color: var(--ink); }
+.tag:hover { text-decoration: none; border-color: var(--gold); }
+.tag-parsha { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+.tag-moed { background: var(--green); color: var(--paper); border-color: var(--green); }
+.tag-sippur { background: var(--wine); color: var(--paper); border-color: var(--wine); }
+.tag-hanhagah { background: var(--gold); color: #fff; border-color: var(--gold); }
+.mini { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; padding: 0 .4rem; border-radius: 3px; margin-left: .35rem; vertical-align: middle; font-weight: 400; }
+.mini.tag-parsha, .mini.tag-moed, .mini.tag-sippur, .mini.tag-hanhagah { border: 0; }
+
+/* Chips, groups */
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip { font-size: .88rem; padding: .2rem .75rem; background: var(--card); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); }
+.chip:hover { text-decoration: none; border-color: var(--gold); }
+.chip b { color: var(--accent); margin-inline-start: .25rem; direction: ltr; unicode-bidi: isolate; }
+.chip-empty { opacity: .5; }
+.group { scroll-margin-top: 1rem; }
+.group h2 .he, .group h2 .meta { font-weight: 400; }
+.focus-bar { background: #fbf3dc; border-left: 4px solid var(--gold); padding: .5rem .9rem; display: flex; justify-content: space-between; gap: 1rem; scroll-margin-top: .5rem; }
+.focus-bar[hidden] { display: none; }
+
+/* Parshiyos grid */
+.parsha-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; }
+.parsha-card { display: flex; flex-direction: column; gap: .05rem; padding: .6rem .8rem; background: var(--card); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; color: var(--ink); }
+.parsha-card:hover { text-decoration: none; border-color: var(--gold); box-shadow: 0 2px 8px rgba(30,40,60,.08); }
+.pc-name { font-weight: 600; color: var(--accent); }
+.pc-he { text-align: left; font-size: 1.05rem; }
+.pc-count { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); }
+.parsha-card.is-empty { opacity: .55; border-left-color: var(--rule); }
+.chumash h2 .meta, .chumash h2 .he { font-weight: 400; }
+
+/* Pager */
+.pager { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1rem; font-size: .95rem; }
+.pager .next { text-align: right; }
+
+/* Whole sefer */
+.fullbook { margin-top: 2rem; border-top: 3px double var(--gold); padding-top: .5rem; }
+.fullbook > summary { cursor: pointer; font-size: 1.15rem; color: var(--accent); padding: .4rem 0; }
+.fullbook .book-intro { margin-bottom: 2rem; }
+.chapter { border-top: 1px solid var(--rule); margin-top: 2rem; scroll-margin-top: 1rem; }
+.chapter > h2 { border: 0; color: var(--accent); }
+.back-top { font-size: .8rem; }
+
+/* Print editions list */
+.print-list { display: grid; gap: 1.2rem; margin: 1rem 0 2rem; }
+.print-card { display: flex; gap: 1.2rem; padding: 1rem; background: var(--card); border: 1px solid var(--rule); border-radius: 4px; }
+.print-card .pc-cover img, .print-card .pc-cover .faux-cover { width: 120px; height: 180px; object-fit: cover; box-shadow: 2px 3px 8px rgba(30,30,40,.25); font-size: .8rem; }
+.pc-body { display: flex; flex-direction: column; gap: .15rem; flex: 1; }
+.pc-body h3 { margin: 0; font-size: 1.3rem; }
+.pc-body .he { text-align: left; }
+.pc-body .pc-buy { margin-top: auto; padding-top: .6rem; }
+
+.filter { width: 100%; font: inherit; padding: .6rem .85rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--card); margin: .5rem 0 1rem; }
+
+/* Social links */
+.social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.social a { display: inline-flex; align-items: center; gap: .35rem; color: var(--paper); opacity: .85; }
+.social a:hover { opacity: 1; text-decoration: none; }
+.social svg { width: 1.05rem; height: 1.05rem; display: block; }
+.footer-follow { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin-bottom: .6rem; }
+.footer-follow > span { font-weight: 600; color: var(--ink); }
+.social-labels a { color: var(--accent); opacity: 1; font-size: .9rem; }
+
+/* Newsletter bar */
+.signup { background: var(--paper-2); border-top: 4px solid var(--gold); margin-top: 3rem; }
+.signup-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.4rem; padding-bottom: 1.4rem; }
+.signup-text { flex: 1 1 18rem; }
+.signup-text h2 { border: 0; margin: 0 0 .2rem; padding: 0; font-size: 1.35rem; }
+.signup-text p { margin: 0; color: var(--ink-soft); font-size: .95rem; }
+.signup-form { display: flex; flex: 1 1 16rem; gap: .5rem; }
+.signup-form input { flex: 1; min-width: 0; font: inherit; padding: .55rem .8rem; border: 2px solid var(--gold); border-radius: 4px; background: var(--card); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 640px) {
+  html { font-size: 17px; }
+  .hero h1 { font-size: 2.3rem; }
+  .page-head, .print-card { flex-direction: column; }
+  .cover, .page-head .faux-cover { width: 150px; }
+  .page-head .faux-cover { height: 220px; }
+  .signup-form { flex-direction: column; }
+}

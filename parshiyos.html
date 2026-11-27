@@ -1,0 +1,23 @@
+---
+title: Parsha
+permalink: /parshiyos/
+---
+<h1>By Parsha</h1>
+<p class="lede">Choose a parsha to see everything on it, from every Chassidus and every sefer in the library.</p>
+
+{% for ch in site.data.parshiyos %}
+<section class="chumash" id="{{ ch.chumash | slugify }}">
+  <h2>Sefer {{ ch.chumash }} <span class="he">{{ ch.hebrew }}</span> <span class="meta">{{ ch.english }}</span></h2>
+  <div class="parsha-grid">
+    {% for p in ch.parshiyos %}
+      {%- assign n = site.chapters | where: "parsha", p.name | size -%}
+      {%- assign slug = p.name | slugify -%}
+      <a class="parsha-card{% if n == 0 %} is-empty{% endif %}" href="{{ '/parshiyos/' | append: slug | append: '/' | relative_url }}">
+        <span class="pc-name">{{ p.name }}</span>
+        <span class="he pc-he">{{ p.hebrew }}</span>
+        <span class="pc-count">{% if n > 0 %}{{ n }}{% else %}none yet{% endif %}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

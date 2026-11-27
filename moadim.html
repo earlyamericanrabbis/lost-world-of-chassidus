@@ -1,0 +1,29 @@
+---
+title: Moadim
+permalink: /moadim/
+---
+<h1>Moadim</h1>
+<p class="lede">The Yomim Tovim and special times of the year, from Elul through Tisha B'Av, with Shabbos and Rosh Chodesh.</p>
+
+<div class="chips">
+  {% for m in site.data.moadim %}
+    {%- assign n = site.chapters | where: "moed", m.name | size -%}
+    {% if n > 0 %}<a class="chip" href="#{{ m.name | slugify }}">{{ m.name }} <span class="he">{{ m.hebrew }}</span><b>{{ n }}</b></a>{% else %}<span class="chip chip-empty">{{ m.name }} <span class="he">{{ m.hebrew }}</span></span>{% endif %}
+  {% endfor %}
+</div>
+
+<hr>
+{% include focus.html %}
+
+{%- assign total = 0 -%}
+{% for m in site.data.moadim %}
+  {%- assign items = site.chapters | where: "moed", m.name -%}
+  {% if items.size > 0 %}{%- assign total = total | plus: items.size -%}
+  {%- capture pre -%}{{ m.name | slugify }}--{%- endcapture -%}
+  <section class="group moed-group" id="{{ m.name | slugify }}">
+    <h2>{{ m.name }} <span class="he">{{ m.hebrew }}</span> <span class="meta">{{ items.size }}</span></h2>
+    {% include grouped.html items=items level=3 prefix=pre nested=true %}
+  </section>
+  {% endif %}
+{% endfor %}
+{% if total == 0 %}<p class="empty">Nothing on the moadim yet.</p>{% endif %}

@@ -1,0 +1,80 @@
+---
+title: Home
+---
+{%- assign n_ch = 0 -%}
+{%- for c in site.chassidus -%}{%- assign k = site.seforim | where: "chassidus", c.slug | size -%}{%- if k > 0 -%}{%- assign n_ch = n_ch | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign n_books = site.seforim | size -%}
+{%- assign n_parsha = site.chapters | where: "section", "Parsha" | size -%}
+{%- assign n_moed = site.chapters | where: "section", "Moed" | size -%}
+{%- assign n_sippur = site.chapters | where: "section", "Sippurim" | size -%}
+{%- assign n_hanhagah = site.chapters | where: "section", "Hanhagos" | size -%}
+
+<section class="hero">
+  <p class="he-sub" dir="rtl" lang="he">ספרי חסידות שנשכחו</p>
+  <h1>{{ site.title }}</h1>
+  <p class="ornament">✦ ✦ ✦</p>
+  <p class="lede">{{ site.description }}</p>
+  <p class="hero-actions">
+    <a class="btn" href="{{ '/chassidus/' | relative_url }}">Browse by Chassidus</a>
+    <a class="btn btn-outline" href="{{ '/seforim/' | relative_url }}">All Seforim</a>
+  </p>
+</section>
+
+{%- assign recent = site.seforim | sort: "added" | reverse -%}
+{% if recent.size > 0 %}
+<section class="home-shelf">
+  <div class="section-head">
+    <h2>On the Shelf</h2>
+    <a href="{{ '/seforim/' | relative_url }}">All {{ n_books }} seforim ›</a>
+  </div>
+  <div class="shelf">
+    {% for b in recent limit: 6 %}
+    {%- assign c = site.chassidus | where: "slug", b.chassidus | first -%}
+    <a class="shelf-book" href="{{ b.url | relative_url }}">
+      {% if b.cover %}<img src="{{ b.cover | relative_url }}" alt="Cover of {{ b.title }}">{% else %}{% include faux-cover.html b=b %}{% endif %}
+      <span class="sb-title">{{ b.title }}</span>
+      <span class="sb-sub">{% if c %}{{ c.name }}{% endif %}{% if c and b.author %} · {% endif %}{{ b.author }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="home-ways">
+  <div class="section-head">
+    <h2>Read the Library</h2>
+    <a href="{{ '/search/' | relative_url }}">Search ›</a>
+  </div>
+  <div class="ways">
+    <a class="way" href="{{ '/chassidus/' | relative_url }}">
+      <span class="way-title">By Chassidus <span class="he">חסידות</span></span>
+      <span class="way-desc">Karlin, Satmar, Polonne and the rest: each court and its seforim</span>
+      <span class="way-count">{{ n_ch }} Chassidus{% if n_ch != 1 %}im{% endif %}</span>
+    </a>
+    <a class="way" href="{{ '/seforim/' | relative_url }}">
+      <span class="way-title">By Sefer <span class="he">ספרים</span></span>
+      <span class="way-desc">Read a sefer from cover to cover, the whole book on one page</span>
+      <span class="way-count">{{ n_books }} seforim</span>
+    </a>
+    <a class="way" href="{{ '/parshiyos/' | relative_url }}">
+      <span class="way-title">By Parsha <span class="he">פרשה</span></span>
+      <span class="way-desc">This week's parsha, from every Chassidus and every sefer</span>
+      <span class="way-count">{{ n_parsha }} on the parsha</span>
+    </a>
+    <a class="way" href="{{ '/moadim/' | relative_url }}">
+      <span class="way-title">Moadim <span class="he">מועדים</span></span>
+      <span class="way-desc">Elul through Tisha B'Av, Shabbos and Rosh Chodesh</span>
+      <span class="way-count">{{ n_moed }} on the moadim</span>
+    </a>
+    <a class="way" href="{{ '/sippurim/' | relative_url }}">
+      <span class="way-title">Sippurim <span class="he">סיפורים</span></span>
+      <span class="way-desc">Stories of the Rebbes and their Chassidim</span>
+      <span class="way-count">{{ n_sippur }} stor{% if n_sippur == 1 %}y{% else %}ies{% endif %}</span>
+    </a>
+    <a class="way" href="{{ '/hanhagos/' | relative_url }}">
+      <span class="way-title">Hanhagos <span class="he">הנהגות</span></span>
+      <span class="way-desc">The practices, customs and daily conduct of the Tzaddikim</span>
+      <span class="way-count">{{ n_hanhagah }} section{% if n_hanhagah != 1 %}s{% endif %}</span>
+    </a>
+  </div>
+</section>

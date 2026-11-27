@@ -1,0 +1,25 @@
+---
+title: Seforim
+permalink: /seforim/
+---
+<h1>All Seforim</h1>
+<p class="lede">Every sefer in the library, by Chassidus. Each one can be read in full on a single page.</p>
+{%- assign chs = site.chassidus | sort: "name" -%}
+{%- assign shown = 0 -%}
+{% for c in chs %}
+  {%- assign books = site.seforim | where: "chassidus", c.slug | sort: "title" -%}
+  {% if books.size > 0 %}{%- assign shown = shown | plus: books.size -%}
+  <section class="group" id="{{ c.slug }}">
+    <h2><a href="{{ c.url | relative_url }}">{{ c.name }}</a> <span class="he">{{ c.hebrew_name }}</span></h2>
+    <div class="cards">{% for b in books %}{% include sefer-card.html b=b %}{% endfor %}</div>
+  </section>
+  {% endif %}
+{% endfor %}
+{%- assign loose = site.seforim | where_exp: "b", "b.chassidus == nil" | sort: "title" -%}
+{% if loose.size > 0 %}{%- assign shown = shown | plus: loose.size -%}
+<section class="group" id="unidentified">
+  <h2>Chassidus not yet identified</h2>
+  <div class="cards">{% for b in loose %}{% include sefer-card.html b=b %}{% endfor %}</div>
+</section>
+{% endif %}
+{% if shown == 0 %}<p class="empty">No seforim have been added yet.</p>{% endif %}

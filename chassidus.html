@@ -1,0 +1,36 @@
+---
+title: Chassidus
+permalink: /chassidus/
+---
+<h1>By Chassidus</h1>
+<p class="lede">Each Chassidus, its founder and the seforim of its Rebbes and Chassidim, arranged by region.</p>
+<input id="chq" class="filter" type="search" placeholder="Find a Chassidus…" aria-label="Find a Chassidus">
+
+{%- assign all = site.chassidus | sort: "name" -%}
+{%- assign used = "" | split: "" -%}
+{% for r in site.data.regions %}
+  {%- assign list = all | where: "region", r.name -%}
+  {% if list.size > 0 %}
+  <section class="region group" id="{{ r.name | slugify }}">
+    <h2>{{ r.name }} <span class="he">{{ r.hebrew }}</span></h2>
+    <div class="ch-grid">{% for c in list %}{% include chassidus-tile.html c=c %}{%- assign used = used | push: c.slug -%}{% endfor %}</div>
+  </section>
+  {% endif %}
+{% endfor %}
+{%- assign rest = "" | split: "" -%}
+{%- for c in all -%}{%- unless used contains c.slug -%}{%- assign rest = rest | push: c -%}{%- endunless -%}{%- endfor -%}
+{% if rest.size > 0 %}
+<section class="region group" id="other">
+  <h2>{% if used.size > 0 %}Other{% else %}All{% endif %}</h2>
+  <div class="ch-grid">{% for c in rest %}{% include chassidus-tile.html c=c %}{% endfor %}</div>
+</section>
+{% endif %}
+{% if all.size == 0 %}<p class="empty">No Chassidus pages yet.</p>{% endif %}
+
+<script>
+document.getElementById('chq').addEventListener('input', function () {
+  var q = this.value.toLowerCase().trim();
+  document.querySelectorAll('.ch-tile').forEach(function (t) { t.hidden = q && t.textContent.toLowerCase().indexOf(q) === -1; });
+  document.querySelectorAll('.region').forEach(function (s) { s.hidden = !s.querySelector('.ch-tile:not([hidden])'); });
+});
+</script>

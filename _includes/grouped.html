@@ -1,0 +1,42 @@
+{%- comment -%}
+  Lists chapters grouped by Chassidus, then by sefer.
+  include.items  = the chapters to list
+  include.prefix = text put before each group's id (optional)
+  include.level  = heading level for the Chassidus name (2 or 3)
+{%- endcomment -%}
+{%- assign items = include.items -%}
+{%- assign lvl = include.level | default: 2 -%}
+{%- assign sub = lvl | plus: 1 -%}
+{%- assign chs = site.chassidus | sort: "name" -%}
+{%- for c in chs -%}
+  {%- assign cbooks = site.seforim | where: "chassidus", c.slug | sort: "title" -%}
+  {%- assign ccount = 0 -%}
+  {%- for b in cbooks -%}{%- assign n = items | where: "sefer", b.slug | size -%}{%- assign ccount = ccount | plus: n -%}{%- endfor -%}
+  {%- if ccount > 0 %}
+  <section class="{% if include.nested %}subgroup{% else %}group{% endif %}" id="{{ include.prefix }}{{ c.slug }}">
+    <h{{ lvl }}><a href="{{ c.url | relative_url }}">{{ c.name }}</a>{% if c.hebrew_name %} <span class="he">{{ c.hebrew_name }}</span>{% endif %} <span class="meta">{{ ccount }}</span></h{{ lvl }}>
+    {%- for b in cbooks -%}
+      {%- assign bi = items | where: "sefer", b.slug | sort: "order" -%}
+      {%- if bi.size > 0 %}
+      <h{{ sub }} class="sub-head"><a href="{{ b.url | relative_url }}"><em>{{ b.title }}</em></a>{% if b.author %} <span class="meta">{{ b.author }}</span>{% endif %}</h{{ sub }}>
+      <ul class="dlist">{% for d in bi %}{% include chapter-li.html d=d badge=include.badge %}{% endfor %}</ul>
+      {%- endif -%}
+    {%- endfor %}
+  </section>
+  {%- endif -%}
+{%- endfor -%}
+{%- assign loose = site.seforim | where_exp: "b", "b.chassidus == nil" | sort: "title" -%}
+{%- assign lcount = 0 -%}
+{%- for b in loose -%}{%- assign n = items | where: "sefer", b.slug | size -%}{%- assign lcount = lcount | plus: n -%}{%- endfor -%}
+{%- if lcount > 0 %}
+  <section class="{% if include.nested %}subgroup{% else %}group{% endif %}" id="{{ include.prefix }}unidentified">
+    <h{{ lvl }}>Chassidus not yet identified <span class="meta">{{ lcount }}</span></h{{ lvl }}>
+    {%- for b in loose -%}
+      {%- assign bi = items | where: "sefer", b.slug | sort: "order" -%}
+      {%- if bi.size > 0 %}
+      <h{{ sub }} class="sub-head"><a href="{{ b.url | relative_url }}"><em>{{ b.title }}</em></a>{% if b.author %} <span class="meta">{{ b.author }}</span>{% endif %}</h{{ sub }}>
+      <ul class="dlist">{% for d in bi %}{% include chapter-li.html d=d badge=include.badge %}{% endfor %}</ul>
+      {%- endif -%}
+    {%- endfor %}
+  </section>
+{%- endif -%}

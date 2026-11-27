@@ -1,0 +1,208 @@
+# Editor settings for /admin (Sveltia CMS). Field names must match the site's page fields.
+backend:
+  name: github
+  repo: earlyamericanrabbis/lost-world-of-chassidus
+  branch: main
+site_url: https://earlyamericanrabbis.github.io/lost-world-of-chassidus
+display_url: https://earlyamericanrabbis.github.io/lost-world-of-chassidus
+media_folder: assets/images/covers
+public_folder: /assets/images/covers
+collections:
+
+- name: chassidus
+  label: Chassidus
+  label_singular: Chassidus
+  folder: _chassidus
+  create: true
+  extension: md
+  format: frontmatter
+  slug: '{{name}}'
+  identifier_field: name
+  summary: '{{name}}  ·  {{region}}'
+  sortable_fields: [name, region]
+  media_folder: /assets/images/chassidus
+  public_folder: /assets/images/chassidus
+  fields:
+  - { name: name, label: Name, widget: string, hint: "e.g. Karlin, Satmar, Polonne" }
+  - { name: hebrew_name, label: Hebrew name, widget: string, required: false, hint: "e.g. קרלין" }
+  - { name: also_known_as, label: Other spellings, widget: list, required: false, hint: "e.g. Poloyne, Polnoye — helps search" }
+  - { name: founder, label: Founder, widget: string, required: false }
+  - { name: founder_hebrew, label: Founder (Hebrew), widget: string, required: false }
+  - { name: town, label: Town, widget: string, required: false }
+  - name: region
+    label: Region
+    widget: select
+    required: false
+    options:
+    - Volhynia & Podolia
+    - Poland
+    - Galicia
+    - Hungary & Romania
+    - Lithuania & White Russia
+    - Eretz Yisrael
+    - America
+  - { name: period, label: Period, widget: string, required: false, hint: "e.g. 1760s–present" }
+  - { name: descended_from, label: Branch of, widget: string, required: false, hint: "e.g. Talmidim of the Maggid of Mezritch" }
+  - { name: image, label: Picture, widget: image, required: false }
+  - { name: image_caption, label: Picture caption, widget: string, required: false }
+  - { name: body, label: About this Chassidus, widget: markdown, required: false }
+
+- name: seforim
+  label: Seforim
+  label_singular: Sefer
+  folder: _seforim
+  create: true
+  extension: md
+  format: frontmatter
+  slug: '{{title}}'
+  identifier_field: title
+  summary: '{{title}}  ·  {{author}}'
+  sortable_fields: [title, year, added]
+  view_filters:
+  - { label: Has an Amazon link, field: amazon, pattern: '.' }
+  fields:
+  - { name: title, label: English title, widget: string, hint: "Transliterated, e.g. Toldos Yaakov Yosef" }
+  - { name: hebrew_title, label: Hebrew title, widget: string, required: false }
+  - { name: subtitle, label: Subtitle, widget: string, required: false, hint: "e.g. an English rendering of the title" }
+  - name: chassidus
+    label: Chassidus
+    widget: relation
+    collection: chassidus
+    value_field: '{{slug}}'
+    search_fields: [name, also_known_as, hebrew_name]
+    display_fields: [name]
+    required: false
+    hint: Leave blank if not yet known — the sefer then shows under "Chassidus not yet identified"
+  - { name: author, label: Author, widget: string, required: false, hint: "e.g. Rabbi Yaakov Yosef of Polonne" }
+  - { name: author_hebrew, label: Author (Hebrew), widget: string, required: false }
+  - { name: author_dates, label: Author's years, widget: string, required: false, hint: "e.g. c. 1710–1784" }
+  - { name: first_printed, label: First printed (city, year), widget: string, required: false }
+  - { name: year, label: Year first printed, widget: number, value_type: int, required: false }
+  - { name: translator, label: Translated by, widget: string, required: false }
+  - { name: added, label: Date added to the site, widget: datetime, time_format: false, date_format: YYYY-MM-DD, format: YYYY-MM-DD, required: false, hint: "Newest seforim show first on the home page" }
+  - { name: cover, label: Cover image, widget: image, required: false }
+  - { name: status, label: Status note, widget: string, required: false, hint: "e.g. Translation in progress" }
+  - { name: in_print, label: Show the Print edition box, widget: boolean, default: true, hint: "Off hides the Amazon box and keeps the sefer off the Print Editions page" }
+  - { name: amazon, label: Amazon link, widget: string, required: false, hint: "With a link: Buy on Amazon. Without: Coming soon to Amazon." }
+  - { name: price, label: Price, widget: string, required: false, hint: "e.g. $24.99" }
+  - { name: format, label: Format, widget: string, required: false, hint: "Paperback, Hardcover..." }
+  - { name: pages, label: Number of pages, widget: string, required: false }
+  - { name: isbn, label: ISBN, widget: string, required: false }
+  - { name: blurb, label: Blurb for the Print Editions page, widget: text, required: false }
+  - { name: body, label: Introduction, widget: markdown, required: false }
+
+- name: chapters
+  label: Sections of text
+  label_singular: Section
+  folder: _chapters
+  create: true
+  extension: md
+  format: frontmatter
+  path: '{{sefer}}/{{order}}-{{slug}}'
+  slug: '{{title}}'
+  identifier_field: title
+  summary: '{{sefer}} · {{order}}. {{title}}'
+  sortable_fields: [sefer, order, title]
+  fields:
+  - { name: title, label: Title, widget: string }
+  - { name: hebrew_title, label: Hebrew title, widget: string, required: false }
+  - name: sefer
+    label: Sefer
+    widget: relation
+    collection: seforim
+    value_field: '{{slug}}'
+    search_fields: [title, hebrew_title]
+    display_fields: [title]
+  - { name: order, label: Position in the sefer, widget: number, value_type: int }
+  - name: section
+    label: Section
+    widget: select
+    required: false
+    options: [Parsha, Moed, Sippurim, Hanhagos, Introduction, Other]
+  - name: parsha
+    label: Parsha
+    widget: select
+    multiple: true
+    required: false
+    options:
+    - Bereishis
+    - Noach
+    - Lech Lecha
+    - Vayeira
+    - Chayei Sarah
+    - Toldos
+    - Vayeitzei
+    - Vayishlach
+    - Vayeishev
+    - Mikeitz
+    - Vayigash
+    - Vayechi
+    - Shemos
+    - Va'eira
+    - Bo
+    - Beshalach
+    - Yisro
+    - Mishpatim
+    - Terumah
+    - Tetzaveh
+    - Ki Sisa
+    - Vayakhel
+    - Pekudei
+    - Vayikra
+    - Tzav
+    - Shemini
+    - Tazria
+    - Metzora
+    - Acharei Mos
+    - Kedoshim
+    - Emor
+    - Behar
+    - Bechukosai
+    - Bamidbar
+    - Nasso
+    - Beha'aloscha
+    - Shelach
+    - Korach
+    - Chukas
+    - Balak
+    - Pinchas
+    - Matos
+    - Masei
+    - Devarim
+    - Va'eschanan
+    - Eikev
+    - Re'eh
+    - Shoftim
+    - Ki Seitzei
+    - Ki Savo
+    - Nitzavim
+    - Vayeilech
+    - Ha'azinu
+    - V'zos HaBerachah
+  - name: moed
+    label: Moed
+    widget: select
+    required: false
+    options:
+    - Elul
+    - Rosh Hashana
+    - Aseres Yemei Teshuvah
+    - Yom Kippur
+    - Sukkos
+    - Shemini Atzeres & Simchas Torah
+    - Chanukah
+    - Asarah B'Teves
+    - Tu B'Shvat
+    - Arba Parshiyos
+    - Purim
+    - Shabbos HaGadol
+    - Pesach
+    - Sefiras HaOmer
+    - Lag BaOmer
+    - Shavuos
+    - The Three Weeks & Tisha B'Av
+    - Shabbos
+    - Rosh Chodesh
+  - { name: subjects, label: Subjects, widget: list, required: false }
+  - { name: original_pages, label: Original pages, widget: string, required: false }
+  - { name: body, label: Text, widget: markdown }

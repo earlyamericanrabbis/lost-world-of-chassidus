@@ -1,0 +1,11 @@
+{%- comment -%} Chips to jump to one Chassidus on a listing page. include.items = chapters {%- endcomment -%}
+{%- assign items = include.items -%}
+<div class="chips">
+{%- assign chs = site.chassidus | sort: "name" -%}
+{%- for c in chs -%}
+  {%- assign cbooks = site.seforim | where: "chassidus", c.slug -%}
+  {%- assign ccount = 0 -%}
+  {%- for b in cbooks -%}{%- assign n = items | where: "sefer", b.slug | size -%}{%- assign ccount = ccount | plus: n -%}{%- endfor -%}
+  {%- if ccount > 0 %}<a class="chip" href="#{{ c.slug }}">{{ c.name }} <span class="he">{{ c.hebrew_name }}</span><b>{{ ccount }}</b></a>{% endif -%}
+{%- endfor %}
+</div>

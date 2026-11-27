@@ -1,0 +1,13 @@
+{%- assign b = include.b -%}
+{%- assign c = site.chassidus | where: "slug", b.chassidus | first -%}
+{%- assign n = site.chapters | where: "sefer", b.slug | size -%}
+<a class="card" href="{{ b.url | relative_url }}">
+  {% if b.cover %}<img src="{{ b.cover | relative_url }}" alt="">{% else %}{% include faux-cover.html b=b %}{% endif %}
+  <span class="card-body">
+    <strong><em>{{ b.title }}</em></strong>
+    {% if b.hebrew_title %}<span class="he">{{ b.hebrew_title }}</span>{% endif %}
+    {% if b.author %}<span class="meta">{{ b.author }}</span>{% endif %}
+    {% if include.show_chassidus and c %}<span class="meta">{{ c.name }}</span>{% endif %}
+    <span class="meta">{% if b.first_printed %}{{ b.first_printed }}{% endif %}{% if n > 0 %}{% if b.first_printed %} · {% endif %}{{ n }} section{% if n != 1 %}s{% endif %}{% endif %}</span>
+  </span>
+</a>

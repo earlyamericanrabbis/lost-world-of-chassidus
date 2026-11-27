@@ -1,0 +1,112 @@
+---
+layout: default
+---
+{%- assign c = nil -%}{%- if page.chassidus -%}{%- assign c = site.chassidus | where: "slug", page.chassidus | first -%}{%- endif -%}
+{%- assign items = site.chapters | where: "sefer", page.slug | sort: "order" -%}
+{%- assign n_parsha = items | where: "section", "Parsha" | size -%}
+{%- assign n_moed = items | where: "section", "Moed" | size -%}
+{%- assign n_sippur = items | where: "section", "Sippurim" | size -%}
+{%- assign n_hanhagah = items | where: "section", "Hanhagos" | size -%}
+<article class="sefer">
+  <p class="crumbs"><a href="{{ '/chassidus/' | relative_url }}">Chassidus</a> ›{% if c %} <a href="{{ c.url | relative_url }}">{{ c.name }}</a> ›{% endif %}</p>
+
+  <div class="page-head">
+    {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="Cover of {{ page.title }}">{% else %}{% include faux-cover.html b=page %}{% endif %}
+    <div>
+      {% if c %}<a class="ch-badge" href="{{ c.url | relative_url }}">Chassidus {{ c.name }}{% if c.hebrew_name %} <span class="he">{{ c.hebrew_name }}</span>{% endif %}</a>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {% if page.hebrew_title %}<p class="he big">{{ page.hebrew_title }}</p>{% endif %}
+      {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+      {% if page.author %}<p class="author">{{ page.author }}{% if page.author_hebrew %} · <span class="he">{{ page.author_hebrew }}</span>{% endif %}</p>{% endif %}
+      <dl class="facts">
+        {% if page.author_dates %}<dt>Author</dt><dd>{{ page.author_dates }}</dd>{% endif %}
+        {% if page.first_printed %}<dt>First printed</dt><dd>{{ page.first_printed }}</dd>{% endif %}
+        {% if page.translator %}<dt>Translated by</dt><dd>{{ page.translator }}</dd>{% endif %}
+        {% if items.size > 0 %}<dt>Online</dt><dd>{{ items.size }} section{% if items.size != 1 %}s{% endif %}</dd>{% endif %}
+      </dl>
+      {% if page.status %}<span class="pill">{{ page.status }}</span>{% endif %}
+    </div>
+  </div>
+
+  {% unless page.in_print == false %}
+  <aside class="print-box">
+    <div>
+      <strong>Print edition</strong>
+      <span class="meta">{%- assign parts = "" | split: "" -%}{%- if page.format -%}{%- assign parts = parts | push: page.format -%}{%- endif -%}{%- if page.pages -%}{%- capture pg -%}{{ page.pages }} pages{%- endcapture -%}{%- assign parts = parts | push: pg -%}{%- endif -%}{%- if page.isbn -%}{%- capture ib -%}ISBN {{ page.isbn }}{%- endcapture -%}{%- assign parts = parts | push: ib -%}{%- endif -%}{% if parts.size > 0 %}{{ parts | join: " · " }}{% else %}The English translation in print{% endif %}</span>
+    </div>
+    {% if page.amazon %}
+      <div class="pc-buy">{% if page.price %}<span class="price">{{ page.price }}</span>{% endif %}<a class="btn-buy" href="{{ page.amazon }}" target="_blank" rel="noopener">Buy on Amazon</a></div>
+    {% else %}
+      <span class="soon">Coming soon to Amazon</span>
+    {% endif %}
+  </aside>
+  {% endunless %}
+
+  <section class="prose">
+    {{ content }}
+  </section>
+
+  {% if items.size > 0 %}
+  <div class="read-bar">
+    <a class="btn" href="#whole" id="open-whole">Read the whole sefer</a>
+    <span class="meta">or choose a section below</span>
+  </div>
+
+  <h2 id="contents">Contents</h2>
+  <div class="sections-bar" role="group" aria-label="Show only">
+    <button class="sec-chip on" data-sec="">All<b>{{ items.size }}</b></button>
+    {% if n_parsha > 0 %}<button class="sec-chip" data-sec="Parsha">Parsha<b>{{ n_parsha }}</b></button>{% endif %}
+    {% if n_moed > 0 %}<button class="sec-chip" data-sec="Moed">Moadim<b>{{ n_moed }}</b></button>{% endif %}
+    {% if n_sippur > 0 %}<button class="sec-chip" data-sec="Sippurim">Sippurim<b>{{ n_sippur }}</b></button>{% endif %}
+    {% if n_hanhagah > 0 %}<button class="sec-chip" data-sec="Hanhagos">Hanhagos<b>{{ n_hanhagah }}</b></button>{% endif %}
+  </div>
+  <ol class="toc">
+    {% for d in items %}
+    <li data-sec="{{ d.section }}"><a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.hebrew_title %} <span class="he">{{ d.hebrew_title }}</span>{% endif %}{% include section-mini.html d=d %}
+      {%- assign bits = "" | split: "" -%}
+      {%- if d.parsha -%}{%- capture x -%}Parshas {{ d.parsha | join: " & " }}{%- endcapture -%}{%- assign bits = bits | push: x -%}{%- endif -%}
+      {%- if d.moed -%}{%- assign bits = bits | push: d.moed -%}{%- endif -%}
+      {% if bits.size > 0 %}<span class="meta">{{ bits | join: " · " }}</span>{% endif %}</li>
+    {% endfor %}
+  </ol>
+
+  <details class="fullbook" id="whole">
+    <summary>The whole sefer on one page</summary>
+    {%- for d in items -%}
+      {%- assign pre = d.slug | append: "-" -%}
+      {%- assign q_fn = '"' | append: pre | append: 'fn:' -%}
+      {%- assign h_fn = '"#' | append: pre | append: 'fn:' -%}
+      {%- assign q_ref = '"' | append: pre | append: 'fnref:' -%}
+      {%- assign h_ref = '"#' | append: pre | append: 'fnref:' -%}
+    <section class="chapter prose" id="{{ d.slug }}">
+      <h2>{{ d.title }}</h2>
+      {% if d.hebrew_title %}<p class="he big">{{ d.hebrew_title }}</p>{% endif %}
+      {{ d.content | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref }}
+      <p class="back-top"><a href="#contents">↑ Contents</a></p>
+    </section>
+    {%- endfor %}
+  </details>
+  {% else %}
+  <p class="empty">The text of this sefer has not been added yet.</p>
+  {% endif %}
+</article>
+
+<script>
+(function () {
+  var whole = document.getElementById('whole');
+  var btn = document.getElementById('open-whole');
+  function openWhole() { if (whole) whole.open = true; }
+  if (btn) btn.addEventListener('click', openWhole);
+  if (location.hash === '#whole' || (location.hash && whole && whole.querySelector(location.hash.replace(/[^#\w-]/g, '')))) openWhole();
+
+  var chips = document.querySelectorAll('.sec-chip');
+  var rows = document.querySelectorAll('.toc li[data-sec]');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.toggle('on', c === chip); });
+      var s = chip.getAttribute('data-sec');
+      rows.forEach(function (r) { r.hidden = s && r.getAttribute('data-sec') !== s; });
+    });
+  });
+})();
+</script>

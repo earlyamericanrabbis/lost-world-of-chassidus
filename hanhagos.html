@@ -1,0 +1,15 @@
+---
+title: Hanhagos
+permalink: /hanhagos/
+---
+{%- assign items = site.chapters | where: "section", "Hanhagos" -%}
+<h1>Hanhagos <span class="he">הנהגות</span></h1>
+<p class="lede">The practices, customs and daily conduct of the Tzaddikim, gathered from the seforim.</p>
+{% if items.size == 0 %}
+<p class="empty">No hanhagos yet.</p>
+{% else %}
+{% include chassidus-chips.html items=items %}
+<hr>
+{% include focus.html %}
+{% include grouped.html items=items level=2 %}
+{% endif %}

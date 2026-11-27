@@ -1,0 +1,3 @@
+{%- assign d = include.d -%}
+<li><a class="dtitle" href="{{ d.url | relative_url }}">{{ d.title }}</a>{% if d.hebrew_title %} <span class="he">{{ d.hebrew_title }}</span>{% endif %}{% if include.badge %}{% include section-mini.html d=d %}{% endif %}
+  {% if include.meta and include.meta != "" %}<span class="meta">{{ include.meta }}</span>{% endif %}</li>

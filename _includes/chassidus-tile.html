@@ -1,0 +1,8 @@
+{%- assign c = include.c -%}
+{%- assign k = site.seforim | where: "chassidus", c.slug | size -%}
+<a class="ch-tile" href="{{ c.url | relative_url }}">
+  <span class="ch-name">{{ c.name }}</span>
+  {% if c.hebrew_name %}<span class="he">{{ c.hebrew_name }}</span>{% endif %}
+  {% if c.founder %}<span class="meta">{{ c.founder }}</span>{% endif %}
+  <span class="ch-count">{% if k > 0 %}{{ k }} sefer{% if k != 1 %}im{% endif %}{% else %}none yet{% endif %}</span>
+</a>
