@@ -14,7 +14,7 @@ whole_page: true
 in_print: false
 ---
 
-*Tzafnas Paneach* is Rabbi Yaakov Yosef of Polonne's sefer on Sefer Shemos, from Parshas Shemos through Pekudei. It is a companion to his *Toldos Yaakov Yosef* and *Ben Porat Yosef*.
+*Tzafnas Paneach* is Rabbi Yaakov Yosef of Polonne's sefer on Sefer Shemos, from Parshas Shemos through Pekudei. It is a companion to his *Toldos Yaakov Yosef* and *Ben Poras Yosef*.
 
 ### Translator's Note
 

@@ -1,5 +1,5 @@
 ---
-title: "Beit Aharon"
+title: "Beis Aharon"
 hebrew_title: בית אהרן
 chassidus: karlin
 author: Rabbi Aharon II of Karlin, with teachings of his forefathers
@@ -12,7 +12,7 @@ whole_page: true
 in_print: false
 ---
 
-*Beit Aharon* gathers the Torah of the Karliner dynasty in one volume. At its heart are the teachings of Rabbi Aharon II of Karlin on the parsha and the moadim, printed after his passing. With them come the hanhagos and writings of his forefathers: Rabbi Aharon HaGadol of Karlin, including his Shabbos zemer *Yah Achsof*, his great Viduy and his Tzava'ah, and Rabbi Asher I of Stolin, together with the hanhagos of Rabbi Asher II of Stolin and the letters of the Rebbes.
+*Beis Aharon* gathers the Torah of the Karliner dynasty in one volume. At its heart are the teachings of Rabbi Aharon II of Karlin on the parsha and the moadim, printed after his passing. With them come the hanhagos and writings of his forefathers: Rabbi Aharon HaGadol of Karlin, including his Shabbos zemer *Yah Achsof*, his great Viduy and his Tzava'ah, and Rabbi Asher I of Stolin, together with the hanhagos of Rabbi Asher II of Stolin and the letters of the Rebbes.
 
 Most of the teachings, as the title page says, concern the service of the heart, which is tefillah.
 
