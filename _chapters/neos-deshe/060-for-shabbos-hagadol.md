@@ -1,0 +1,21 @@
+---
+title: "For Shabbos HaGadol"
+hebrew_title: "לשבת הגדול"
+sefer: neos-deshe
+order: 60
+section: Moed
+rebbe: "R' Shmuel Dov Asher Leiner"
+moed: "Shabbos HaGadol"
+prev_url: /seforim/neos-deshe/059-parshas-hachodesh/
+prev_title: "Parshas HaChodesh"
+next_url: /seforim/neos-deshe/061-for-pesach/
+next_title: "For Pesach"
+---
+
+The matter of why the Shabbos before Pesach is called Shabbos HaGadol (the Great Shabbos) is as it is stated in the Talmud Pesachim 118a): "Why is it called the Great Hallel? Because the Holy One, blessed be He,
+
+sits in the heights of the universe and provides sustenance from the horns of wild oxen, etc." And to understand why it describes the Holy One, blessed be He, here as "sitting in the heights of the universe," is not the whole earth full of His glory, and as it is written Devarim 4:39): "And you shall know this day, etc., there is none else"? Rather, to this is juxtaposed there in the Talmud: "And why are there twenty-six mentions of 'for His lovingkindness endures forever'? Corresponding to the twenty-six generations before the giving of the Torah, etc., whom He sustained through His lovingkindness." For before the giving of the Torah, Hashem, may He be blessed, was called "Supreme" and "He who sits in the heights of the universe," because His sovereignty was not yet recognizable on earth, since the complete revelation of Divinity in this world occurred only at the receiving of the Torah. And this is the meaning of "and He sustained them through His lovingkindness," meaning even without human action, service, and the fulfillment of His commandments, may He be blessed. And this is the allusion to the Name Havayah, blessed be He, for the Name Adonai alludes to Divine service, that a person must walk in awe and serve before Him through fulfilling His commandments, whereas the Name Havayah alludes to what is written Iyov 35:7): "If you are righteous, what do you give Him, etc.?" And this is why He is called "Supreme" and is also called "Great," as mentioned above, and as it is written regarding our father Avraham, peace be upon him, that initially he said Bereishis 24:3): "And I will make you swear by Hashem, God of the heaven and God of the earth," and afterward he said verse 7): "God of the heaven," and as Rashi, of blessed memory, explained there, for he was the first to make known to all inhabitants of the world that there is a Creator and Guide of the world, and His sovereignty rules over all. Yet the primary revelation was at the receiving of the Torah, as mentioned above,
+
+and as it is stated in the Midrash Bereishis Rabbah 19:7): "The primary dwelling of the Divine Presence was in the lower realms; when the first man sinned, the Shechinah withdrew to the first firmament, etc., until Moshe came and brought it back down to earth," as it is written Shemos 19:20): "And Hashem descended upon Mount Sinai, etc." We learn from this that prior to the receiving of the Torah, Hashem, may He be blessed, was called "Supreme," "He who sits in the heights of the universe," and this is the appellation "Great," as mentioned above.
+
+Now behold, it is stated in the Midrash Yalkut Shimoni, Shemos 187): "Rabbi Yitzchak said: The Torah should have begun only from 'This month shall be for you'" ibid. 12:2), "for it is the first mitzvah that Israel was commanded, etc." Thus it emerges that the taking of the Pesach lamb was the very first step toward receiving the Torah, and from that hour onward Hashem, may He be blessed, was called "God of the earth," whereas prior to this Hashem, may He be blessed, was still called "Supreme," which is the meaning of the appellation "Great," as mentioned above. And it is stated in Tractate Shabbos 87a) that in that year Pesach fell on a Friday, so it emerges that the taking of the Pesach offering was on Sunday (or Shabbos, the tenth of Nisan), and on the Shabbos prior to this Hashem, may He be blessed, was still called "Supreme" and "Great." Therefore we call it Shabbos HaGadol, because at that moment it was still within the attribute of "Great," which alludes to the state before receiving the commandments, when Hashem, may He be blessed, was still called "Supreme," as mentioned above.

@@ -1,0 +1,19 @@
+---
+title: "Shavuos, 5642, First Night of Shavuos"
+hebrew_title: "תרמב ליל ראשון"
+sefer: toras-emes
+order: 185
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Shavuos"
+prev_url: /seforim/toras-emes/184-shavuos-5641-first-night-of-shavuos/
+prev_title: "Shavuos, 5641, First Night of Shavuos"
+next_url: /seforim/toras-emes/186-the-first-day-of-shavuos/
+next_title: "The First Day of Shavuos"
+---
+
+The Giving of the Torah is the root of healing, as is known from the Midrashim that at the Giving of the Torah they were all healed. For behold, it is known that the foundation of the creation of the world was from the aspect of lovingkindness: the world is built with lovingkindness. For there was no arousal then on the part of any recipient, since none existed yet in the world, solely because He delights in lovingkindness,
+
+in that the will of the Name, blessed be He, was to bestow goodness and lovingkindness, and the primary intent was for Israel, for Israel arose in thought. And the aspect of the bestowal of lovingkindness was a branch of the aspect of Wisdom, and from this came the very beginning of creation, as is known from the Targum on the word Bereishis: With Wisdom. And certainly if the world had remained under that mode of governance, there would have been no need in the world for any Torah or commandments, for nature would have inclined solely toward goodness and lovingkindness. Indeed, it was also His will from the time of creation that governance should also proceed through the Torah, which is from the aspect of might and commandment on the part of the recipient's arousal; and this is the concept that the Torah issues forth from might. And specifically through this is there endurance and stability for the bestowal of lovingkindness that stems from creation. And therefore it was necessary for there to be some disruption of the order, so that the Giving of the Torah would come as healing and rectification from the side of the recipient, and through this the lovingkindnesses would endure. And the root of this aspect of might has its source in Understanding, as it is stated: I am Understanding, might is Mine.
+
+And one may say that to this alludes the verse: And you shall count for yourselves, and so forth, seven weeks, and so forth, until the morrow of the seventh week you shall count fifty days. And as is known, there are forty-nine gates into which the aspect of the bestowal of lovingkindnesses expands. And when Israel sanctify and purify the influx of the forty-nine gates in holiness, they reach the fiftieth gate, which is the Source, and that is Understanding, as is known. And this is the very sanctity of this festival on the fiftieth day, the Season of the Giving of our Torah. For on the very fiftieth day the souls of Israel enter the fiftieth gate, which is the source of Understanding, and it is the aspect of the Torah issuing forth from might. And through this, endurance is established for all the influxes of the forty-nine gates that were sanctified on the part of the recipient. And this is: And you shall offer a new meal offering to the Lord; for all offerings are a matter of gratification, as it were, above, aroused by the recipient, as it is written: a fire offering of pleasing aroma to the Lord. And it is also known that even regarding gratification, when it occurs continuously, the delight is not as intense. However, here it is stated: And you shall offer a new meal offering. That is, each and every year, upon the arrival of this holy festival, the Season of the Giving of our Torah, a brand new gratification is renewed before Him, blessed be He, as it were, from the collective souls of Israel. For this is the meaning of the minchah offering, an expression of gratification, aroused before Him, blessed be He, by the renewal of the recipient's will.

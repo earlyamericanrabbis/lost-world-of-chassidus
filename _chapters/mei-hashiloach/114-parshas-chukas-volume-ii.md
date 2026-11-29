@@ -1,0 +1,17 @@
+---
+title: "Parshas Chukas (Volume II)"
+hebrew_title: "חלק ב, ספר במדבר, פרשת חקת"
+sefer: mei-hashiloach
+order: 114
+section: Parsha
+rebbe: "R' Mordechai Yosef of Izhbitz (the Mei HaShiloach)"
+parsha: "Chukas"
+prev_url: /seforim/mei-hashiloach/113-parshas-korach-volume-ii/
+prev_title: "Parshas Korach (Volume II)"
+next_url: /seforim/mei-hashiloach/115-parshas-balak-volume-ii/
+next_title: "Parshas Balak (Volume II)"
+---
+
+"And Hashem spoke unto Moses and Aaron in mount Hor, by the border of the land of Edom, saying: Aaron shall be gathered unto his people, etc." While concerning Moses our teacher it is written (Deuteronomy 34:6): 'And He buried him in the valley in the land of Moab over against Beth-peor'. The explanation is: Moses our teacher, peace be upon him, encompassed the intellectual consciousness (Da'at) of all Israel, as brought in the holy Zohar (Ki Tisa 191b): he is the archetype encompassing all Jews; whence sexual immorality is repelled, which stems from a spirit of folly entering a person; therefore his burial was set opposite Beth-peor which was the location of Shittim, and brought in the Midrash (Bemidbar Rabbah, Balak 20:21): the spring of Shittim was a wellspring of licentiousness; and Moses our teacher, whose soul-trait was the absolute antithesis of this, could not comprehend the reality of licentiousness in the world; therefore his burial was placed opposite Beth-peor to crush it forever. And Aaron who was a man of lovingkindness whose trait was loving peace, and through this, murderous bloodshed is repelled from Israel, for his attribute of chesed and peace was opposed to murder, not fathomable to his holy mind; therefore his burial was on the border of the land of Edom, for the archetype of Edom is murder, as written (Genesis 27:40): 'and by your sword shall you live'; and as stated in the holy Zohar (Balak 192b): the guardian angel of Esau replied: 'my dominion is over killing', for this is his subsistence and vitality until the end of days; therefore was Aaron's burial on the border of Edom, for Hashem's thoughts are exceedingly deep.
+
+"And from thence to Beer; that is the well whereof Hashem said unto Moses: Gather the people together, and I will give them water. Then sang Israel this song: Spring up, O well; sing you unto it." Concerning this Scripture states (Hosea 14:3): 'Take with you words, and return unto Hashem; say unto Him: Forgive all iniquity, and accept that which is good, etc.': 'Take with you words'—refers to words of prayerful debate and plea; 'Forgive all iniquity' (kol tisa avon)—and it is not phrased 'all iniquity forgive' (kol avon tisa), to teach that no trace or residue of the sin shall remain; as brought in the Midrash (Shocher Tov, Psalm 6): a parable of a king angry with his son, before whom lay a massive boulder, and the king swore to cast it upon him, etc., so he crushed it into tiny pebbles and threw them at him one by one; thus he harmed not his son, nullified not his royal oath, and no scar remained at all. 'And accept good'—for good is the absolute antithesis of evil, and the definitive name of the evil inclination is 'ra' (evil), as stated in the Gemara (Sukkah 52a): the Holy One called it 'evil'; and this is: 'Gather the people together, and I will give them water', in that Hashem dropped into them drops of pure vitality which is the opposite of evil, and they tasted of life, and then they sang: 'Spring up, O well; sing you unto it'— 'enu' being an expression of a resounding outcry in a loud voice.

@@ -1,0 +1,19 @@
+---
+title: "Parshas Bamidbar (Volume II)"
+hebrew_title: "חלק ב, ספר במדבר, פרשת במדבר"
+sefer: mei-hashiloach
+order: 109
+section: Parsha
+rebbe: "R' Mordechai Yosef of Izhbitz (the Mei HaShiloach)"
+parsha: "Bamidbar"
+prev_url: /seforim/mei-hashiloach/108-parshas-bechukosai-volume-ii/
+prev_title: "Parshas Bechukosai (Volume II)"
+next_url: /seforim/mei-hashiloach/110-parshas-nasso-volume-ii/
+next_title: "Parshas Nasso (Volume II)"
+---
+
+"You and Aaron shall number them by their hosts. And with you there shall be a man of every tribe, every one head of his father's house." The explanation is: Moses our teacher perceived that Hashem chooses a person first, and from this divine initiative there subsequently emerges within man the power of chosen divine service, meaning that everything originates from Hashem, blessed be He; and this is termed in the Midrash (Tanchuma, Tzav 8): 'He chose him and did not draw him near, but he drew himself near'. And Aaron the Priest perceived that from the side of man drawing himself near to Hashem through his service and exertion, through this Hashem subsequently chooses him, and this is called 'He drew him near and did not choose him'. And in truth, at first glance these appear as two contradictory perspectives, yet in their root they are completely one. Behold, according to these two strict viewpoints, several souls among Israel would have been excluded, who had neither actively drawn near through their own initiative nor were visibly chosen from Hashem's side, such that, Heaven forbid, they would have been excluded from the elevation of the head; therefore, out of Hashem's love for Israel, that not one outcast remain banished from Him and that all be included within the muster of their hosts and in the lifting of the head, Hashem commanded that the prince of each tribe stand with Moses and Aaron at the time of the census; for the prince sought the good of his people for his entire tribe, finding for them an enduring station at the root, so that not a single soul of Israel be cast away.
+
+"The children of Israel shall pitch by their father's houses; every man with his own standard, according to the ensigns." A 'standard' (degel) denotes recognition and manifest renown in the world; and Hashem instructed through this that even though in the encamping of the standards there were gradations: in the east stood the standard of Judah and in the north the standard of Dan, 'they shall set forth hindmost by their standards'; and in truth Oholiab son of Ahisamach of the tribe of Dan was exalted in heart with wisdom and insight just like Bezalel of the tribe of Judah; through this Hashem instructs us that Oholiab should never question, saying: 'Why should Bezalel sit on high while I journey at the rear?' For this Scripture states: 'every man with his own standard'— meaning in the exact station where Hashem wills his recognition of the honor of Heaven to manifest, there let them encamp, and let none envy one another, for in every place My glory abides. And this explains why the tribe of Dan was bound directly unto Judah, as brought in the holy Zohar (Vayechi 244b): 'Dan is a lion's whelp that leaps from Bashan' (Deuteronomy 33:22), what is the reason? So that the beginning and end of the four standards be bound unto Judah who is king, as written 'Judah is a lion's whelp, etc.', so that the beginning and the end be knotted in a single place.
+
+Two categories of redemptions existed for the firstborn: one was that which the Levites redeemed with their physical bodies, namely through active divine service; and the other was the 273 firstborn who were not redeemed by the physical bodies of the Levites, redeeming themselves with money before the priests; meaning that what cannot be integrated through bodily service, one must acquire through full monetary payment whereby it is permanently established in the root of the body.

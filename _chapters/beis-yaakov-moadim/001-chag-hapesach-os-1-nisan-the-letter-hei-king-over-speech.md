@@ -1,0 +1,12 @@
+---
+title: "Chag HaPesach, Os 1 — Nisan: the letter Hei, king over speech"
+hebrew_title: "חג הפסח, אות א׳"
+sefer: beis-yaakov-moadim
+order: 1
+section: Moed
+rebbe: "R' Yaakov of Izhbitz (the Beis Yaakov)"
+next_url: /seforim/beis-yaakov-moadim/002-chag-hapesach-os-2-shabbos-hagadol-holiness-fixed-from-above/
+next_title: "Chag HaPesach, Os 2 — Shabbos HaGadol: holiness fixed from above"
+---
+
+He made the letter Hei king over speech, and bound a crown to it, and combined them one with another. And with them He formed Aries (the Lamb) in the universe, and Nissan in the year, and the right foot in the soul, male and female (Sefer Yetzirah, Chapter 5). In the holy Zohar (Mishpatim 123a): “The letter Hei was originally a Dalet.” For in this month all flows of Divine influence begin to cascade downward from crown to crown. And this is the meaning of “the letter Hei over speech”: that one person mingles and connects with his fellow through speech. For at first all the flows of blessing are hesitant to bestow, and then it is called Dalet (denoting poverty and withholding); but after the illumination of the glory of Hashem, blessed be He, enters via the letter Yud into the Dalet, it becomes a Hei, and they desire to cleave to one another through bestowal. For initially it is called “so-and-so is a miser” (Rosh Hashanah 20b), who restricts his fellow so that he will not expand, yet after the illumination of the light of Hashem, it is called Hei. Therefore, Aries (the lamb) was created in this month, “which enriches its owners” (Chullin 84b), meaning that their abundance desires to flow outward and bestow. And similarly “the right foot,” signifying that a person desires to connect with others, as it is stated in the Gemara (Yoma 11b): “When a person lifts his foot to step forward, he lifts the right foot first.” Likewise, the Divine Name ruling this month is formed from the initials of “Let the heavens rejoice and the earth be glad” (I Chronicles 16:31), and this too indicates that they will desire to unite through their bestowal. And through this, even among the nations they will declare, “Hashem reigns!” For when all unite in elevation and bestowal, with each one bestowing upon his fellow, through this converts will also be added to Israel, so that the elevation of even the smallest among Israel will be evident relative to the convert, and that of the convert relative to the nations.

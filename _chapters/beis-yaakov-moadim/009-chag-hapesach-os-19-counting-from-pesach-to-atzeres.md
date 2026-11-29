@@ -1,0 +1,15 @@
+---
+title: "Chag HaPesach, Os 19 — Counting from Pesach to Atzeres"
+hebrew_title: "חג הפסח, אות י״ט"
+sefer: beis-yaakov-moadim
+order: 9
+section: Moed
+rebbe: "R' Yaakov of Izhbitz (the Beis Yaakov)"
+moed: "Pesach"
+prev_url: /seforim/beis-yaakov-moadim/008-chag-hapesach-osiyos-10-18/
+prev_title: "Chag HaPesach, Osiyos 10–18"
+next_url: /seforim/beis-yaakov-moadim/010-chag-hapesach-os-20-tishrei-s-king-in-kingship-and-nisan/
+next_title: "Chag HaPesach, Os 20 — Tishrei's \"King in Kingship\" and Nisan"
+---
+
+And this is the connection by which we link and count from Pesach to Shavuos in accordance with the command of the Blessed Name, to unite the flow of the Blessed Name that comes without a garment, which is what the Festival of Pesach signifies, and we connect this festival with Atzeres, for Atzeres signifies human understanding, since it was then that the Torah was given. And as it is written (Tehillim 104): “He causes grass to sprout for the beast, and herbage for the labor of man.” Behold, even though ordinary herbage was given as food for beasts, as it is written (Bereishis 1): “And God said, ‘Behold, I have given you every seed-bearing herb, etc., to you it shall be for food; and to every beast of the earth and every bird of the heavens, etc., every green herb for food,’” nevertheless within herbage there is found a link to life extending all the way up to human food. And so it is in all matters, even in words of Torah, as it is stated in the Gemara (Pesachim 50b): “For from doing it not for its own sake, one comes to do it for its own sake.” Now behold, even among those who engage in Torah not for its own sake, there are distinctions from one person to another: for just as there is one who studies Torah in order to be called ‘Rabbi,’ and that is the lowest level of mindset, there is another more honorable than he, who studies because he sees his fellow standing in a more complete state than himself, and therefore he wishes to be complete as well, and this is called ‘the jealousy of scholars,’ yet even this is not true perfection. And behold, in this world it appears that one who studies in order to learn, to teach, and to practice so that he may be a child of the World to Come, appears in this world to be the truly complete person; yet before the Blessed Name, even this is not at the ultimate clarity, for all concepts of the World to Come that can be pictured in this world are only according to the limits of human comprehension, and before the Blessed Name, this too is considered like ‘not for its own sake.’ Nevertheless, the Blessed Name has an order whereby the very lowest on the ladder of levels can reach the ultimate perfection as it exists Above. And to the human mind this matter is wondrous, just as it is a wonder in everyone’s eyes how life, which is a divine portion, can mingle with physicality and matter; yet the Blessed Name is omnipotent, and He, blessed be He, has an order in everything. And just as we see the physical creation of man tangibly with our senses, so too with the Blessed Name there is a structured order leading from ‘not for its own sake’ all the way to ‘for its own sake.’

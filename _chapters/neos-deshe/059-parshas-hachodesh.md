@@ -1,0 +1,17 @@
+---
+title: "Parshas HaChodesh"
+hebrew_title: "פרשת החדש"
+sefer: neos-deshe
+order: 59
+section: Moed
+rebbe: "R' Shmuel Dov Asher Leiner"
+moed: "Arba Parshiyos"
+prev_url: /seforim/neos-deshe/058-parshas-parah/
+prev_title: "Parshas Parah"
+next_url: /seforim/neos-deshe/060-for-shabbos-hagadol/
+next_title: "For Shabbos HaGadol"
+---
+
+"And Hashem spoke to Moshe and to Aharon in the land of Egypt, saying: This month shall be for you" Shemos 12:1-2). And it is stated in the holy Zohar, Parshas Tetzaveh Vol. 2, 186a): "Yours is in a revealed manner, whereas the seventh month is Mine in a concealed manner." The explanation is that we must examine carefully why it is stated in this portion, "For seven days leaven shall not be found," for seemingly this portion speaks of the Pesach of Egypt, as it is written verse 11): "And thus shall you eat it, your loins girded," which does not apply to the Pesach of future generations, and in the Pesach of Egypt the prohibition of leaven applied only for one day! And we must also examine why the Pesach offering was given to them to occupy themselves with mitzvos, as it is said Yechezkel 16:7): "And you were naked and bare." Why during all the first nine plagues was no assistance required from Israel to shield them from the plagues, as it is said Shemos 8:19): "And I will set a distinction," yet during the tenth plague they needed to engage in a mitzvah to protect themselves? Rather, the matter is as follows: for at the tenth plague the appointed end for the redemption arrived, and the Children of Israel were not worthy at that hour of redemption, except by virtue of what the Holy One, blessed be He, had sworn to the holy Patriarchs. And therefore the Midrash states Shemos Rabbah 17:3): "And they shall take from the blood and place it upon the lintel and upon the two doorposts," the lintel represents
+
+Avraham, and the two doorposts represent Yitzchak and Yaakov, for here they needed the merit of the Patriarchs and their testimony to attest concerning them that they are indeed the children of their fathers. Therefore, one who acts like their deeds, their merit stands for him and he is called their child, while one who does not act like their deeds is not called their child, just like Eisav, who was not called a son of Avraham. Therefore He commanded them to engage in a mitzvah, for here a great clarification was needed in the Plague of the Firstborn in order to have compassion on Israel during this plague, and it was necessary for the Holy One, blessed be He, in His very Self and Glory, to pass through, as it is written Tehillim 130:4): "For with You is forgiveness," and not any angel. Therefore they were commanded concerning chametz, as it is stated in the Talmud Pesachim 10b) that there are three nullifications of chametz: one in the heart, meaning "you shall nullify," one in the eyes, meaning "it shall not be seen," and one in the houses, meaning "it shall not be found." And these clarifications correspond to the three Patriarchs. Nullification in the heart corresponds to Yitzchak, as it is stated in the holy Zohar Tikkunei Zohar 49a): "Brokenness in the heart is Yitzchak." And one in the eyes corresponds to Avraham, for the eyes are called wisdom, as in "the eyes of the congregation," and the Holy One, blessed be He, said to Avraham, "Raise now your eyes, for all the land that you see." And "shall not be found" corresponds to Yaakov, for no blemish was found in his offspring, and he said to Lavan, "With whomever you shall find, etc." And understand this. (His Sacred Honor.)

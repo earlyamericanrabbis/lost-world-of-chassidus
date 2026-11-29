@@ -1,0 +1,17 @@
+---
+title: "Parshas Vayeira, Os 27 — The Yerushalmi on Rosh Hashanah"
+hebrew_title: "פרשת וירא, אות כ״ז"
+sefer: beis-yaakov-bereishis
+order: 20
+section: Parsha
+rebbe: "R' Yaakov of Izhbitz (the Beis Yaakov)"
+parsha: "Vayeira"
+prev_url: /seforim/beis-yaakov-bereishis/019-parshas-vayeira-osiyos-15-26/
+prev_title: "Parshas Vayeira, Osiyos 15–26"
+next_url: /seforim/beis-yaakov-bereishis/021-parshas-vayeira-osiyos-28-52/
+next_title: "Parshas Vayeira, Osiyos 28–52"
+---
+
+“I will go down now and see: whether according to its outcry which has come to Me they have done—destruction” etc.
+
+It is stated in the Yerushalmi (Rosh Hashanah, chapter 1, halachah 3): “Rabbi Chanina, the colleague of the Rabbis, asked: Does not the Holy One, blessed be He, see what will come to be? Has he not heard what Rabbi Simon said in the name of Rabbi Yehoshua ben Levi: The Holy One, blessed be He, judges a person only according to the moment in which he stands. What is the reason? (Vayera 21:17): ‘Do not fear, for God has heard the voice of the lad where he is.’ Rabbi Yissachar of Kfar Mandu expounded (Iyov 11:11): ‘For He knows the men of falsehood, and sees iniquity, and does not consider it.’” The matter in this is: for behold, although in truth there is no forgetting before His Throne of Glory, yet because Hashem conducts His world entirely with justice; therefore, as long as a person still has a little fear of Him, blessed be He, and fulfills in himself: “And my sin is before me always” (Tehillim 51:5); that is, that he knows the smallness of his worth, and how he has wronged against Him, blessed be He so is the justice that the Holy One, blessed be He, (as it were) also forgets the sins of this man, and all his deeds that he did will not be remembered, nor visited, nor come up upon the heart ever. And this is: “And He sees iniquity and does not consider it.” And therefore it says also (Koheles 8:11–12): “Because sentence against an evil deed is not executed quickly” etc.; “that a sinner does evil a hundred times, and He extends his days.” That is as stated in the Yerushalmi (Pe’ah, chapter 1, halachah 1): “For the sake of Israel He makes Himself forgetful.” But if he is so sunk in the sin that it is forgotten by him entirely, and he removes it from before his eyes, so as not to remember what he did as stated in the holy Zohar (Vayikra 23b): “once he did that deed of Bas Sheva, he paid no heed to it; the Holy One, blessed be He, said to him: You forgot it; I will remind you” and so is the measure always. And so it was also here with the people of Sedom: for Hashem sent to them the angels, and an angel signifies extreme fear; and it would have been fitting that there fall upon them terror and dread, and the whole province would quake. But they, being sunk and rooted in the sin, and their wickedness having grown exceedingly there came upon them no fear or remorse. As it says, that when Lot sent word to his sons-in-law, who had taken his daughters, that the city would be overturned into fire and brimstone, “he was like one jesting in their eyes.” And this is what the Holy One, blessed be He, said: “I will go down now and see: whether according to its outcry which has come to Me they have done”; that is, that they are completed and rooted in the sin then destruction I will do to them. “And if not” that there still stirs in their heart fear and remorse “I will know”; that is, I will be with them in connection; for the word ed’ah is from the term: “And the man knew” etc.

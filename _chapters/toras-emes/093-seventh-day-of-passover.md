@@ -1,0 +1,15 @@
+---
+title: "Seventh Day of Passover"
+hebrew_title: "יום שביעי של פסח"
+sefer: toras-emes
+order: 93
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Pesach"
+prev_url: /seforim/toras-emes/092-pesach-sections-6-8/
+prev_title: "Pesach, Sections 6–8"
+next_url: /seforim/toras-emes/094-pesach-sections-10-13/
+next_title: "Pesach, Sections 10–13"
+---
+
+"And He turned the sea into dry land, and the waters were split." It is stated in the Midrash: "This teaches that all the waters in the world were split." And this Midrash cries out, "Expound me!" for according to the plain sense it cannot be understood for what purpose all the waters were split; does the Holy One, blessed be He, perform a miracle for no reason? Especially the miracle of the splitting of the Sea of Reeds, which is known to be the greatest of all miracles. And I saw in the work Avodas Yisrael by the holy Maggid of Kozhnitz, may the memory of the righteous and holy one be a blessing for the life of the World to Come, may his merit shield us and all of Israel, who raises this difficulty and resolves it by saying that "all the waters" refers to the Jordan River for Joshua, and to the Ginai River for Rabbi Pinchas ben Yair, and the like. However, even with this, the wording is still not fully understood: "all the waters in the world." However, one may say that it is known that all particular desires in the world are called "water," because desire is drawn from the moisture within every thing. For this reason no species of vegetation will sprout unless water comes upon it, introducing moisture into it, whereby the power of desire increases within it to bring forth its fruit. Yet a particular desire is called merely "water," whereas the encompassing desire that includes all desires is called "sea," for "all the streams flow into the sea." Now, in all desires in the world there is good and evil, only that the good is covered over by an outer husk (kelipah) above it. And this is the primary spiritual service of man: to shatter the husk and refine the good that lies within. And this is the aspect of the attribute of Yesod (Foundation) within Chesed (Lovingkindness), namely, the refinement of the attribute of Yesod, which is the innermost point within Chesed, which alludes to desire, as is known. Therefore, upon the arrival of the Seventh Day of Passover, on which the light of this attribute begins to shine, it is written, "And He turned the sea into dry land," meaning that the sea was dried up and parched which is the encompassing name for all kinds of particular desires, as mentioned above. "And the waters were split" meaning that it was like cracking open the shell of a nut and the like, to extract from within it the good interior inside it. So too were all the waters in the world split: meaning that in every kind of particular desire in the world, the husk covering over the holiness was split open, and the Yesod within it was revealed, namely, the innermost point, which is the good hidden within it.

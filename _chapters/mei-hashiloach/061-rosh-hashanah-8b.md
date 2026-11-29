@@ -1,0 +1,15 @@
+---
+title: "Rosh Hashanah 8b"
+hebrew_title: "חלק א, ליקוטי הש\"ס, מסכת ראש השנה, ח׳ ב"
+sefer: mei-hashiloach
+order: 61
+section: Moed
+rebbe: "R' Mordechai Yosef of Izhbitz (the Mei HaShiloach)"
+moed: "Rosh Hashana"
+prev_url: /seforim/mei-hashiloach/060-rosh-hashanah-3b/
+prev_title: "Rosh Hashanah 3b"
+next_url: /seforim/mei-hashiloach/062-rosh-hashanah-9b/
+next_title: "Rosh Hashanah 9b"
+---
+
+Years (such as Shemitah and Yovel) you sanctify by divine decree, but you do not sanctify ordinary calendar months without human court proclamation. In Berakhot (55a): It is written: “So You recover me and make me live” (Isaiah 38:16); upon three matters did Rav Yehudah state that they require special prayer for heavenly mercy: a benevolent king, a good year, and a good dream. A year—as it is stated (Deuteronomy 11:12): “The eyes of Hashem your God are always upon it, from the beginning of the year, etc.”; a dream—as it is stated: “recover me (tachalimeni / dream), etc.”; a king—as it is stated (Proverbs 21:1): “The king's heart is a stream of water in the hand of Hashem; wherever He desires, He directs it.” And behold, why did he not enumerate other matters, but only these three, when surely every single thing in life requires divine mercy?! Rather, it is because these specific three matters are placed directly in the hand of Hashem, and even in their outward appearance it is evident that they are held in Hashem's hand: for example (Berakhot 57a): One who sees a serpent in a dream, which to outward perception is a terrifying omen, nevertheless our Sages inverted it and interpreted that his livelihood is readied for him; and this is what Scripture stated (Proverbs 15:2): “The tongue of the wise makes knowledge good.” And so too a king, even though he appears initially to be malevolent, nevertheless Hashem possesses the power to turn him toward good. And likewise a year, even if it begins impoverished, it becomes enriched at its close; therefore these three require prayer for mercy at every season and at every moment; and in like manner, one who renders a judgment of truth to its ultimate reality achieves it solely through divine mercy, for through mortal intellect alone it is impossible to align the halakhic ruling with ultimate veracity, since even when he judges a formally true verdict, it could be a fraudulent case (din merumeh), as in the episode of Rava's cane (Nedarim 25a). And a “good dream” corresponds to the realm of thought; a “king” is identified with the heart, as explained in Sefer Yetzirah (6:2): “The heart in the soul is like a king in war”; a “good dream” points to the eyes, for when the eye beholds something a person is altered to be drawn after it, and particularly regarding a novel occurrence; and when these three are aligned in goodness, the entire physical body rests in tranquil harmony; and along this line do we pray: “and bestow upon us good kindnesses”— meaning: all that Hashem bestows is intrinsically lovingkindness, yet our prayer is that they be experienced as good within this physical world as well.

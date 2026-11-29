@@ -1,0 +1,15 @@
+---
+title: "First Day of Shavuos"
+hebrew_title: "יום ראשון"
+sefer: toras-emes
+order: 201
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Shavuos"
+prev_url: /seforim/toras-emes/200-shavuos-5647-1887-first-night-of-shavuos-departure-of-holy-s/
+prev_title: "Shavuos, 5647 (1887), First Night of Shavuos, Departure of Holy Shabbos"
+next_url: /seforim/toras-emes/202-second-night-of-shavuos/
+next_title: "Second Night of Shavuos"
+---
+
+It is taught in the Gemara: All agree regarding Shavuot that we also require rejoicing for yourselves (physically, with food and drink). We must understand this: how does this festival differ from the other Pilgrimage Festivals, seeing that regarding all of them it is stated, And you shall rejoice on your festival? Indeed, one may say it is because the festival of Pesach comes solely by the power of an awakening from Above without any prior preparation on man's part, as it is written, For with a strong hand Hashem brought us out, and so forth. And likewise on the festival of Sukkot it is stated, For in booths I caused the children of Israel to dwell. Not so on Shavuot, the season of the Giving of our Torah, which requires preparation on man's part as well so that he may be a vessel to receive the Torah. To this our Sages, of blessed memory, alluded in teaching that Israel were asleep and Moshe our teacher, peace be upon him, roused them because receiving the Torah requires the conscious awareness of the recipient; whereas the Exodus from Egypt (and likewise the surrounding Clouds of Glory) could occur even during sleep (see Festival of Shavuot 5642, discourse beginning It is taught in the Gemara). Accordingly our Sages, of blessed memory, indicated that on Shavuot we also require for yourselves, representing the preparation of the recipient. And as to why this human participation must specifically be through eating and drinking, which belong to bodily pleasures, one may say that it was specifically through this that Moshe our teacher, peace be upon him, prevailed over the angels with the argument, Is there an evil inclination among you? — and immediately they conceded to Moshe. That is, specifically because man was created with a need for bodily pleasure and with an ingrained nature drawn after physical delights, when he fences himself in so that all his delights and bodily enjoyment are solely in accordance with the law and command of the holy Torah, precisely through this he becomes a vessel fit to receive the Torah. And to this they alluded: All agree regarding Shavuot that we also require for yourselves to fulfill the commandment of festival joy and delight (which is delight and bodily pleasure in holiness); what is the reason? Because it is the day on which the Torah was given (perhaps alluding to the statement Immediately they conceded to Moshe — meaning everyone, even the angels, conceded on Shavuot to Moshe precisely because we also require for yourselves, as we need bodily pleasure, and thereby they acknowledged that the Torah belongs to us).

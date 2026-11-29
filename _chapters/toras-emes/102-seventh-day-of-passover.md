@@ -1,0 +1,21 @@
+---
+title: "Seventh Day of Passover"
+hebrew_title: "יום שביעי של פסח"
+sefer: toras-emes
+order: 102
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Pesach"
+prev_url: /seforim/toras-emes/101-night-of-the-seventh-day-of-passover/
+prev_title: "Night of the Seventh Day of Passover"
+next_url: /seforim/toras-emes/103-night-of-the-final-day-of-passover/
+next_title: "Night of the Final Day of Passover"
+---
+
+"I will thank the Lord with all my heart" This alludes to the Festival of Passover as we have already spoken concerning "with all your heart, with all your soul, and with all your might" which alludes to the three pilgrimage festivals and "with all your heart" alludes to the Festival of Matzot for the essence and root of eating matzah and eliminating chametz is the purification of the heart meaning that the opposite (evil) should be nullified and cut off and have no importance or worth in our hearts while holiness is esteemed in our hearts with every kind of importance And this is what is stated, "And no leaven shall be seen by you" for the word "yeira'eh" (be seen and regarded) indicates esteem in the heart and therefore the primary nullification is in the heart as is found in the books and demonstrated in Rabbeinu Nissim (the Ran) only "all your males shall appear" which alludes to the masculine aspect (Note: that is, the flow of supernal holiness) that it alone should be esteemed in our hearts.
+
+"Blessed is the Lord who did not give us as prey to their teeth" We spoke during the first days that the word "teref" (prey and sustenance) alludes to this festival which is the inclusion of the left within the right, Gevurah within Chesed for matzah is Gevurah and contraction whereas the root of the essence of the festival is from Chesed And this is alluded to in the word "patir," which is the Aramaic translation of matzah for "Chesed" and "Gevurah" together with the kolel (plus one) have the numerical value of 289 (Reish-Pei-Tet), the letters of "teref" and "patir" And behold, "God has made the one corresponding to the other, etc." and corresponding to the attributes in holiness, so too there exists the counterpart on the opposite side whose entire aim and desire is to ensnare us in their fowler's trap so that the right should be subsumed into the left, Heaven forbid And this is the meaning of "Blessed is the Lord who did not give us as prey to their teeth, etc." rather, may it be "He has given sustenance (teref) to those who fear Him; He will remember His covenant forever."
+
+In the liturgical poem: "Saved from among the short-handed, You gave them the name Israel; and Israel saw the hand" This also alludes to our words mentioned above "Short-handed" refers to the opposing forces whose root is to subsume the right into the left, Heaven forbid and therefore they are called "short-handed" (Note: One of the colleagues pointed out to me that perhaps the intention is because Gevurah is the left arm and is called "one short one," as in the discourse of Patach Eliyahu) And He, blessed be He, saves and rescues us from their hand and then "Israel saw the great hand" meaning that everything is included and becomes the right side which is called "the great hand," that is, Chesed, as is known And concerning this it says, "Your right hand, O Lord, is glorious in power; Your right hand, O Lord, shatters the enemy" for everything becomes the right side.
+
+In the liturgical poem: "To whom is this inscribed? Recognize, please, a word of truth: whose is the signet and whose are the cords?" On this seventh day of Passover, the source of purity from the holiness of the Covenant was revealed And this is the meaning of "le'mi zot" (to whom is this) (Note: "Mi" alludes to Binah, Understanding, which is the source, as is known) "Zot" is the mystery of the Covenant and on this day "Zot" (feminine) was united with "Zeh" (masculine) as it is written, "this (zot) song" and "This (zeh) is my God, and I will glorify Him" And therefore we are marked with these impressions with the impression of the holy Covenant (circumcision) and with the commandment of tzitzit (fringes) even before we reach the age of understanding for immediately when a child is born, they circumcise him and they also dress a young infant in tzitzit and this is the meaning of "whose is the signet and whose are the cords."

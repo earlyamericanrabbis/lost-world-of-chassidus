@@ -1,0 +1,15 @@
+---
+title: "Night of the Seventh Day of Pesach"
+hebrew_title: "ליל שביעי של פסח"
+sefer: toras-emes
+order: 116
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Pesach"
+prev_url: /seforim/toras-emes/115-second-day-of-pesach/
+prev_title: "Second Day of Pesach"
+next_url: /seforim/toras-emes/117-seventh-day-of-pesach/
+next_title: "Seventh Day of Pesach"
+---
+
+May Your loving-kindness, Hashem, be upon us, just as we have hoped in You. Behold, the very Exodus from Egypt was in the aspect of yearning and hoping in Hashem, for in truth it was far from human comprehension and exceedingly difficult in their eyes to leave their dwelling place and modest livelihood to go out into an arid wilderness, and surely they also understood that in the end the Egyptians would seek to stop them; yet they possessed yearning and hope in Hashem, and they went forth in faith. And when they reached the sea, and the Egyptians pursued them with tremendous force, and they had no recourse at all, then the outcry in their hearts grew exceedingly great, until it was impossible to articulate it in distinct speech, as it is written, And the children of Israel cried out, which is an outcry of the heart beyond what the lips can articulate, solely an expression of yearning and hope in Hashem to draw their feet out of the snare. For it appeared visibly that the entire Exodus from Egypt had not endured, since the hand of Egypt now pressed fiercely upon them from every side. Then their cry was heard, and it became clear before their eyes that the loving-kindnesses of Hashem will never falter. And this is the meaning of May Your loving-kindness, Hashem, be upon us, just as we have hoped in You, for it was now clarified that the initial loving-kindness would have lasting reality and endurance, as is known from the expression of havayah (being and becoming), which denotes an eternal bond, just as we find the terminology of havayah in the betrothal of a woman, because she becomes bound to her husband forever. And this is the essence of the Omer count on the Seventh Day of Pesach, Yesod within Chesed (Foundation within Loving-kindness), whereby Chesed is sanctified with an enduring bond for eternal permanence. And this matter of salvation recurs in every single generation within every individual soul of Israel at this sacred time, as it is written, So that you may remember the day of your departure from the land of Egypt all the days of your life — phrased in the singular for each individual. For on every first day of Pesach, loving-kindness is bestowed through yearning and hope as mentioned above, and on the second day we begin to count the sefirah of Chesed within Chesed (see the preceding discourse), and the Seventh Day of Pesach is likewise a sacred convocation, and nevertheless we do not recite the Shehecheyanu blessing of time upon it, for it does not introduce a new creation in essence, rather the clarification and revelation of the permanence of the initial loving-kindness for eternal endurance.

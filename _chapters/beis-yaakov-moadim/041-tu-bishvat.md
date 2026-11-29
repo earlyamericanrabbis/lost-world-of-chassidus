@@ -1,0 +1,25 @@
+---
+title: "Tu BiShvat"
+hebrew_title: "חמשה עשר בשבט"
+sefer: beis-yaakov-moadim
+order: 41
+section: Moed
+rebbe: "R' Yaakov of Izhbitz (the Beis Yaakov)"
+moed: "Tu B'Shvat"
+prev_url: /seforim/beis-yaakov-moadim/040-rosh-chodesh-shevat/
+prev_title: "Rosh Chodesh Shevat"
+next_url: /seforim/beis-yaakov-moadim/042-parshas-shekalim/
+next_title: "Parshas Shekalim"
+---
+
+### Os 1 — Tu BiShvat: the New Year for trees
+
+Behold, the fifteenth of Shevat is the New Year for trees (Rosh Hashanah 2a). Now, this New Year is not one on which judgment is passed, as in 'at four periods the world is judged' (Rosh Hashanah 16a); rather, it is only that a person begins to arrange for himself an ordered pattern of conduct with awareness and intellect, for he has already received strength from Hashem, blessed be He, during the days of winter; for then is the primary reception of the strength bestowed by Hashem, blessed be He, just as the night corresponds to the day, so too does winter correspond to summer. Now, in the first month, Nissan, then the letters are in their proper order (Zohar, Tetzaveh 186a). And the permutation of the holy Name Havayah that governs then is in its direct order (Mishnas Chassidim, Tractate Nissan, ch. 1, sec. 1), derived from the initial letters of 'Let the heavens rejoice and let the earth exult' (Divrei HaYamim I 16:31). According to the sequence of the months of the year, it would have seemed that in the month of Adar the permutation of the governing Name would be in complete reverse. In truth, however, the complete reversal of the letters of the holy Name Havayah occurs in the month of Tammuz, when the permutation emerging from the verse 'yet all this is worth nothing to me' (Esther 5:13) governs, both in reversed letter order and from the final letters of the words. For in the summer man goes forth to his work, and can flatter himself in his heart, saying 'My strength and the might of my hand,' until the month of Tammuz; and in Tammuz, when the sun is at its peak cycle, then all the force of concealment from 'my strength and the might of my hand' emerges to all inhabitants of the world, and the nations of the world grip tightly to the utmost extreme, declaring 'My strength and the might of my hand.' Now, the month of Av corresponds opposite the month of Shevat in the winter. In the month of Shevat, the permutation of the holy Name Havayah that governs this month is 'if he exchanges it, then it shall be' (Vayikra 27:33), where the beginning of the permutation is reversed. And the permutation of the holy Name Havayah that governs in the month of Av emerges from the verse 'Be silent and listen, O Israel, this day' (Devarim 27:9), forming the permutation Hei-Vav-Yud-Hei. Now, the first two letters of the holy Name Havayah in order, Yud-Hei, are from the side of Hashem, blessed be He, alone, while the last two letters, Vav-Hei, are from the side of human grasp. In the month of Shevat, the first two letters of the holy Name Havayah are still reversed as Hei-Yud, and this corresponds to the first half of the month; whereas the last two letters of the permutation of the holy Name Havayah are in their proper order, Vav-Hei, and this corresponds to the second half of the month. For at its midpoint, the fifteenth of Shevat, Hashem, blessed be He, begins to illuminate that He desires human spiritual service; therefore the last two letters are in their proper order, signifying human action arising from his free choice. And similarly in the month of Av, the first two letters of the permutation, which are the last two letters of the ordered Name Havayah, are still reversed as Hei-Vav, and this corresponds to the first half of the month of Av; while the last two letters of the permutation, Yud-Hei, which are the first two letters of the ordered Name Havayah, are in their proper order, and this corresponds to the second half of the month of Av. For at its midpoint, the fifteenth of Av, the first two letters of the holy Name Havayah, Yud-Hei, begin to govern, which are from the side of Hashem, blessed be He, alone, as Hashem, blessed be He, reveals that He is alone and there is none besides Him, and then the strength of the sun weakens.
+
+### Os 2 — "Do not devise evil against your neighbor": prayer in the heart
+
+Do not devise evil against your neighbor, while he dwells securely beside you (Mishlei 3:29). 'Charishah' (devising in silence) refers to what is in the heart, like what Moshe said, 'and you shall remain silent' (Shemos 14:14), meaning that the power of their prayer should be solely within the heart.
+
+### Os 3 — "It and its exchange shall be holy": the second half of the month
+
+The utmost holiness is 'then both it and its exchange shall be holy' (Vayikra 27:33). And the last two letters of the permutation of the holy Name Havayah are in their proper order, Vav-Hei, and this corresponds to the second half of the month, for at its midpoint, the fifteenth of Shevat, Hashem, blessed be He, begins to illuminate that He desires human spiritual service; therefore they are in their proper order, signifying human actions arising from his free choice.

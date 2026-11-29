@@ -1,0 +1,15 @@
+---
+title: "First Day of Pesach"
+hebrew_title: "יום ראשון"
+sefer: toras-emes
+order: 88
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Pesach"
+prev_url: /seforim/toras-emes/087-first-night-of-pesach/
+prev_title: "First Night of Pesach"
+next_url: /seforim/toras-emes/089-second-night-of-pesach/
+next_title: "Second Night of Pesach"
+---
+
+On the first day of all the festivals (Pesach), we recite the blessing for dew (Tal), and on the final day of all the festivals, which is Shemini Atzeres, we recite the blessing for rain (Geshem). One may explain the matter thus: every festival has its own particular holiness, wherein He, blessed be He, bestows upon the souls of Israel on each festival the specific holiness needed on that festival. Now the festival of Pesach is the holiness of an awakening from Above, in which He, blessed be He, implanted during these days the holiness of His lovingkindness to draw near the souls of Israel without any deed or exertion of action from below (Note: for even the essence of matzah is merely that it was guarded from leavening). Whereas the festival of Sukkos is the holiness of an awakening from below, through the actual performance of mitzvos in deeds from below, with the sukkah, the esrog, and its accompanying species. And this is what is stated concerning them: "The festival of Sukkos you shall make for yourself" (Deuteronomy 16:13), and "You shall take for yourselves" (Leviticus 23:40), which indicates that the primary holiness of these days comes from the side of the souls of Israel, who arouse themselves in the active performance of mitzvos throughout all the days of the festival of Sukkos. And regarding Shemini Atzeres it is likewise stated, "It shall be a solemn assembly for you" (Numbers 29:35), signifying that this day is uniquely set apart from all the days of the festival, in that it is entirely from the side of the souls of Israel, and in accordance with the statement of our Sages, of blessed memory (Sukkah 55b), "Make for Me a small feast so that I may derive pleasure from you" "from you" specifically. Therefore, at the time when Israel draws down holiness through an awakening from below, we recite the blessing for rain, whose flow is not completely beneficent like dew, as it is written, "And He shall come to us like rain" (Hosea 6:3), and our Sages, of blessed memory, said (Tractate Taanis, fol. 4a; see there), that the Congregation of Israel said, "May He come to us like rain," and the Holy One, blessed be He, replied to them, and so on, concluding with "I will be like dew to Israel" (Hosea 14:6). However, on this holy festival, the festival of Pesach, we pray for dew, in order to draw down the root of this festival's holiness, which is the lovingkindness of Hashem that never ceases (Note: as our Sages, of blessed memory, said in Taanis 3a, "Dew is never withheld"). And especially on the first day, on which supernal Chesed is revealed, which is the bestowal of the holiness of dew, as is known, that the first three letters of the Tetragrammaton, blessed be He, spelled out with Alef 39) equal the numerical value of Tal (dew, 39).

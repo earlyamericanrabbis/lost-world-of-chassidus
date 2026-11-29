@@ -1,0 +1,17 @@
+---
+title: "For the Fifteenth of Shevat (Tu BiShevat), Holy Shabbos Parshas Beshalach, Year 5625"
+hebrew_title: "לחמשה עשר בשבט, בשבת קדש פרשת בשלח, שנת חמשת אלפים שש מאות ועשרים וחמש"
+sefer: toras-emes
+order: 47
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Tu B'Shvat"
+prev_url: /seforim/toras-emes/046-parshas-beshalach/
+prev_title: "Parshas Beshalach"
+next_url: /seforim/toras-emes/048-for-the-fifteenth-of-shevat-tu-bishvat-parshas-beshalach-yea/
+next_title: "For the Fifteenth of Shevat (Tu BiShvat), — Parshas Beshalach, — Year 5641 (1881)"
+---
+
+In the holy book *Oheiv Yisrael*, by the holy Rebbe of Mezhibuzh (the Apter Rav), may the memory of the righteous and holy one be for a blessing for the life of the World to Come, he gives a profound reason for Tu BiShevat, why it is the New Year for Trees: namely, because from the fifteenth of Shevat until Rosh Chodesh Nisan there are forty-five days, and Nisan is the root of the Holy Tree, and there is an opinion that in Nisan the world was created — and "both these and those are the words of the living God." And forty-five days allude to the holy Name *Mah* (45), which is the Name *Havayah*, blessed be He, spelled out with *Alefs* (45); see there. And surely the idea is that for everything that comes into being there is an aspect of thought, and even thought itself has a source that brings it to the level of thought. And this is the meaning of forty-five days beforehand: it signifies the aspect of thought underlying the actual thought of Creation in the month of Nisan (the depth of these holy words can be somewhat understood based on what is known from the holy Zohar regarding the aspect of *machashavah* ("thought"), whose letters rearrange to *chashav Mah* ("thought of *Mah*"), and there is an aspect of Thought above Thought, as is known).
+
+And based on this we can explain why we eat fruits on this day. For regarding the holy Name *Mah*, it is stated that it represents "the Tree with its limbs and branches," and a branch is called *shevet* (rod/tribe/Shevat). The trunk of the tree is the root of Jacob our Forefather, peace be upon him, the Central Pillar, and from him spread out the branches, which are the twelve tribes of God. And the twelve months of the year correspond to the twelve tribes, with the month of Shevat corresponding to Joseph the Righteous, who is the primary branch in which all the other branches are encompassed, as it is written, "These are the generations of Jacob: Joseph." And it is stated in the holy Zohar: "He is the generations," etc., "he roots all fruits (*ibin*)." And it is also found that "fair of bough (*yefeh nof*)" signifies the sanctity of Joseph, because he is the primary bough. And in his blessing are all kinds of choice fruits: "with the precious things of heaven," etc., "and with the precious things of the everlasting hills, and with the precious produce of the sun, and with the precious yield of the moons, and with the precious things of the earth," etc. He is also called *ben poras* ("a fruitful son"), from the word *peiros* ("fruits"), because the essence of the sanctity of his growth is to bring forth fruits (*le-apaka ibin*). Therefore we eat fruits on this day, Tu BiShevat. And on the fifteenth of the month the waning (diminishment) of the moon begins, which also alludes to Joseph the Righteous, the youngest (most self-effacing) of the tribes, to signify that on this day the sanctity of Joseph the Righteous be bestowed upon us, as mentioned above.

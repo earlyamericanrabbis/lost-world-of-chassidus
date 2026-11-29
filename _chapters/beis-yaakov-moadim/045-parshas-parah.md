@@ -1,0 +1,17 @@
+---
+title: "Parshas Parah"
+hebrew_title: "פרשת פרה"
+sefer: beis-yaakov-moadim
+order: 45
+section: Moed
+rebbe: "R' Yaakov of Izhbitz (the Beis Yaakov)"
+moed: "Arba Parshiyos"
+prev_url: /seforim/beis-yaakov-moadim/044-purim/
+prev_title: "Purim"
+next_url: /seforim/beis-yaakov-moadim/046-parshas-hachodesh/
+next_title: "Parshas HaChodesh"
+---
+
+### Os 1 — Parah: the red heifer and the one who touches the dead
+
+That they bring to you a completely red heifer, and so forth; he who touches the dead. (Chukas 19) Behold, the root of life is the recognition of the light of Hashem, blessed be He, that He is the One Who bestows all flow and there is none besides Him; and in the concealment of this lies the root of absence and the loss of all existence. And this is “he who touches the dead,” referring to one who experiences some concealment, for this is the essence of corpse impurity: that whoever touches it enters beneath this concealment; therefore the prescribed remedy is that the ashes of the Red Heifer be sprinkled upon him, for this alludes and demonstrates that in every place the greatness of Hashem is found, and from Him comes life to all existence. For “heifer” is explained in the Holy Zohar (Chukas 180b): “A heifer that receives from the left side,” meaning from the attribute of Gevurah (severity), which is the contraction of the light of the Infinite One, blessed be He. And “red” likewise signifies Gevurah. And “unblemished” means completely uniform in redness (Sifrei, Chukas 1). “Upon which a yoke has never come” also indicates a deed that appears to be at the utmost extreme of distance, namely an act a person committed without proceeding with any reckoning at all; for where one acted with some reckoning in that deed, there is hope for a person to rectify it, as it is stated in the Holy Zohar (Korach 175b): “For there is no deed, nor reckoning, nor knowledge, nor wisdom in Sheol,” meaning that anything done with reckoning will not fall down into Sheol. Yet where there was no reckoning at all, there a person despairs completely. And behold, this heifer is burned to ashes, and ash is something that appears to have no rectification whatsoever, for from earth something can sprout, whereas ash produces no growth (Holy Zohar, Vayishlach 170a). Indeed, even fire has no dominion over ash, for “fire never says enough” (Proverbs 30), meaning that whatever still contains substance, fire breaks down its power, whereas ash does not fear fire. And upon all this, when living spring water is mixed into it, signifying that Hashem, blessed be He, is the Source of Life, even over what appears to be at the utmost extreme of distance, there too He was the One bringing into being and giving life. And as is explained in the book Mei HaShiloach (Volume I, Likkutei HaShas, Bechoros 8a): “A man who lent and seized collateral, what did he see to lend again?” That is, Hashem, blessed be He, deliberately conceals until He is compelled, as it were, to reveal His light, and then all things are revealed from concealment. And as it appears to be at the utmost extreme of distance, there too He was the One bringing into being and giving life, and as is explained in the book Mei HaShiloach (Volume I, Likkutei HaShas, Bechoros 8a): “A man who lent and seized collateral, what did he see to lend again?” That is, Hashem, blessed be He, deliberately conceals until He is compelled, as it were, to reveal His light, and then all things are revealed from concealment. And as stated, Page 690.

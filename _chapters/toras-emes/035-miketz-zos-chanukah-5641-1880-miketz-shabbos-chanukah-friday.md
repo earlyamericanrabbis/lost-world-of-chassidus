@@ -1,0 +1,17 @@
+---
+title: "Miketz, Zos Chanukah, 5641 (1880), Miketz, Shabbos Chanukah, Friday Night Meal"
+hebrew_title: "תרמא, מקץ, שבת חנכה, סעודת ליל שבת"
+sefer: toras-emes
+order: 35
+section: Moed
+rebbe: "R' Leibele Eiger of Lublin"
+moed: "Chanukah"
+prev_url: /seforim/toras-emes/034-miketz-zos-chanukah-sections-1-2/
+prev_title: "Miketz, Zos Chanukah, Sections 1–2"
+next_url: /seforim/toras-emes/036-second-meal/
+next_title: "Second Meal"
+---
+
+In the Shabbos zemer we sing: "Hashem, God of Israel, love of the wholesome; Hashem, God of Israel, everlasting salvation." The salvation from Hashem, blessed be He, is forevermore and for all generations, for Hashem, blessed be He, declares the end from the beginning, and from ancient times things not yet done. And as our Sages, of blessed memory, said, "On Rosh Hashanah, Yosef went forth from prison." Even though at that time the Torah—in which the sacred convocations and festivals are established—had not yet been given, it was solely because it was revealed before Him, blessed be He, that this day would be established for Israel for all generations, so that on it all the souls of Israel would go free from their prison in which they had been bound, Heaven forbid, throughout the year by the cords of the opposite side. Therefore a spiritual impression was made beforehand through Yosef the righteous on this very day, so that this matter would endure for all generations as an everlasting salvation. And this is also the meaning of what our Sages, of blessed memory, said: "On Rosh Hashanah the matriarchs were remembered," and likewise, "In Nisan the patriarchs were born" everything was an enduring impression for generations regarding the holiness of the festival within that time. And so it is likewise with the miracle of Chanukah: that very same light which illuminated the world at the time of the miracle renews itself and arrives every year during these days to illuminate the darkness of all the souls of Israel; for that miracle from then was for an everlasting salvation in every single generation "in those days, at this time."
+
+And one may say that this is the reason these days were named Chanukah. As for what our Sages, of blessed memory, said, that they rested (chanu) on the twenty-fifth (kaf-hei), seemingly that alone would not suffice to name all eight days by the proper name Chanukah. Rather, it is because the miracle took place in the Menorah of the Holy Temple, whose purpose was to send forth light from itself to the entire world and for all generations, as is known from the Temple's windows that were narrow on the inside and wide on the outside, to make known that there is no need for the light of this world, but rather from the Holy Temple the supernal light goes forth to illuminate the entire world. And had the light of the Menorah ceased, Heaven forbid, during the very time of the Temple, there would have been no further endurance for future generations because of the darkness, Heaven forbid. Yet when the miracle occurred on the twenty-fifth day, that they found the single cruse of oil and kindled from it for the eight days they needed, it was thereby revealed that the light will never cease from the entire world, for an everlasting salvation. And one may say that by reason of this allusion it is forbidden to make mundane use of the light of the Chanukah candle, because it commemorates the supernal light that goes forth from the Holy Temple, which was not given for mundane enjoyment in this world.

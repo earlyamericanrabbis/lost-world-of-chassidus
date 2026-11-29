@@ -1,0 +1,21 @@
+---
+title: "Parshas Vayeishev, Sections 2–3"
+hebrew_title: "בפרשת וישב שבת ערב חנכה תרכ״ד סעודת ליל שבת"
+sefer: toras-emes
+order: 12
+section: Parsha
+rebbe: "R' Leibele Eiger of Lublin"
+parsha: "Vayeishev"
+prev_url: /seforim/toras-emes/011-parshas-vayeishev-shabbos-erev-chanukah-5624-1863-friday-nig/
+prev_title: "Parshas Vayeishev, Shabbos Erev Chanukah 5624 (1863), Friday Night Meal"
+next_url: /seforim/toras-emes/013-parshas-vayeishev-shabbos-chanukah-5625-1864-friday-night-me/
+next_title: "Parshas Vayeishev, Shabbos Chanukah 5625 (1864), Friday Night Meal"
+---
+
+### Second Meal (Shabbos Day)
+
+"Is the seed yet in the barn, etc.? From this day on I will bless." (Chaggai 2:19) This verse was spoken on the 24th of Kislev, which is Erev Chanukah, and the prophet declared that from this day the blessing begins. And one may say that this verse is alluded to in this Torah portion (Vayeishev) which we read today on Shabbos Erev Chanukah: "Is the seed yet in the barn (megurah)" is alluded to in the verse, "And Yaakov dwelt in the land of his father's sojournings (megurei)." For "seed" and "megurah" allude to our forefather Yitzchak, peace be upon him who is called "seed" ("in Yitzchak shall your seed be called") and represents the aspect of "magor" (fear/dread), the Fear of Yitzchak. And the essence of blessing is the aspect of Yaakov, the Central Pillar, the union of bestower and recipient, which is the source of blessing. And this is "And Yaakov dwelt" — namely, the resting of blessing — "in the land of his father's sojournings." "From this day on I will bless" is alluded to in "These are the generations of Yaakov: Yosef" which signifies the expansion and drawing down of blessing, which is the aspect of Yosef; just as we see that the blessing of a spring's source is realized only through its spreading forth and overflowing all its banks. And this is "These are the generations of Yaakov" — who is the source of blessing, as stated above "Yosef" — namely, the expansion and drawing forth of blessing and salvation.
+
+### Third Meal (Seudah Shelishis)
+
+Behold, in the holy Torah all the affairs of Israel are alluded to, for in every single letter of the holy Torah there are deep allusions and wondrous secrets; and likewise all the dangers, exiles, and tribulations that pass over us in every single generation, and how Hashem, blessed be He, always prepares the cure before the blow all is alluded to in the holy Torah. And this Torah portion (Vayeishev) is the first that speaks of the cause through which the Congregation of Israel was brought into exile there beforehand, for in it is recounted the cause through which the Egyptian exile unfolded. And after this exile and the miracle of the Exodus from Egypt, there were yet numerous episodes of distress and miracles until the final miracle, the miracle of Chanukah, when there was the illumination of the perfection of all miracles meaning that from then onward we no longer need open miracles, for through this miracle our eyes were opened to see clearly that Hashem, blessed be He, watches over us in every detail of our affairs; and this is the meaning of Chanukah being the culmination of all miracles. And the fact that this miracle is the ultimate perfection of all miracles and salvations is alluded to at the very opening of this Torah portion, before the cause of the first exile — which was the source of all exiles — is even stated: for the initial letters and final letters of "Vayeishev Yaakov be'eretz megurei aviv be'eretz Kenaan" together with the seven words and the kolel equal the gematria of "Ner Chanukah" (Chanukah lamp = 339). And only afterward does the verse begin, "These are the generations of Yaakov: Yosef," which is the cause of all the exiles, as stated above alluding to the cure of the final miracle preceding the very first blow, for everything is alluded to in the holy Torah, as mentioned above, to teach us the kindnesses and mercies of Hashem, blessed be He: that before even the cause of the very first distress had come into being, the ultimate perfection of salvation from the miracle of Chanukah the culmination of all miracles — already sparkled forth, in accordance with our words above.
