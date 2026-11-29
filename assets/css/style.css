@@ -278,3 +278,8 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .nav-menu a:hover { background: rgba(176,141,74,.18); text-decoration: none; }
 .nav-menu .he { color: var(--gold); }
 @media (max-width: 640px) { .nav-menu { left: auto; right: -4rem; } }
+
+/* Toldos & Biographies sections */
+.tag-toldos { background: #5b3a1e; color: var(--paper); border-color: #5b3a1e; }
+.tag-biography { background: #2f4a5e; color: var(--paper); border-color: #2f4a5e; }
+.pc-multi { flex-wrap: wrap; gap: .4rem; }

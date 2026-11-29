@@ -1,0 +1,35 @@
+---
+title: "Parshas Vayechi 13: Transforming Desire Through Holy Eating"
+hebrew_title: "ויחי, י״ג"
+sefer: pri-tzaddik
+order: 157
+section: Parsha
+rebbe: "R' Tzadok HaKohen of Lublin"
+parsha: "Vayechi"
+prev_url: /seforim/pri-tzaddik/156-parshas-vayechi-12-joseph-receives-the-garments-of-adam/
+prev_title: "Parshas Vayechi 12: Joseph Receives the Garments of Adam"
+next_url: /seforim/pri-tzaddik/158-parshas-vayechi-14-blessing-and-protection-within-the-heart/
+next_title: "Parshas Vayechi 14: Blessing and Protection Within the Heart"
+---
+
+### Vayechi, 13 — וַיְחִי, י״ג
+
+### Transforming Desire Through Holy Eating
+
+— The holy Zohar on this portion (246a) teaches: there is bread called the bread of poverty, and bread called the bread of delight, and so forth. — The bread of poverty is bread within the holiness of the Divine Presence, corresponding to the moon that possesses nothing of its own. — Then restraint is required, — as at the Exodus, when they attained the bread of poverty and leaven and chametz, alluding to the evil inclination, were forbidden. — For then fear is the root, as it says (Zohar I, 5b): she is fear, and fear dwells within her. — On Shavuot, however, the time of the giving of Torah, chametz is offered, for then they attained the bread of delight, the bread of vav. — The leaven in the dough is then rectified, present only in its small beneficial measure, as taught in the Gemara (Berakhot 34a). — The evil inclination then serves to produce yearning for Torah, as will occur in the future. — As taught in Midrash HaNeelam (Zohar I, 138a), without the evil inclination there would be no joy in Torah study.
+
+### Asher Transforms the Bread of Poverty
+
+— It says: therefore, “From Asher, his bread is rich”—the bread of vav, and so forth. — Certainly “he shall provide royal delicacies,” and so forth—this is the Congregation of Israel, — for she is nourished from him, and he gives to her through the righteous one, and so forth. — This is as the holy Zohar says above (245b, end): — From the world to come there extends and flows to this righteous one, — to give pleasures and delights to this earth, which is the bread of poverty, so that it becomes the bread of delight. — This is the unification of the Holy One, blessed be He, and His Divine Presence, through the aspect of the righteous one. — This tribe was thus given the power to rectify acts of eating, making them holy. — It is taught (Zohar II, 61b, end): the highest nourishment of all is the nourishment of the companions, — those who labor in Torah, who eat the nourishment of spirit and soul, and so forth. — It is called wisdom, and so forth, as it is written, “Wisdom gives life to its possessor.” — Presumably eating on Shabbat is higher still than bread from heaven, — resembling the nourishment of the companions, which is called wisdom. — Thus the holy Zohar says afterward: in the book of Rav Hamnuna, and so forth, — “From Asher, his bread is rich”—this is Shabbat bread, whose delight is doubled, and so forth. — Double bread: two kinds of bread, bread from heaven and bread from the earth. — This is the bread of delight, and that is the bread of the poor. — On Shabbat the lower bread is included in the higher bread, and so forth. — On Shabbat there is thus the unification of the Holy One, blessed be He, and His Divine Presence. — The meals embody the mystery of oneg, delight: Eden, river, and garden. — The river flows from Eden to water the garden (as taught in Zohar I, 26a, end), — encompassing the holiness of the entire Name Havayah.
+
+### Asher Repairs the Root of Desire
+
+— This is said concerning the tribe of Asher, in the manner of what I heard from the holy Rabbi, of righteous and holy memory. — He said that Amos, who was of the tribe of Asher and from Tekoa, spoke the passage “Are you not like the children of the Cushites?” — It is founded upon the outcry of the young, for one blemished in this matter is called ugly and a Cushite, — the opposite of Joseph’s aspect, who is called handsome in form and handsome in appearance. — This is because the blemish is more common in this tribe; thus far his words. — This tribe was especially given the power to rectify the serpent’s blemish and corruption, whose root was in eating. — Subsequently this extended to his coupling with Eve and implanting impurity within her, — from which arose the corruption of the one hundred and thirty years. — Since this tribe was given the greater power to rectify the root of the corruption in eating, — the blemish is therefore more common within it, for it rectifies it most greatly. — Similarly, in the tribe of Judah the blemish is mentioned regarding Er and Onan, — yet from it came David, who is a root of life, — as it says (Zohar I, 207b): King David is living, and his closeness is to the Life of the worlds, and so forth. — From him comes Mashiach, whose numerical value equals that of nachash, serpent, — who will rectify all the serpent’s blemish and corruption, and death will be swallowed up forever. — Likewise this tribe was especially given the power to rectify the root of the serpent’s corruption in eating, as explained.
+
+### Wisdom Redirects Desire Toward Torah
+
+— It says, “From Asher, his bread is rich,” for oil alludes to wisdom, — as taught (Menachot 85b): because the people of Tekoa are accustomed to olive oil, wisdom is prevalent among them. — The rectification of this blemish is chiefly through wisdom and Torah, — as taught (Sukkah 52a): if this repulsive one encounters you, draw him into the house of study. — That is, draw him into holiness, so that joy in Torah study comes from him, as will occur in the future. — For this purpose he was created, — as taught (Kiddushin 30b): I created the evil inclination, and I created Torah as its seasoning. — This means the evil inclination of desire, concerning which He says, “I created the evil inclination.” — As we explained, the seven names of the evil inclination enumerated in Sukkah — allude, on the opposing side, to counterparts of the seven holy attributes. — The inclination toward desire corresponds to the attribute of Chesed. — Of this it says, the Holy One, blessed be He, called it evil, — for one who causes this blemish is called evil in Hashem’s eyes; it is the dross of Chesed, as is known — (and as explained at the end of Bereishit).
+
+### Every Tribe Shares the Blessing
+
+— It is written, “Each according to his blessing, he blessed them.” — He included every tribe in the blessing of all the tribes, — as taught in Midrash Rabbah and Tanchuma and cited by Rashi. — Thus all Israel were given this power to rectify all eating, making it holy, — and to rectify the serpent’s blemish completely. — On Shabbat all Israel are like Torah scholars, as explained many times. — Shabbat belongs to the mystery of the covenant, as the holy Zohar teaches. — It is the time to rectify the serpent’s blemish of introducing desire into eating, — from which it extended into all matters of desire. — On Shabbat one attains the bread of delight, with the lower bread included in the higher bread.

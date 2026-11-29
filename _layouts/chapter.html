@@ -3,6 +3,10 @@ layout: default
 ---
 {%- assign book = site.seforim | where: "slug", page.sefer | first -%}
 {%- assign c = nil -%}{%- if book.chassidus -%}{%- assign c = site.chassidus | where: "slug", book.chassidus | first -%}{%- endif -%}
+{%- comment -%} Big seforim carry prev_url / next_url in their front matter, so the pager needs no scan of every chapter. {%- endcomment -%}
+{%- if page.prev_url or page.next_url -%}
+{%- assign prev = nil -%}{%- assign next = nil -%}
+{%- else -%}
 {%- assign items = site.chapters | where: "sefer", page.sefer | sort: "order" -%}
 {%- assign i = 0 -%}
 {%- for d in items -%}{%- if d.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
@@ -10,6 +14,7 @@ layout: default
 {%- assign next_i = i | plus: 1 -%}
 {%- assign prev = nil -%}{%- if i > 0 -%}{%- assign prev = items[prev_i] -%}{%- endif -%}
 {%- assign next = items[next_i] -%}
+{%- endif -%}
 
 <article class="chapter-page">
   <p class="crumbs">
@@ -46,8 +51,8 @@ layout: default
   </script>
 
   <nav class="pager">
-    {% if prev %}<a class="prev" href="{{ prev.url | relative_url }}">‹ {{ prev.title }}{% if prev.rebbe and prev.rebbe != page.rebbe %} <span class="meta">({{ prev.rebbe }})</span>{% endif %}</a>{% else %}<span></span>{% endif %}
+    {% if page.prev_url %}<a class="prev" href="{{ page.prev_url | relative_url }}">‹ {{ page.prev_title }}</a>{% elsif prev %}<a class="prev" href="{{ prev.url | relative_url }}">‹ {{ prev.title }}{% if prev.rebbe and prev.rebbe != page.rebbe %} <span class="meta">({{ prev.rebbe }})</span>{% endif %}</a>{% else %}<span></span>{% endif %}
     {% if book %}<a class="up" href="{{ book.url | relative_url }}#contents">Contents</a>{% endif %}
-    {% if next %}<a class="next" href="{{ next.url | relative_url }}">{{ next.title }}{% if next.rebbe and next.rebbe != page.rebbe %} <span class="meta">({{ next.rebbe }})</span>{% endif %} ›</a>{% else %}<span></span>{% endif %}
+    {% if page.next_url %}<a class="next" href="{{ page.next_url | relative_url }}">{{ page.next_title }} ›</a>{% elsif next %}<a class="next" href="{{ next.url | relative_url }}">{{ next.title }}{% if next.rebbe and next.rebbe != page.rebbe %} <span class="meta">({{ next.rebbe }})</span>{% endif %} ›</a>{% else %}<span></span>{% endif %}
   </nav>
 </article>

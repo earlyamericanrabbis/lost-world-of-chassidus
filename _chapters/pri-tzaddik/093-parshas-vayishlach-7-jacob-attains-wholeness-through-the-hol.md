@@ -1,0 +1,41 @@
+---
+title: "Parshas Vayishlach 7: Jacob Attains Wholeness through the Holiness of Shabbos"
+hebrew_title: "וישלח, ז׳"
+sefer: pri-tzaddik
+order: 93
+section: Parsha
+rebbe: "R' Tzadok HaKohen of Lublin"
+parsha: "Vayishlach"
+prev_url: /seforim/pri-tzaddik/092-parshas-vayishlach-6-shabbos-meals-and-the-gifts-of-heaven/
+prev_title: "Parshas Vayishlach 6: Shabbos Meals and the Gifts of Heaven"
+next_url: /seforim/pri-tzaddik/094-parshas-vayishlach-8-shabbos-sanctifies-the-place-of-israel/
+next_title: "Parshas Vayishlach 8: Shabbos Sanctifies the Place of Israel"
+---
+
+### Vayishlach, 7 — וַיִּשְׁלַח, ז׳
+
+### Jacob Attains Wholeness through the Holiness of Shabbat
+
+— And Jacob came whole... and he encamped before the city (Genesis 33:18). — And it is taught in Bereishit Rabbah (79:6): — "Jacob entered Shechem on the eve of Shabbat at sunset, establishing the Shabbat boundaries while it was yet day; — this is what is written: 'and he encamped (va-yichan) before the city'—teaching that Jacob observed the Sabbath, etc." — And earlier in Bereishit Rabbah (11:7) it is stated on this: — "Abraham, concerning whom explicit Sabbath observance is not written, inherited the world with measure; but Jacob, concerning whom Sabbath observance is explicitly written, inherited without measure." — Meaning that regarding Abraham it is written only by broad allusion: — “Because Abraham hearkened to My voice, and kept My charge, My commandments, My statutes, and My laws,” — implying that he fulfilled the entire Torah, including Shabbat; — whereas regarding Jacob it is recorded explicitly in the narrative: "and he encamped," showing that he instituted techum Shabbat.
+
+### Serving Hashem in Every Action
+
+— And this parallels what our Sages of blessed memory stated (Ruth Rabbah 5:6): — "Had Reuben known that the Holy One would inscribe concerning him: 'And Reuben heard, and delivered him out of their hand,' he would have carried Joseph on his shoulders to his father; — and had Aaron known that the Holy One would inscribe of him: 'behold, he comes forth to meet you, and when he sees you, he will be glad in his heart,' he would have greeted Moses with timbrels and dancing; — and had Boaz known that the Holy One would inscribe of him: 'and he reached her parched corn,' he would have fed Ruth fatted calves," see there. — And certainly the Midrash does not mean that they would have done so for self-glorification, Heaven forbid; — rather, an action explicitly recorded in the eternal Torah serves as testimony that this virtue was acquired by him as an enduring, everlasting acquisition, — because the person's heart was completely purified within that specific realm. — And this is the meaning of Sabbath observance being explicitly written concerning our father Jacob: — that his heart became totally purified in the sanctity of Shabbat, — meaning that his innermost thoughts were continuously bound to Hashem, which is the essence of Shabbat observance.
+
+— For the Noahides were commanded: "day and night they shall not cease (rest)", — because if a gentile is idle, he falls into eating, drinking, and reckless decadence, — concerning which it is said: "man is born to toil." — However, regarding Israel it is likewise said that "man is born to toil", — and among them exist two categories of people: — there are souls whose innate root is to be engaged during the weekdays in earning a livelihood, while establishing fixed times for Torah, — as taught in Avot (2:2): "Excellent is the study of Torah combined with a worldly occupation, etc.", — and as stated in Berakhot (35b): "Many acted like Rabbi Ishmael (combining work and Torah) and succeeded, whereas many acted like Rashbi (exclusively studying Torah) and did not succeed"; — and for this person, the cessation and rest of Shabbat are dedicated to immersing in words of Torah. — And one who merits that even during the six workdays his toil is exclusively in the toil of Torah, — as stated in Sanhedrin (99b): "Happy is he who merits to be a vessel of Torah", — then when Shabbat arrives, he experiences the transcendent sanctity of Shabbat, — wherein his innermost mind is bound to Hashem without needing any external action, all his movements being inherently cleaving unto Him. — And this was the holiness of Jacob our father once he reached his absolute spiritual perfection, being bound to Hashem in all his affairs.
+
+### Refining Envy Desire and Pride
+
+— And as our Sages taught (Shabbat 33b) on "And Jacob came whole (shalem)": — "whole in his body, whole in his wealth, whole in his Torah." — And this points to the three dimensions of perfection completed through the three Patriarchs, — whereby Creation was rectified from the three primordial flaws of envy, lust, and honor — (as explained in Vayera, end of Discourse 1):
+
+— "Whole in his body"—this is the total purification from the trait of envy; — based on Shabbat (152b) regarding Rabbi Achai bar Yoshiyah: — that whoever harbors no envy in his heart, his bones never rot in the grave (Proverbs 14:30); — and as evident from Tosafot (Bava Batra 17a): — that for one free of envy, even the flesh of his body remains completely preserved, as seen from the Talmud's account of touching the flesh of Rabbi Achai; — and therefore Tosafot resolved: — that the seven righteous figures over whom worms had no power suffered not the slightest touch of decay, — unlike Rabbi Eleazar son of Rashbi from whose ear a tiny worm emerged because he once heard an insult and remained silent; — yet certainly whoever is entirely cleansed of envy retains his flesh intact without decay, see there. — And this is "whole in his body"—his physical body remaining preserved in perfection through the total purging of envy.
+
+— "Whole in his wealth"—counter to the purification from lust, — for money is the material root of physical desires, — as it is written: "and your silver and your gold is multiplied... then your heart be lifted up, and you forget Hashem your God" (Deuteronomy 8:13–14).
+
+— "And whole in his Torah"—this is the ultimate attainment of our father Jacob, peace be upon him, — which stands counter to the pursuit of honor in the realm of evil, namely pride; — and facing it is Torah, compared to water that leaves high places and flows to the lowest ground (Ta'anit 7a). — And this was the holiness of Jacob who declared: "I am unworthy of all the mercies" (Genesis 32:11); — and of him it is said: "The wise shall inherit honor" (Proverbs 3:35), — and honor is nothing other than Torah (Chullin 133a), — for whoever humbles himself, the Holy One elevates (Eruvin 13b), — as written in the Zohar: "He who is small—he is great." — And in Jacob the ultimate clarification was completed across all three dimensions.
+
+— Whereas Esau was the absolute opposite, — transgressing idolatry, illicit relations, and murder, — which derive from the three corruptions of envy, lust, and pride: — murder stems from envy and wrath; — illicit relations stem from lust; — and idolatry stems from arrogance and haughtiness, — aspiring to lift himself above all and become a god, — as written of Nebuchadnezzar: "I will ascend above the heights of the clouds; I will be like the Most High" (Isaiah 14:14).
+
+### Shabbat Reveals Complete and Untouched Holiness
+
+— And our father Jacob, having attained perfection in these three attributes, — arrived at the complete sanctity of Shabbat, concerning which the Torah inscribed of him: "and he encamped (va-yichan)." — And in Bereishit Rabbah (79:1) it cites on "And Jacob came whole" the verse: — “In six troubles He shall deliver you, and in seven no evil shall touch you” (Job 5:19), — which alludes to the perfection of Shabbat after completing the three attributes of the Patriarchs: — for "six troubles" corresponds to the six weekdays, — which parallel the refinement of the six emotional attributes (Ze'ir Anpin), — (three embodying the Patriarchs as their chariot, and three branching forth from them as is known); — and once perfected within them, one ascends to the sanctity of Shabbat, — which is the overt revelation of the Kingdom of Heaven (Malchut). — And concerning this it is stated: "and in the seventh no evil shall touch you"— — which is the ultimate apex of holiness, — wherein the opposing side holds no dominion or touch of defilement whatsoever, as stated above:

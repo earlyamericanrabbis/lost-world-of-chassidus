@@ -1,0 +1,35 @@
+---
+title: "Parshas Vayigash 17: Divine Judgment Awakens Shame and Repentance"
+hebrew_title: "ויגש, י״ז"
+sefer: pri-tzaddik
+order: 143
+section: Parsha
+rebbe: "R' Tzadok HaKohen of Lublin"
+parsha: "Vayigash"
+prev_url: /seforim/pri-tzaddik/142-parshas-vayigash-16-joseph-and-benjamin-unite-in-holiness/
+prev_title: "Parshas Vayigash 16: Joseph and Benjamin Unite in Holiness"
+next_url: /seforim/pri-tzaddik/144-vayigash-after-havdalah-shabbos-sanctifies-the-past-and-futu/
+next_title: "Vayigash · After Havdalah · Shabbos Sanctifies the Past and Future"
+---
+
+### Vayigash, 17 — וַיִּגַּשׁ, י״ז
+
+### Divine Judgment Awakens Shame and Repentance
+
+— Concerning this portion, I heard that our holy teacher, of blessed and holy memory, gave an allusion in the initial letters of Vayigash to weeping and crying out. This certainly has a root in the portion. — The explanation follows Bereishit Rabbah, chapter 93: Rabbi Elazar ben Azariah says, Woe to us from the day of judgment! Woe to us from the day of rebuke! If Joseph, etc., then how much more so the Holy One, blessed be He, who is both judge and litigant, sits upon the throne of judgment, and judges each individual, etc. — This is his allusion to the need to cry out: Woe to us from the day of judgment! — It is taught in the Talmud (Chagigah 4b): When Rabbi Elazar reached this verse, ‘His brothers could not,’ etc., he wept: If, etc. This is the allusion to weeping. — Rabbi Elazar ben Azariah, a tenth-generation descendant of Ezra, for whom a miracle occurred and eighteen rows of white hair appeared (Berakhot 28a), said this. — From this, each person can apply the inference to himself and cry out bitterly: Woe to us from the day of judgment! Woe to us from the day of rebuke! — Tanchuma's wording is: If Joseph, etc., then when the Holy One, blessed be He, stands in judgment—of whom it is written, ‘Who can endure the day of His coming, and who can stand when He appears?’ and, ‘A person cannot see Me and live’—how much more so!
+
+### Living Before the King of Kings
+
+— This accords with the gloss at the beginning of Orach Chayim: When a person takes to heart that the King of kings, the Holy One, blessed be He, stands over him and sees his actions, reverence and dread immediately come upon him, etc., and he remains constantly ashamed before Him. — We find in the Talmud (ibid., 28b): May the fear of Heaven be upon you like the fear of flesh and blood. His disciples asked: Only so far? He told them: If only! Know that when a person transgresses, he says, ‘May no person see me.’ — Thus this too is a level of reverence: fearing the King of kings as one fears flesh and blood. A mortal is visible to the eye, whereas the Holy One, blessed be He, sees but is not seen (ibid., 10a). — Only through faith does a person take to heart that He stands over him and sees his actions. — There is a higher level: through faith he pictures the King of kings, the Holy One, blessed be He, standing over him, and his shame then grows ever greater. — All this is within the aspect of faith, in the sense of Ra'aya Meheimna's statement, ‘She is faith.’
+
+### Seeing Divine Presence as Truth
+
+— There is a still higher level: meriting to have it manifest before one's eyes that the King of kings, the Holy One, blessed be He, stands over him. — A person in this world does not merit this—to apprehend reverence in the aspect of truth. — Only our father Jacob, peace be upon him, merited it, for he was a vehicle for the Name Havayah. Thus it says, ‘Give truth to Jacob,’ corresponding to the teaching, ‘He is truth.’ — To this the tribes said: Just as there is only One in your heart, so there is only One in our hearts (Pesachim 56a). — We have said many times that through faith we can attain belief in Divine unity until it is as though manifest before our eyes that everything comes from Hashem, as before the creation of the world. — This is apprehending Hashem in the aspect of truth. Thus it is taught (Nedarim 20a), ‘So that His fear shall be upon your faces’ refers to shame. — Because Hashem then revealed Himself before the eyes of all Israel, as it is said, ‘Face to face Hashem spoke with you,’ etc., — there remains for all generations the ability to picture in one's heart the King of kings standing over him and seeing his actions. Through this, dread reaches him, and he is constantly ashamed before Him. — This was the disciples of Rabbi Eliezer's question, ‘Only so far?’ He blessed them only with envisioning a mortal standing over them and seeing their actions. — But there is a higher level: envisioning in one's heart the King of kings standing over him and seeing his actions. — He answered that this too is a level of fear of Heaven, since it at least prevents him from sinning. — Concerning this they said there: Anyone who feels shame will not readily sin; one who lacks shame is known not to have had ancestors who stood at Mount Sinai.
+
+### Preparing Now for the Future Reckoning
+
+— In the future, when everyone sees directly that Hashem sees all human deeds, — a person will then be ashamed of his deeds, in the sense of ‘I am ashamed and humiliated to lift my face to You, my God,’ etc. — Thus it says, ‘Who can endure the day of His coming, and who can stand when He appears?’ — This is why Midrash Tanchuma concludes with ‘A person cannot see Me and live’: as long as a person is alive, Hashem sees but is not seen. — In the future, when He appears and everyone sees directly that Hashem constantly stands over them, their shame will be exceedingly great; but then repentance will no longer avail. — Therefore, while a person is alive, let him take to heart and apprehend, at least through faith, that the King of kings, the Holy One, blessed be He, stands over him and sees his actions. He will merit the quality of shame and constant modesty before Him. — This is the lesson of the portion from ‘His brothers could not answer him, because they were terrified before his face’—because of shame, as Rashi explains. — Our holy teacher therefore alluded in the portion's name to crying out and weeping, so that people repent in this world and do not, Heaven forbid, come to shame in the World to Come, when repentance no longer avails.
+
+### Shabbat Opens the Way to Repentance
+
+— On Shabbat all Israel are called ‘those who fear My Name’ (Ta'anit 8b), and a person becomes poor and contrite in spirit. At the beginning of Seder Eliyahu Rabbah, ‘Where is the place of My rest?’ is interpreted as referring to Shabbat. — Through reverence and shame a person comes to repentance, as expounded (Avodah Zarah 19a): one ‘who fears Hashem’ is one who repents, etc. — Thus the Shabbat psalm says, ‘It is good to acknowledge Hashem,’ corresponding to ‘One who confesses and abandons his sin will receive mercy.’ Pirkei DeRabbi Eliezer, chapter 19, teaches that whoever confesses and abandons his sin is saved from the judgment of Gehinnom. — Likewise, Bereishit Rabbah, end of chapter 22, states: Such is the power of repentance! He began and said, ‘A psalm, a song for the Shabbat day. It is good to acknowledge,’ etc.

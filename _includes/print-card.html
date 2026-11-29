@@ -7,6 +7,6 @@
     {% if b.hebrew_title %}<span class="he">{{ b.hebrew_title }}</span>{% endif %}
     <span class="meta">{% if b.author %}{{ b.author }}{% endif %}{% if c %}{% if b.author %} · {% endif %}{{ c.name }}{% endif %}</span>
     {% if b.blurb %}<p>{{ b.blurb }}</p>{% endif %}
-    <div class="pc-buy">{% if b.amazon %}{% if b.price %}<span class="price">{{ b.price }}</span>{% endif %}<a class="btn-buy" href="{{ b.amazon }}" target="_blank" rel="noopener">Buy on Amazon</a>{% else %}<span class="soon">Coming soon to Amazon</span>{% endif %}</div>
+    <div class="pc-buy">{% if b.amazon_links %}{% for l in b.amazon_links %}<a class="btn-buy" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}{% elsif b.amazon %}{% if b.price %}<span class="price">{{ b.price }}</span>{% endif %}<a class="btn-buy" href="{{ b.amazon }}" target="_blank" rel="noopener">Buy on Amazon</a>{% else %}<span class="soon">Coming soon to Amazon</span>{% endif %}</div>
   </div>
 </article>

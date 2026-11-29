@@ -1,0 +1,19 @@
+---
+title: "The Hairy Man and the Smooth Man: Refining the Nations"
+hebrew_title: "מוצאי יום הכפורים, י׳"
+sefer: pri-tzaddik
+order: 391
+section: Moed
+rebbe: "R' Tzadok HaKohen of Lublin"
+moed: "Yom Kippur"
+prev_url: /seforim/pri-tzaddik/390-hashem-is-my-light-and-my-salvation-rosh-hashanah-yom-kippur/
+prev_title: "\"Hashem Is My Light and My Salvation\": Rosh Hashanah, Yom Kippur and Sukkos"
+next_url: /seforim/pri-tzaddik/392-your-bread-and-your-wine-the-feast-after-yom-kippur-and-afte/
+next_title: "\"Your Bread\" and \"Your Wine\": The Feast After Yom Kippur and After Shabbos"
+---
+
+### מוֹצָאֵי יוֹם הַכִּפּוּרִים, י׳ Motzei Yom Kippur, 10
+
+### The Hairy Man and the Smooth Man: Refining the Nations
+
+It is brought in the Midrash (Bereishis Rabbah 65:15) on "Behold, Esav my brother is a hairy man, and I am a smooth man" (Bereishis 27:11): A parable of a curly-haired man and a bald man who stood at the threshing floor; the chaff flew onto the curly-haired one and became entangled. So too Esav, the hairy man, is entangled in sins all the days of the year and has nothing with which to atone; but Yaakov, the smooth man, is easily purified on Yom Kippur, as it says, "For Hashem's portion is His people" (Devarim 32:9). Now, to understand according to this exposition: if so, why was he afraid of this, "Perhaps my father will feel me" (Bereishis 27:12)? And what would happen if they recognized this, as mentioned above? Would it not be even better in his eyes! However, it may be said that Yaakov Avinu, peace be upon him, thought that Yitzchak Avinu, peace be upon him, recognized them in their true nature, and precisely because of this he wanted to bless Esav, so that he could bring him into holiness; which is not so of Yaakov Avinu, peace be upon him, who does not need this, for even without this he is bound to holiness. And according to this counsel Yaakov made delicacies for his father, "two good kids of the goats" (Bereishis 27:9); and it is brought in the Midrash (ibid. 65:14): "good for your children," for they correspond to the two goats. And in the holy Zohar (Zohar I 142a): that day was Erev Pesach, when the evil inclination had to be eliminated from the world, and he made two goats to subdue the level of Esav. And through the delicacies that Yitzchak ate, Yaakov Avinu, peace be upon him, gave him a taste also of the side of Esav, so that there be refined from it for holiness whatever is to be found in it; and the remainder, what cannot be refined from it and included in holiness, its memory will be erased. And this was through the eating of rich foods and the drinking of sweet drinks of Yitzchak Avinu, peace be upon him. And likewise the refinement takes place on every Yom Tov of Rosh Hashanah, as we said above. And this is the reason that we say on these days, "And all shall come to serve You and shall recognize the power of Your kingship," etc., "And so, place Your awe and let all works fear You, and let all creatures bow before You," etc., because now is the time of the refining of the vitality of the sparks of holiness of all the nations, so that the good thing within them is absorbed into holiness, as our Sages, of blessed memory, said (Pesachim 87b): "Yisrael was exiled among the nations only so that converts would be added to them." That is, that their sparks should be absorbed and submit to holiness; except what is utterly evil and cannot be refined: it will be erased entirely, as we say in the prayers, "And all wickedness will vanish entirely like smoke, when You remove the dominion of evil from the earth." And the completion of the refinement takes place on Yom Kippur, as is brought in the holy Zohar (Zohar III 100b) on "And Esav returned on his way to Se'ir, and Yaakov journeyed to Sukkos" (Bereishis 33:16–17). And this is also the reason that seventy bulls are offered on the festival: to refine them for holiness, as mentioned above.

@@ -18,7 +18,7 @@ permalink: /search.json
     "parsha": {{ d.parsha | join: ", " | jsonify }},
     "moed": {{ d.moed | jsonify }},
     "subjects": {{ d.subjects | join: ", " | jsonify }},
-    "text": {{ d.content | strip_html | normalize_whitespace | jsonify }}
+    "text": {% if b.search_brief %}{{ d.content | strip_html | normalize_whitespace | truncatewords: 40 | jsonify }}{% else %}{{ d.content | strip_html | normalize_whitespace | jsonify }}{% endif %}
   }{% unless forloop.last %},{% endunless %}
 {%- endfor -%}
 ]

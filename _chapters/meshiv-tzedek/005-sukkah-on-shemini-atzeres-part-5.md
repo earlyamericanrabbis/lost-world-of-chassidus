@@ -1,0 +1,17 @@
+---
+title: "Sukkah on Shemini Atzeres (Part 5)"
+hebrew_title: "בדין סוכה בשמיני עצרת"
+sefer: meshiv-tzedek
+order: 5
+section: Moed
+rebbe: "R' Tzadok HaKohen of Lublin"
+moed: "Shemini Atzeres & Simchas Torah"
+prev_url: /seforim/meshiv-tzedek/004-sukkah-on-shemini-atzeres-part-4/
+prev_title: "Sukkah on Shemini Atzeres (Part 4)"
+next_url: /seforim/meshiv-tzedek/006-bar-mitzvah-discourses/
+next_title: "Bar Mitzvah Discourses"
+---
+
+(100) And it would have been possible to say that indeed so it is, that someone who needs to eat in the sukkah on the ninth day as well must do so, and for that very reason Rashi explains that the Gemara refers to the eighth day, because for us who sit in the sukkah on the eighth day one must also recite Kiddush in the sukkah and cannot recite Kiddush outside, and therefore we make the aforementioned distinguishing mark; however, it does not appear that Rashi's words mean to require this on the ninth day when no hint of this is mentioned; and behold, regarding this too it would be possible to say, according to what I wrote concerning the reason for the matter—that it is a Torah prohibition to sit in the sukkah on the eighth day even without intending a mitzvah, and for this Torah prohibition the distinguishing mark of a lamp or a cooking pot does not avail since in any event the sukkah remains valid as mentioned above that if so, this Torah prohibition applies only on the eighth day in the Land of Israel, since according to what is written in the aforementioned Pesikta the reason the Torah insisted on leaving the sukkah is because Shemini Atzeret is an independent festival of its own, which applies on the eighth day that is Shemini Atzeret by Torah law, whereas on the ninth day outside the Land of Israel, which is only rabbinic, the Sages relied on the aforementioned distinguishing mark; yet this is forced, for since for us this ninth day is also observed as Shemini Atzeret, and this distinguishing mark does not avail regarding the Torah prohibition on Shemini Atzeret, there is no reason why the Sages should enact that it be effective here when it is possible to act in another manner by reciting Kiddush outside; and even without this, from the wording of Rashi, who explains this distinguishing mark as referring to the eighth day and mentions nothing at all of the ninth day, it is implied that on the ninth day no further distinguishing mark is needed at all; and in truth, according to what I wrote that it is a Torah prohibition, on the eighth day outside the Land of Israel as well the distinguishing mark alone would not avail since it is a Torah doubt as mentioned above; and according to what I wrote regarding the precise inference of Rashi's word 'tomorrow,' one can say that for this very reason we eat in the sukkah on the eighth day outside the Land of Israel only during the day; and in the Yerushalmi in both places it states: 'He recites Kiddush on the night of the final Yom Tov in his house and goes up, etc.,' making clear that through reciting the nighttime Kiddush alone in the house it suffices to permit eating throughout the entire day afterward in the sukkah, and even though the wording of the aforementioned Pesikta is unqualified, and likewise in the statement of Rabbi Yehoshua ben Levi in the Yerushalmi in both places it states unqualifiedly that 'he must recite Kiddush in his house,' let the unqualified statement be learned from the explicit one, that it means the Kiddush of the night.
+
+Until here from the very manuscript of his holy hand.

@@ -22,3 +22,7 @@
     desc: "Letters written by the Baal Shem Tov, as preserved in the seforim of his talmidim." }
 - { name: "Yahrzeits", label: "Yahrzeits & Hespedim", one: "Yahrzeit", hebrew: "הילולות והספדים", slug: "yahrzeits", css: "yahrzeit",
     desc: "Torah said on the yahrzeits of Tzaddikim, and hespedim at their passing." }
+- { name: "Toldos", label: "Toldos", one: "Toldos", hebrew: "תולדות", slug: "toldos", css: "toldos",
+    desc: "The lives of the Rebbes, as their talmidim and families wrote them down." }
+- { name: "Biographies", label: "Biographies", one: "Biography", hebrew: "קורות חיים", slug: "biographies", css: "biography",
+    desc: "Modern biographies of the Rebbes and their courts." }

@@ -1,0 +1,19 @@
+---
+title: "\"The Faithful Guests Gather\": Shemini Atzeres, Sum of the Festivals"
+hebrew_title: "חג הסכות, ל״ט"
+sefer: pri-tzaddik
+order: 407
+section: Moed
+rebbe: "R' Tzadok HaKohen of Lublin"
+moed: "Shemini Atzeres & Simchas Torah"
+prev_url: /seforim/pri-tzaddik/406-sukkos-sections-33-38/
+prev_title: "Sukkos, Sections 33–38"
+next_url: /seforim/pri-tzaddik/408-joy-from-humility-the-humble-shall-inherit-the-land/
+next_title: "Joy from Humility: \"The Humble Shall Inherit the Land\""
+---
+
+### חַג הַסֻּכּוֹת, ל״ט Sukkos, 39
+
+### "The Faithful Guests Gather": Shemini Atzeres, Sum of the Festivals
+
+It is brought in the holy Zohar (Zohar III 104b) on the pasuk "On the eighth day it shall be an assembly for you" (Bamidbar 29:35): "The faithful guests are with the King always, and all of them gather with Him; and therefore it is written 'atzeres,' whose Targum is 'gathering.' And on that day Yaakov is the head of the rejoicing, and all those guests rejoice with him; and therefore it is written, 'Fortunate are you, Yisrael,' et cetera (Devarim 33:29), 'Yisrael, in whom I take glory'" (Yeshayahu 49:3). And in the Tikkunim (Tikkun 13, 29b) it is brought concerning Shemini Atzeres that it is the festival in which all the festivals are celebrated. For all the festivals, the flow of their holiness comes through the action of some mitzvah, such as eating matzah, blowing the shofar, and dwelling in the sukkah; and through this flows the abundance of holiness into the souls of Yisrael from the aspect of the seven holy attributes that are called the Ushpizin. However, on the day of Shemini Atzeres there is no mitzvah in actual deed, and nevertheless holiness is absorbed into the souls of Yisrael from Above without any action on the part of man. And it is like the holiness of Shabbos, of which it says, "I am Hashem Who sanctifies you" (Shemos 31:13); and this is the aspect of "Yaakov is the head of the rejoicing, and all the guests rejoice with him," for consequently there flows through this the aspect of holiness from all seven holy attributes that are called the faithful guests, who are with the King always. And on this he brings the pasuk, "Fortunate are you, Yisrael; who is like you, a people saved by Hashem" – precisely, and also "Yisrael, in whom I take glory." And this too is the hint of the Tikkunim, that it is the festival in which all festivals are celebrated; for the eighth is the sum of all the festivals, which number seven, and they too are for the bestowal of the seven holy attributes, each one in its time. Namely, the first Yom Tov of Pesach corresponds to the attribute of Chesed, belonging to Avraham. And the seventh day of Pesach corresponds to the aspect of Yosef HaTzaddik, as it says, "The sea saw and fled" (Tehillim 114:3): it saw the coffin of Yosef (Midrash Tehillim 114:4). And the festival of Shavuos corresponds to the aspect of Moshe Rabbeinu, peace be upon him, who conveyed the Torah to Yisrael, for it is the time of the Giving of the Torah. And the day of Rosh Hashanah, which is "the second day," corresponds to the Fear of Yitzchak, as is known. And Yom Kippur corresponds to the aspect of David HaMelech, peace be upon him; and therefore its mitzvah is to fast with affliction of the soul, and this is the aspect of David HaMelech, peace be upon him, who raised up the yoke of teshuvah (Moed Katan 16b), as we spoke of this on Hoshana Rabbah. And the festival of Sukkos is the aspect of the Cloud of Aharon. And Shemini Atzeres corresponds to the aspect of Yaakov, "Yisrael, in whom I take glory," and "all the guests rejoice with him," and this is that all the festivals are celebrated in it, for there flow into it from Above all the aspects of the bestowals of holiness from the seven holy attributes, according to our words mentioned above.
