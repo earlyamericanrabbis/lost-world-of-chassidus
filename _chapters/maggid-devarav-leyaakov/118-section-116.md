@@ -1,0 +1,9 @@
+---
+title: Section 116
+hebrew_title: סימן קט״ז
+sefer: maggid-devarav-leyaakov
+order: 118
+section: Machshava
+---
+
+An inheritance without bounds was given to Jacob [*Shabbat* 118a]. For behold, at first it arose in His Will that there be righteous ones, and He received delight from them in the Primordial Will, and the World of Delight was made—only there was not yet any aspect of creation at all, because He received delight in His Primordial Will from all the righteous who would be afterward, meaning that there everything was solely simple unity. And His will was that Israel exist and have endurance, therefore He drew forth the trait of Nothingness (*Ayin*) so that there be a distinct delight—meaning, so that love be drawn to this world and the world have endurance—because the trait of *Ayin* is the connector, the primordial matter (*hyle*), in all opposing things and things that come into being one from another! For example, a chick from an egg: when *Ayin* enters into its "something" (*yesh*), it becomes nullified from existence before the Infinite (*Ein Sof*) and afterward comes to become another thing; thus *Ayin* intervenes and connects between the initial thought and the end of the deed! And this drawing-down between the initial thought and the end of the deed comes from the Wisdom of Divinity that enters into it—namely the Gate of *Ayin* as aforementioned—and therefore the drawing-down is called "an inheritance without bounds," since it is close to *Ayin*. And this is recognizable palpably: a person loves his young son more than his older son, because he is closer to the delight he had at the time of union, so the trait of delight still rests upon him! And this too is close to the Supernal Will—namely *Ayin*—for from there comes the drawing-down, and therefore it is exceedingly high and important, and is called "an inheritance without bounds," an expression of *Ayin*. And these matters are exceedingly deep; examine them closely.

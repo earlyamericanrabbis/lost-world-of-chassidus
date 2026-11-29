@@ -1,0 +1,13 @@
+---
+title: Section 102
+hebrew_title: סימן ק״ב
+sefer: maggid-devarav-leyaakov
+order: 104
+section: Machshava
+---
+
+And God created man in His own image [*Bereishit* 1:27]. Meaning: for example, a father who loves his son, even though he is very far from him, contracts his intellect and depicts as though the likeness of his image were standing before him; so too, as it were, the Holy One, blessed be He, contracts Himself—therefore this prophet saw in the likeness of a lion and that one in the likeness of a man, because [that prophet] was of the aspect of the root of the lion, and the Holy One, blessed be He, as it were, contracted Himself in that likeness.
+
+The Sages taught: The first hour is the mealtime of the *Ludim *[cannibals] [*Shabbat* 10a]. *Sha'ah* (hour) is an expression of turning away/separation, like "unto his offering He did not turn [*lo sha'ah*]" [*Bereishit* 4:5]—and "the first *sha'ah*" means the first cause by which a person is separated from God, blessed be He: "the mealtime of the *Ludim*"—Rashi explains, "eaters of human beings" [*Rashi on Shabbat* 10a], namely one who has the trait of evil speech (*lashon ha-ra*), as we say "a threefold tongue" [*Arakhin* 15b]; "the second, the mealtime of heirs"—those who do not perform good deeds, only rely on the merit of their ancestors; "the third, the mealtime of laborers"—namely those who serve in order to receive reward; "the fourth, the mealtime of all men (*kol adam*)"—namely those who eat the food of *Adam*, the righteous person, who is called *Kol* (All) as in that incident of Rabbi Chanina ben Dosa [*Berakhot* 17b; *Ta'anit* 24b]: for all of these are cut off and separated from God, blessed be He, from performing service in perfection.
+
+The Lord [*Yah*] is my strength [*ozi*] and song [*ve-zimrat*] [*Shemot* 15:2; *Tehillim* 118:14]. Meaning: for the letters cannot be apprehended except through the cantillation notes (*te'amim*) and the vowels (*nekudot*); and this is *ozi* ("my strength"), which is the vowels, the aspect of severities (*gevurot*), and *ve-zimrat* ("and song"), which is the melodies, the cantillation notes—and cantillation notes and vowels are the aspect of *Yah*—"and He has become my salvation," to understand the letters! "They compassed me about like bees," etc. [*Tehillim* 118:12]—that is, foreign thoughts surround me, and the stratagem for this to drive away foreign thoughts is "like bees": namely, when people wish to take honey from a beehive, they drive away the bees with smoke, in which there are two colors, black and white, corresponding to the two traits of awe and love—meaning, let a person bring these two traits into his heart, and through this he will drive away foreign thoughts!

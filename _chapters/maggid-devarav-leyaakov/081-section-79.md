@@ -1,0 +1,9 @@
+---
+title: Section 79
+hebrew_title: סימן ע״ט
+sefer: maggid-devarav-leyaakov
+order: 81
+section: Machshava
+---
+
+And that is because *Aharon *(Aaron) consists of the letters of *nahar *(river), and the additional *Alef* is *Yod*—that is, because supernal Wisdom, which is the upper *Yod*, is not apprehended at all, and [the second] *Yod* is lower Wisdom, and *Vav* is the drawing-down that connects them; and this is "Wisdoms [*chokhmot*] cry aloud in the street" [*Mishlei* 1:20], because lower Wisdom spreads even into lowly things—examine this closely!—and this is the permutation of *Aharon*. And "an elder (*zaken*) is one who has acquired wisdom" [*Kiddushin* 32b]. And the matter of the two aforementioned drops [of anointing oil on Aaron's beard] is in this manner: for it is stated—"From what were the Tablets made? Like two drops of dew, which congealed and became like pearls, and from them the Tablets were made." And it is known that everything that was, is, and will be was all in the primordial thought, which is "the threshold that is filled with everything" (*iskufah de-itmalya mi-kola*), and all the letters, words, and thought were all there, and whatever is done in all time is what is drawn from there; and when a person prays or elevates other letters to their root, that means those letters are a thing that has cleaving with those letters which are above as aforementioned. And this is: "When he would speak, they would ascend and sit at the roots of his beard; and [Moses] said, 'Perhaps, Heaven forbid, I have committed sacrilege (*me'ilah*) with the anointing oil!'" [*Horayot* 12a; *Keritot* 5b]—that is, he was worried that such a low level had come [source prints *she-bi* for *she-ba*] to the supernal level! "A heavenly voice went forth," etc.: "Just as this dew is not subject to sacrilege"—that is, because dew revives the dead, meaning that even what is on a very low level has revival through dew. Examine this well.
