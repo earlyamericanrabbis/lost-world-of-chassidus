@@ -90,7 +90,7 @@ layout: default
       <h2>{{ d.title }}</h2>
       {% if d.hebrew_title %}<p class="he big">{{ d.hebrew_title }}</p>{% endif %}
       {% if d.rebbe %}<p class="rebbe-line">{{ d.rebbe }}</p>{% endif %}
-      {{ d.content | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref }}
+      {{ d.content | markdownify | replace: '"#fn:', h_fn | replace: '"fn:', q_fn | replace: '"#fnref:', h_ref | replace: '"fnref:', q_ref }}
       <p class="back-top"><a href="#contents">↑ Contents</a></p>
     </section>
     {%- endfor %}
