@@ -33,6 +33,7 @@ Every file has a block of details at the top, between two `---` lines:
   - `section: Responsa` for shailos and teshuvos
   - `section: Letters of the Besht` for letters of the Baal Shem Tov
   - `section: Yahrzeits` for Torah said on a yahrzeit, and hespedim
+  - `section: Niggunim` for niggun, zemer and the Rebbes' poetry
   - `section: Introduction` or `Other` for anything else (it still appears in the sefer's contents)
 
 Parsha names must be spelled as in `_data/parshiyos.yml`, moadim as in `_data/moadim.yml`, and sections as in `_data/sections.yml`.

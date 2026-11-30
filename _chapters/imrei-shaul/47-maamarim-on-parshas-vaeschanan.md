@@ -1,0 +1,10 @@
+---
+title: Ma'amarim on Parshas Va'eschanan (§35)
+hebrew_title: מאמרים, פרשת ואתחנן
+sefer: imrei-shaul
+order: 47
+section: Parsha
+parsha: Va'eschanan
+---
+
+**35. *"And I besought the Lord at that time (ba-et ha-hi),"* etc. (*Devarim* 3:23).** It should have said *"And I besought the Lord then (az)"*—what is *"at that time (ba-et ha-hi)"*? Rather, it is written (*Eikhah* 2:1): *"He has cast down from heaven unto the earth the splendor (tiferet) of Israel"*; and likewise it is written (*Eikhah* 5:16 [the print has 5:67]): *"The crown (ateret) is fallen from our head"*—and it is not stated as earlier, "He has cast down the crown of our head"! Indeed, ***tiferet*** ("splendor") indicates what pertains **above**, as it is written (*Tehillim* 96:6), *"strength and splendor (tiferet) are in His sanctuary"*, and likewise *"A crown of splendor (kelil tiferet) You placed upon his head"* (*Shacharit* for Sabbath); whereas ***ateret*** ("crown") indicates **material beauty**! And once *"He cast down from heaven unto the earth the splendor (tiferet) of Israel"*, automatically *"the crown (ateret) of our head fell"*—that which pertains to our crown below! And therefore Moses our teacher prayed concerning *"that time (ha-et ha-hi)"*—which is the final Redemption, as it is written [*Tzefanyah* 3:20], *"At that time will I bring you in, and at the time that I gather you."* And behold, concerning that very hour it is stated [*Kiddush Levanah* liturgy]: "And to the moon He said that it should renew itself—a **crown of splendor (*ateret tiferet*)** for those borne from the womb, who are destined to be renewed like it!" That is *"And I besought the Lord at that time (ba-et ha-hi)"*—concerning the final Redemption: ***et*** (*Ayin-Tav*) is an acronym (*notarikon*) for ***A***teret ***T***iferet ("crown of splendor"), that it may return to Israel! That is [*Yedid Nefesh*]: *"For how long have I yearned to behold the splendor (tiferet) of Your might"*—and automatically the *ateret* (crown) of Israel will return as well! And understand this.

@@ -283,3 +283,4 @@ main { padding-bottom: 3rem; min-height: 70vh; }
 .tag-toldos { background: #5b3a1e; color: var(--paper); border-color: #5b3a1e; }
 .tag-biography { background: #2f4a5e; color: var(--paper); border-color: #2f4a5e; }
 .pc-multi { flex-wrap: wrap; gap: .4rem; }
+.tag-niggun { background: #2f5e6e; color: var(--paper); border-color: #2f5e6e; }

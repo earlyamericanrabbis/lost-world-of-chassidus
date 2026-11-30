@@ -26,3 +26,5 @@
     desc: "The lives of the Rebbes, as their talmidim and families wrote them down." }
 - { name: "Biographies", label: "Biographies", one: "Biography", hebrew: "קורות חיים", slug: "biographies", css: "biography",
     desc: "Modern biographies of the Rebbes and their courts." }
+- { name: "Niggunim", label: "Niggunim & Poetry", one: "Niggun", hebrew: "ניגונים ושירה", slug: "niggunim", css: "niggun",
+    desc: "On niggun, zemer and song in avodas Hashem, and the poetry of the Rebbes." }

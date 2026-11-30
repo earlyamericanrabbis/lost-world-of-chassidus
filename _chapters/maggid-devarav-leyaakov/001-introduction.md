@@ -22,6 +22,6 @@ However, after seeing the help of the Lord among the mighty, in the might of Tor
 
 Are these not the words of the least of the companions, like a servant before the king, and relative of my master, teacher, and rebbe, the Rabbi, the author, may his memory be for the life of the World to Come,
 
-Shlomo, son of our teacher Rabbi Avraham of Lutsk
+**Shlomo, son of our teacher Rabbi Avraham** of Lutsk
 
-And for the present time residing here in the holy community of Koretz
+And for the present time residing here in the holy community of **Koretz**

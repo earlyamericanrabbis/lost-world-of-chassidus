@@ -6,7 +6,7 @@ order: 40
 section: Machshava
 ---
 
-And you shall trade in the land [*ve-et ha-aretz tis'charu*] [*Bereishit* 34:10]. Behold, there are two loves: the first, that a father loves the deed of his wise son and takes pride in the deed of wisdom he performs or the word of wisdom he speaks; and the second, that he loves his son essentially, and everything he speaks before him is completely seemly in his eyes on account of his love for him.
+**And you shall trade in the land [*ve-et ha-aretz tis'charu*]** [*Bereishit* 34:10]. Behold, there are two loves: the first, that a father loves the deed of his wise son and takes pride in the deed of wisdom he performs or the word of wisdom he speaks; and the second, that he loves his son essentially, and everything he speaks before him is completely seemly in his eyes on account of his love for him.
 
 And behold, in the love of God, blessed be He, for us: the first aforementioned love is when the righteous person performs commandments and good deeds all with wondrous wisdom and elevates the holy sparks that are in the inanimate, vegetative, animate, and speaking realms—and then God, blessed be He, loves his deeds exceedingly, and through this he binds even the externality of the worlds to God, blessed be He, so that God, blessed be He, dwells in all his deeds; and this will be completely rectified, God willing, at the coming of the Messiah speedily in our days, as it is written, "For the earth shall be full of the knowledge [of the Lord]," etc. [*Yeshayahu* 11:9], and even cattle and wild beasts will all know God, blessed be He—"They shall not hurt," etc. [*Yeshayahu* 11:9].
 

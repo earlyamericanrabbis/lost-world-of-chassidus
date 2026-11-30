@@ -120,7 +120,7 @@ collections:
     label: Section
     widget: select
     required: false
-    options: [Parsha, Moed, Shabbos, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Responsa, Letters of the Besht, Yahrzeits, Introduction, Other]
+    options: [Parsha, Moed, Shabbos, Sippurim, Hanhagos, Likkutim, Pirkei Avos, Kabbalah, Machshava, Responsa, Letters of the Besht, Yahrzeits, Niggunim, Introduction, Other]
   - name: parsha
     label: Parsha
     widget: select

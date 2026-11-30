@@ -6,7 +6,7 @@ order: 43
 section: Machshava
 ---
 
-Filling (*milui*) means that His glory, blessed be He, be filled and His lovingkindness be revealed in the world; and even so, *milui* is judgment (*din*), because the trait (*middah*) constantly longs to cleave above—therefore it is judgment that it must contract itself and unite with the lower levels.
+**Filling (*milui*)** means that His glory, blessed be He, be filled and His lovingkindness be revealed in the world; and even so, *milui* is judgment (*din*), because the trait (*middah*) constantly longs to cleave above—therefore it is judgment that it must contract itself and unite with the lower levels.
 
 When some matter of wisdom falls into his thought, then it is like lightning, and this clarity is called *Eitan* (strong/enduring); and the letters *Eitan* (*Alef-Yod-Tav-Nun*) serve for the future tense, because Understanding (*Binah*) is called the World to Come (*le-atid la-vo*). And the aforementioned radiance is "the key that includes six" [*Zohar* 2:177b], for it includes the levels that precede it, and it is called "a point in its palace" [cf. *Zohar* 1:15a], because a point is *Yod* and a palace is *Bet*.
 
